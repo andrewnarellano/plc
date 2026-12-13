@@ -10,7 +10,7 @@ import json
 import os
 
 LEAGUE_ID = 365700
-SEASON    = 2025
+SEASON    = 2026
 BASE      = f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{SEASON}/segments/0/leagues/{LEAGUE_ID}"
 
 COOKIES = {
