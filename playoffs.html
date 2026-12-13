@@ -329,6 +329,15 @@
     .roster-pts.zero { color: rgba(255,255,255,0.25); }
     .roster-pts.live { color: #22c55e; }
 
+    .card-updated {
+      font-size: 0.62rem;
+      color: rgba(255,255,255,0.2);
+      text-align: right;
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
     /* ── Cumulative standings table ── */
     .table-wrap {
       background: rgba(255,255,255,0.04);
@@ -637,6 +646,9 @@
     }
 
     // Render score cards
+    var now = new Date();
+    var updatedText = 'Updated ' + now.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ' at ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
     var grid = document.getElementById('scoreGrid');
     grid.innerHTML = '';
     liveScores.forEach(function(entry, idx) {
@@ -678,7 +690,8 @@
               '<span class="toggle-chevron">&#9660;</span>' +
             '</div>' +
             '<div class="card-roster">' + rosterHtml + '</div>'
-          : '');
+          : '') +
+        '<div class="card-updated">' + updatedText + '</div>';
 
       if (starters.length > 0) {
         card.addEventListener('click', function() { card.classList.toggle('open'); });
@@ -718,9 +731,7 @@
     });
 
     // Last updated
-    var now = new Date();
-    document.getElementById('lastUpdated').textContent =
-      'Updated ' + now.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ' at ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    document.getElementById('lastUpdated').textContent = updatedText;
   }
 
   loadData();
