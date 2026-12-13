@@ -4,6 +4,9 @@ on:
   schedule:
     # Thursday nights (8–11:30 PM ET = 00–04 UTC Fri)
     - cron: '*/10 0-4 * * 5'
+    # Saturday games (noon–midnight ET = 17–05 UTC Sun)
+    - cron: '*/10 17-23 * * 6'
+    - cron: '*/10 0-5 * * 0'
     # Sunday games, early window (noon–8 PM ET = 17–00 UTC Sun)
     - cron: '*/10 17-23 * * 0'
     # Sunday games, late window + Sunday Night (8 PM–midnight ET = 00–05 UTC Mon)
