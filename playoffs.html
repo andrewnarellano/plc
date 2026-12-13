@@ -206,6 +206,8 @@
       padding: 20px 20px 18px;
       position: relative;
       transition: background 0.15s;
+      cursor: pointer;
+      user-select: none;
     }
     .score-card.leader {
       background: rgba(245,166,35,0.08);
@@ -254,6 +256,73 @@
       color: rgba(255,255,255,0.3);
       margin-top: 6px;
     }
+
+    /* ── Expand toggle ── */
+    .card-expand-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 14px;
+      padding-top: 11px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .toggle-label {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.63rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.28);
+    }
+    .toggle-chevron {
+      font-size: 0.65rem;
+      color: rgba(255,255,255,0.28);
+      transition: transform 0.2s;
+    }
+    .score-card.open .toggle-chevron { transform: rotate(180deg); }
+
+    /* ── Player roster breakdown ── */
+    .card-roster {
+      display: none;
+      margin-top: 10px;
+    }
+    .score-card.open .card-roster { display: block; }
+    .roster-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.8rem;
+    }
+    .roster-row:last-child { border-bottom: none; padding-bottom: 2px; }
+    .roster-slot {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      width: 34px;
+      flex-shrink: 0;
+    }
+    .roster-name {
+      flex: 1;
+      color: rgba(255,255,255,0.8);
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 0.78rem;
+    }
+    .roster-pts {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.82rem;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .roster-pts.zero { color: rgba(255,255,255,0.25); }
 
     /* ── Cumulative standings table ── */
     .table-wrap {
@@ -442,9 +511,10 @@
   function loadData() {
     Promise.all([
       fetch(bust('./data/standings.json')).then(function(r) { return r.json(); }),
-      fetch(bust('./data/schedule.json')).then(function(r) { return r.json(); })
+      fetch(bust('./data/schedule.json')).then(function(r) { return r.json(); }),
+      fetch(bust('./data/rosters.json')).then(function(r) { return r.json(); }).catch(function() { return null; })
     ]).then(function(results) {
-      render(results[0], results[1]);
+      render(results[0], results[1], results[2]);
     }).catch(function() {
       document.getElementById('scoreGrid').innerHTML =
         '<div style="grid-column:1/-1;text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Failed to load data.</div>';
@@ -453,7 +523,7 @@
     });
   }
 
-  function render(standingsData, scheduleData) {
+  function render(standingsData, scheduleData, rosterData) {
     var allTeams   = standingsData.standings;
     var playoffTeams = allTeams.filter(function(t) { return t.rank <= PLAYOFF_CUTOFF; });
     var weeks      = scheduleData.weeks;
@@ -543,13 +613,41 @@
       var isLeader = idx === 0 && entry.score > 0;
       var card = document.createElement('div');
       card.className = 'score-card' + (isLeader ? ' leader' : '');
+
+      var teamRoster = rosterData && rosterData.teams && rosterData.teams[String(entry.team.teamId)];
+      var starters = teamRoster ? teamRoster.starters : [];
+
+      var rosterHtml = '';
+      if (starters.length > 0) {
+        starters.forEach(function(p) {
+          rosterHtml +=
+            '<div class="roster-row">' +
+              '<span class="roster-slot">' + p.slot + '</span>' +
+              '<span class="roster-name">' + p.name + '</span>' +
+              '<span class="roster-pts' + (p.points === 0 ? ' zero' : '') + '">' + p.points.toFixed(2) + '</span>' +
+            '</div>';
+        });
+      }
+
       card.innerHTML =
         (isLeader ? '<div class="crown">&#127942;</div>' : '') +
         '<div class="score-card-seed">Seed ' + entry.team.rank + '</div>' +
         '<div class="score-card-team">' + entry.team.name + '</div>' +
         '<div class="score-card-owner">' + entry.team.owner + '</div>' +
         '<div class="score-card-score">' + (entry.score > 0 ? entry.score.toFixed(2) : '0.00') + '</div>' +
-        '<div class="score-card-week-rank">' + (entry.score > 0 ? ordinalize(idx + 1) + ' this week' : 'No score yet') + '</div>';
+        '<div class="score-card-week-rank">' + (entry.score > 0 ? ordinalize(idx + 1) + ' this week' : 'No score yet') + '</div>' +
+        (starters.length > 0
+          ? '<div class="card-expand-toggle">' +
+              '<span class="toggle-label">Lineup</span>' +
+              '<span class="toggle-chevron">&#9660;</span>' +
+            '</div>' +
+            '<div class="card-roster">' + rosterHtml + '</div>'
+          : '');
+
+      if (starters.length > 0) {
+        card.addEventListener('click', function() { card.classList.toggle('open'); });
+      }
+
       grid.appendChild(card);
     });
 

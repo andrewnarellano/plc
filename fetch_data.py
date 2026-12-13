@@ -21,9 +21,18 @@ HEADERS = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
 
 REGULAR_SEASON_WEEKS = 14
 
+SLOT_NAMES = {
+    0: "QB", 2: "RB", 4: "WR", 6: "TE",
+    16: "D/ST", 17: "K", 20: "Bench", 21: "IR", 23: "Flex",
+}
+SLOT_ORDER = [0, 2, 4, 6, 23, 17, 16]
 
-def fetch(view):
-    r = requests.get(BASE, params={"view": view}, cookies=COOKIES, headers=HEADERS)
+
+def fetch(view, extra_params=None):
+    params = {"view": view}
+    if extra_params:
+        params.update(extra_params)
+    r = requests.get(BASE, params=params, cookies=COOKIES, headers=HEADERS)
     r.raise_for_status()
     return r.json()
 
@@ -116,6 +125,29 @@ def build_schedule(teams_data, schedule):
     return {"totalWeeks": total_weeks, "regularSeasonWeeks": REGULAR_SEASON_WEEKS, "weeks": weeks}
 
 
+def build_rosters(roster_data, scoring_period_id):
+    teams = {}
+    for team in roster_data["teams"]:
+        entries = team.get("roster", {}).get("entries", [])
+        starters = []
+        for e in entries:
+            slot_id = e["lineupSlotId"]
+            if slot_id in (20, 21):
+                continue
+            pe = e["playerPoolEntry"]
+            starters.append({
+                "slotId": slot_id,
+                "slot":   SLOT_NAMES.get(slot_id, str(slot_id)),
+                "name":   pe["player"]["fullName"],
+                "points": round(pe.get("appliedStatTotal", 0), 2),
+            })
+        starters.sort(key=lambda x: SLOT_ORDER.index(x["slotId"]) if x["slotId"] in SLOT_ORDER else 99)
+        for s in starters:
+            del s["slotId"]
+        teams[str(team["id"])] = {"starters": starters}
+    return {"scoringPeriodId": scoring_period_id, "teams": teams}
+
+
 def main():
     os.makedirs("data", exist_ok=True)
 
@@ -137,6 +169,14 @@ def main():
     with open("data/schedule.json", "w") as f:
         json.dump(sched, f, indent=2)
     print(f"  -> data/schedule.json ({sched['totalWeeks']} weeks)")
+
+    print("Fetching roster data...")
+    scoring_period = sched["totalWeeks"]
+    roster_data = fetch("mRoster", {"scoringPeriodId": scoring_period})
+    rosters = build_rosters(roster_data, scoring_period)
+    with open("data/rosters.json", "w") as f:
+        json.dump(rosters, f, indent=2)
+    print(f"  -> data/rosters.json (period {scoring_period}, {len(rosters['teams'])} teams)")
 
     print("\nDone. Commit and push the data/ folder to update the site.")
 

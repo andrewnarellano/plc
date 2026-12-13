@@ -1,0 +1,593 @@
+{
+  "scoringPeriodId": 14,
+  "teams": {
+    "1": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Caleb Williams",
+          "points": 29.0
+        },
+        {
+          "slot": "RB",
+          "name": "Kenneth Walker III",
+          "points": 17.5
+        },
+        {
+          "slot": "RB",
+          "name": "Jonah Coleman",
+          "points": 15.8
+        },
+        {
+          "slot": "WR",
+          "name": "Chris Olave",
+          "points": 1.4
+        },
+        {
+          "slot": "WR",
+          "name": "Amon-Ra St. Brown",
+          "points": 9.1
+        },
+        {
+          "slot": "TE",
+          "name": "George Kittle",
+          "points": 13.3
+        },
+        {
+          "slot": "Flex",
+          "name": "Tee Higgins",
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "Dylan Sampson",
+          "points": 9.6
+        },
+        {
+          "slot": "D/ST",
+          "name": "Browns D/ST",
+          "points": 17.0
+        }
+      ]
+    },
+    "2": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Bo Nix",
+          "points": 28.3
+        },
+        {
+          "slot": "RB",
+          "name": "Chuba Hubbard",
+          "points": 11.2
+        },
+        {
+          "slot": "RB",
+          "name": "Blake Corum",
+          "points": 13.0
+        },
+        {
+          "slot": "WR",
+          "name": "DeVonta Smith",
+          "points": 14.0
+        },
+        {
+          "slot": "WR",
+          "name": "KC Concepcion",
+          "points": 16.9
+        },
+        {
+          "slot": "TE",
+          "name": "AJ Barner",
+          "points": 16.1
+        },
+        {
+          "slot": "Flex",
+          "name": "Breece Hall",
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "Josh Jacobs",
+          "points": 9.2
+        },
+        {
+          "slot": "D/ST",
+          "name": "Eagles D/ST",
+          "points": 9.5
+        }
+      ]
+    },
+    "3": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "C.J. Stroud",
+          "points": 12.7
+        },
+        {
+          "slot": "RB",
+          "name": "Saquon Barkley",
+          "points": 25.3
+        },
+        {
+          "slot": "RB",
+          "name": "Derrick Henry",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "name": "Emeka Egbuka",
+          "points": 8.2
+        },
+        {
+          "slot": "WR",
+          "name": "Keenan Allen",
+          "points": 19.4
+        },
+        {
+          "slot": "TE",
+          "name": "Eli Raridon",
+          "points": 13.1
+        },
+        {
+          "slot": "Flex",
+          "name": "Samaje Perine",
+          "points": 5.7
+        },
+        {
+          "slot": "Flex",
+          "name": "Devaughn Vele",
+          "points": 10.5
+        },
+        {
+          "slot": "D/ST",
+          "name": "49ers D/ST",
+          "points": 6.5
+        }
+      ]
+    },
+    "4": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Fernando Mendoza",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "name": "Travis Etienne Jr.",
+          "points": 13.9
+        },
+        {
+          "slot": "RB",
+          "name": "Tony Pollard",
+          "points": 12.2
+        },
+        {
+          "slot": "WR",
+          "name": "Jameson Williams",
+          "points": 2.9
+        },
+        {
+          "slot": "WR",
+          "name": "Deebo Samuel Sr.",
+          "points": 0.0
+        },
+        {
+          "slot": "TE",
+          "name": "Brock Bowers",
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "Chase Brown",
+          "points": 8.3
+        },
+        {
+          "slot": "Flex",
+          "name": "RJ Harvey",
+          "points": 15.1
+        },
+        {
+          "slot": "D/ST",
+          "name": "Jaguars D/ST",
+          "points": 0.5
+        }
+      ]
+    },
+    "5": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Jayden Daniels",
+          "points": 0.4
+        },
+        {
+          "slot": "RB",
+          "name": "Cam Skattebo",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "name": "Bucky Irving",
+          "points": 19.3
+        },
+        {
+          "slot": "WR",
+          "name": "Justin Jefferson",
+          "points": 49.2
+        },
+        {
+          "slot": "WR",
+          "name": "Nico Collins",
+          "points": 3.0
+        },
+        {
+          "slot": "TE",
+          "name": "Juwan Johnson",
+          "points": 0.8
+        },
+        {
+          "slot": "Flex",
+          "name": "Ashton Jeanty",
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "Jaylen Waddle",
+          "points": 8.1
+        },
+        {
+          "slot": "D/ST",
+          "name": "Broncos D/ST",
+          "points": 12.0
+        }
+      ]
+    },
+    "6": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Brock Purdy",
+          "points": 38.2
+        },
+        {
+          "slot": "RB",
+          "name": "Jaylen Warren",
+          "points": 10.2
+        },
+        {
+          "slot": "RB",
+          "name": "Zach Charbonnet",
+          "points": 26.5
+        },
+        {
+          "slot": "WR",
+          "name": "Jaxon Smith-Njigba",
+          "points": 4.2
+        },
+        {
+          "slot": "WR",
+          "name": "Tetairoa McMillan",
+          "points": 19.9
+        },
+        {
+          "slot": "TE",
+          "name": "Travis Kelce",
+          "points": 4.9
+        },
+        {
+          "slot": "Flex",
+          "name": "Rome Odunze",
+          "points": 30.4
+        },
+        {
+          "slot": "Flex",
+          "name": "Matthew Golden",
+          "points": 23.6
+        },
+        {
+          "slot": "D/ST",
+          "name": "Steelers D/ST",
+          "points": 11.0
+        }
+      ]
+    },
+    "7": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Joe Burrow",
+          "points": 10.2
+        },
+        {
+          "slot": "RB",
+          "name": "Braelon Allen",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "name": "Emmett Johnson",
+          "points": 4.5
+        },
+        {
+          "slot": "WR",
+          "name": "Drake London",
+          "points": 18.8
+        },
+        {
+          "slot": "WR",
+          "name": "Pat Bryant",
+          "points": 28.5
+        },
+        {
+          "slot": "TE",
+          "name": "Michael Mayer",
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "Zay Flowers",
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "Garrett Wilson",
+          "points": 0.0
+        },
+        {
+          "slot": "D/ST",
+          "name": "Buccaneers D/ST",
+          "points": 13.0
+        }
+      ]
+    },
+    "8": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Jared Goff",
+          "points": 17.2
+        },
+        {
+          "slot": "RB",
+          "name": "Audric Estime",
+          "points": 11.6
+        },
+        {
+          "slot": "RB",
+          "name": "Raheim Sanders",
+          "points": 1.3
+        },
+        {
+          "slot": "WR",
+          "name": "Malik Nabers",
+          "points": 3.7
+        },
+        {
+          "slot": "WR",
+          "name": "Ladd McConkey",
+          "points": 15.2
+        },
+        {
+          "slot": "TE",
+          "name": "Sam LaPorta",
+          "points": 3.8
+        },
+        {
+          "slot": "Flex",
+          "name": "Adonai Mitchell",
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "T.J. Hockenson",
+          "points": 16.1
+        },
+        {
+          "slot": "D/ST",
+          "name": "Seahawks D/ST",
+          "points": 16.0
+        }
+      ]
+    },
+    "9": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Bryce Young",
+          "points": 24.2
+        },
+        {
+          "slot": "RB",
+          "name": "Jonathan Taylor",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "name": "Christian McCaffrey",
+          "points": 22.3
+        },
+        {
+          "slot": "WR",
+          "name": "DJ Moore",
+          "points": 5.5
+        },
+        {
+          "slot": "WR",
+          "name": "Luther Burden III",
+          "points": 6.0
+        },
+        {
+          "slot": "TE",
+          "name": "Isaiah Likely",
+          "points": 15.2
+        },
+        {
+          "slot": "Flex",
+          "name": "Carnell Tate",
+          "points": 29.7
+        },
+        {
+          "slot": "Flex",
+          "name": "Xavier Hutchinson",
+          "points": 10.3
+        },
+        {
+          "slot": "D/ST",
+          "name": "Panthers D/ST",
+          "points": 2.0
+        }
+      ]
+    },
+    "10": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Jordan Love",
+          "points": 30.6
+        },
+        {
+          "slot": "RB",
+          "name": "Rhamondre Stevenson",
+          "points": 19.1
+        },
+        {
+          "slot": "RB",
+          "name": "Omarion Hampton",
+          "points": 4.9
+        },
+        {
+          "slot": "WR",
+          "name": "DK Metcalf",
+          "points": 7.9
+        },
+        {
+          "slot": "WR",
+          "name": "Courtland Sutton",
+          "points": 0.0
+        },
+        {
+          "slot": "TE",
+          "name": "Hunter Henry",
+          "points": 16.1
+        },
+        {
+          "slot": "Flex",
+          "name": "Makai Lemon",
+          "points": 3.6
+        },
+        {
+          "slot": "Flex",
+          "name": "Kyle Monangai",
+          "points": 7.3
+        },
+        {
+          "slot": "D/ST",
+          "name": "Lions D/ST",
+          "points": 13.0
+        }
+      ]
+    },
+    "11": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Cam Ward",
+          "points": 31.1
+        },
+        {
+          "slot": "RB",
+          "name": "Bijan Robinson",
+          "points": 12.2
+        },
+        {
+          "slot": "RB",
+          "name": "Aaron Jones Sr.",
+          "points": 24.0
+        },
+        {
+          "slot": "WR",
+          "name": "Rashee Rice",
+          "points": 7.2
+        },
+        {
+          "slot": "WR",
+          "name": "Stefon Diggs",
+          "points": 4.5
+        },
+        {
+          "slot": "TE",
+          "name": "Tyler Warren",
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "Christian Watson",
+          "points": 20.3
+        },
+        {
+          "slot": "Flex",
+          "name": "Mike Evans",
+          "points": 7.4
+        },
+        {
+          "slot": "D/ST",
+          "name": "Bears D/ST",
+          "points": 18.5
+        }
+      ]
+    },
+    "12": {
+      "starters": [
+        {
+          "slot": "QB",
+          "name": "Josh Allen",
+          "points": 25.6
+        },
+        {
+          "slot": "RB",
+          "name": "James Cook III",
+          "points": 13.3
+        },
+        {
+          "slot": "RB",
+          "name": "Justice Hill",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "name": "Ja'Marr Chase",
+          "points": 24.2
+        },
+        {
+          "slot": "WR",
+          "name": "Chris Godwin Jr.",
+          "points": 3.4
+        },
+        {
+          "slot": "TE",
+          "name": "Tucker Kraft",
+          "points": 2.7
+        },
+        {
+          "slot": "Flex",
+          "name": "Austin Ekeler",
+          "points": 4.2
+        },
+        {
+          "slot": "Flex",
+          "name": "Greg Dulcich",
+          "points": 3.0
+        },
+        {
+          "slot": "D/ST",
+          "name": "Vikings D/ST",
+          "points": 23.0
+        }
+      ]
+    }
+  }
+}
