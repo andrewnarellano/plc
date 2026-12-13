@@ -171,7 +171,7 @@
           "slot": "D/ST",
           "name": "49ers D/ST",
           "proTeamId": 25,
-          "points": 11.5
+          "points": 13.5
         }
       ]
     },
@@ -275,7 +275,7 @@
           "slot": "Flex",
           "name": "Ashton Jeanty",
           "proTeamId": 13,
-          "points": 9.7
+          "points": 10.5
         },
         {
           "slot": "Flex",
@@ -541,7 +541,7 @@
           "slot": "RB",
           "name": "Omarion Hampton",
           "proTeamId": 24,
-          "points": 6.0
+          "points": 12.4
         },
         {
           "slot": "WR",
