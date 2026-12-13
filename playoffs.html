@@ -568,28 +568,29 @@
 
     // Build live scores for active week
     var liveScores = playoffTeams.map(function(t) {
-      var score = 0;
+      var scheduleScore = 0;
       if (isPreview) {
-        // Find this team's score in the fallback week
         var matchups = weeks[String(activeWeek)] || [];
         matchups.forEach(function(m) {
           ['home', 'away'].forEach(function(side) {
-            if (m[side].teamId === t.teamId) score = m[side].score;
+            if (m[side].teamId === t.teamId) scheduleScore = m[side].score;
           });
         });
       } else {
-        score = scoreMap[t.teamId][activeWeek];
+        scheduleScore = scoreMap[t.teamId][activeWeek];
       }
-      return { team: t, score: score };
+
+      var teamRoster = rosterData && rosterData.teams && rosterData.teams[String(t.teamId)];
+      var starters = teamRoster ? teamRoster.starters : [];
+      var rosterTotal = starters.reduce(function(sum, p) { return sum + p.points; }, 0);
+      var displayScore = starters.length > 0 ? rosterTotal : scheduleScore;
+
+      return { team: t, score: scheduleScore, displayScore: displayScore, starters: starters };
     });
 
-    liveScores.sort(function(a, b) { return b.score - a.score; });
+    liveScores.sort(function(a, b) { return b.displayScore - a.displayScore; });
 
-    // Update live week label
-    var weekLabel = isPreview
-      ? 'Week ' + activeWeek + ' Scores'
-      : 'Week ' + activeWeek + ' Scores';
-    document.getElementById('liveWeekLabel').textContent = weekLabel;
+    document.getElementById('liveWeekLabel').textContent = 'Week ' + activeWeek + ' Scores';
     document.getElementById('previewTag').style.display = isPreview ? '' : 'none';
 
     var liveDot    = document.getElementById('liveDot');
@@ -606,12 +607,11 @@
     var grid = document.getElementById('scoreGrid');
     grid.innerHTML = '';
     liveScores.forEach(function(entry, idx) {
-      var isLeader = idx === 0 && entry.score > 0;
+      var isLeader = idx === 0 && entry.displayScore > 0;
       var card = document.createElement('div');
       card.className = 'score-card' + (isLeader ? ' leader' : '');
 
-      var teamRoster = rosterData && rosterData.teams && rosterData.teams[String(entry.team.teamId)];
-      var starters = teamRoster ? teamRoster.starters : [];
+      var starters = entry.starters;
 
       var rosterHtml = '';
       if (starters.length > 0) {
@@ -629,8 +629,8 @@
         (isLeader ? '<div class="crown">&#127942;</div>' : '') +
         '<div class="score-card-team">' + entry.team.name + '</div>' +
         '<div class="score-card-owner">' + entry.team.owner + '</div>' +
-        '<div class="score-card-score">' + (entry.score > 0 ? entry.score.toFixed(2) : '0.00') + '</div>' +
-        '<div class="score-card-week-rank">' + (entry.score > 0 ? ordinalize(idx + 1) + ' this week' : 'No score yet') + '</div>' +
+        '<div class="score-card-score">' + entry.displayScore.toFixed(2) + '</div>' +
+        '<div class="score-card-week-rank">' + (entry.displayScore > 0 ? ordinalize(idx + 1) + ' this week' : 'No score yet') + '</div>' +
         (starters.length > 0
           ? '<div class="card-expand-toggle">' +
               '<span class="toggle-label">Lineup</span>' +
