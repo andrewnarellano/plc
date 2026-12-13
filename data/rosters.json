@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 23.1
+          "points": 23.3
         },
         {
           "slot": "RB",
@@ -483,7 +483,7 @@
           "slot": "RB",
           "name": "Christian McCaffrey",
           "proTeamId": 25,
-          "points": 10.9
+          "points": 12.2
         },
         {
           "slot": "WR",
@@ -501,7 +501,7 @@
           "slot": "TE",
           "name": "Isaiah Likely",
           "proTeamId": 19,
-          "points": 12.2
+          "points": 13.3
         },
         {
           "slot": "Flex",
