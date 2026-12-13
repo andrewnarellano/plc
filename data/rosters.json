@@ -147,7 +147,7 @@
           "slot": "WR",
           "name": "Keenan Allen",
           "proTeamId": 25,
-          "points": 3.5
+          "points": 4.4
         },
         {
           "slot": "TE",
@@ -181,7 +181,7 @@
           "slot": "QB",
           "name": "Fernando Mendoza",
           "proTeamId": 13,
-          "points": 9.9
+          "points": 10.3
         },
         {
           "slot": "RB",
@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 22.6
+          "points": 23.1
         },
         {
           "slot": "RB",
@@ -315,7 +315,7 @@
           "slot": "WR",
           "name": "Jaxon Smith-Njigba",
           "proTeamId": 26,
-          "points": 14.9
+          "points": 23.2
         },
         {
           "slot": "WR",
@@ -461,7 +461,7 @@
           "slot": "D/ST",
           "name": "Seahawks D/ST",
           "proTeamId": 26,
-          "points": 13.0
+          "points": 14.0
         }
       ]
     },
