@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>PLC — Playoffs</title>
+  <meta property="og:title" content="Pigskin League of Champions — Playoffs">
+  <meta property="og:description" content="PLC Playoff Championship — Top 7 · Weeks 15–17">
+  <meta property="og:image" content="https://andrewnarellano.github.io/plc/preview.png">
+  <meta property="og:url" content="https://andrewnarellano.github.io/plc/playoffs.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://andrewnarellano.github.io/plc/preview.png">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Graduate&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy: #0B2D5E; --gold: #F5A623; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--navy); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      background: var(--navy);
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #fff;
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--navy);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.5);
+      border-bottom: 2px solid var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .header-left h1 {
+      font-family: 'Graduate', sans-serif;
+      font-size: 1rem;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .header-left .subtitle {
+      font-size: 0.68rem;
+      color: #fff;
+      margin-top: 3px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-align: center;
+    }
+    .star { color: var(--gold); }
+    .nav-buttons { display: flex; gap: 8px; }
+    .nav-btn {
+      background: var(--gold);
+      color: var(--navy);
+      border: none;
+      padding: 8px 16px;
+      border-radius: 5px;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 0.82rem;
+      cursor: pointer;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      transition: background 0.15s;
+      white-space: nowrap;
+      display: inline-block;
+    }
+    .nav-btn:hover { background: #ffc84a; }
+    .nav-btn.active { background: #fff; }
+
+    .hamburger {
+      display: none; position: relative;
+      font-size: 1.4rem; cursor: pointer;
+      background: none; border: none; color: var(--gold);
+      padding: 4px 8px; border-radius: 4px; line-height: 1;
+    }
+    .nav-dropdown {
+      display: none; position: absolute; top: calc(100% + 10px); right: 0;
+      background: var(--navy); border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.55);
+      min-width: 190px; z-index: 100; overflow: hidden;
+    }
+    .nav-dropdown a {
+      display: block; padding: 13px 16px;
+      color: #fff; text-decoration: none;
+      font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 0.9rem;
+      text-transform: uppercase; letter-spacing: 0.5px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      transition: background 0.12s;
+    }
+    .nav-dropdown a:last-child { border-bottom: none; }
+    .nav-dropdown a:hover { background: rgba(255,255,255,0.1); }
+    .nav-dropdown a.active { color: var(--gold); }
+    .nav-dropdown.open { display: block; }
+
+    /* ── Page hero ── */
+    .page-hero {
+      text-align: center;
+      padding: 48px 24px 40px;
+    }
+    .page-title {
+      font-family: 'Graduate', sans-serif;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .page-subtitle {
+      color: var(--gold);
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+    .divider {
+      width: 60px; height: 3px;
+      background: var(--gold);
+      margin: 20px auto 0;
+      border-radius: 2px;
+    }
+
+    /* ── Container ── */
+    .container {
+      max-width: 960px;
+      margin: 0 auto 72px;
+      padding: 0 20px;
+    }
+
+    /* ── Section headers ── */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .section-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #fff;
+    }
+
+    /* ── Live indicator ── */
+    .live-badge {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+    }
+    .live-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 0 0 rgba(34,197,94,0.6);
+      animation: pulse 2s infinite;
+    }
+    .live-dot.inactive { background: rgba(255,255,255,0.2); animation: none; box-shadow: none; }
+    @keyframes pulse {
+      0%   { box-shadow: 0 0 0 0 rgba(34,197,94,0.6); }
+      70%  { box-shadow: 0 0 0 7px rgba(34,197,94,0); }
+      100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+    }
+    .preview-tag {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: rgba(245,166,35,0.15);
+      border: 1px solid rgba(245,166,35,0.3);
+      color: var(--gold);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    /* ── Live score cards ── */
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 48px;
+    }
+    .score-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 10px;
+      padding: 20px 20px 18px;
+      position: relative;
+      transition: background 0.15s;
+    }
+    .score-card.leader {
+      background: rgba(245,166,35,0.08);
+      border-color: rgba(245,166,35,0.35);
+    }
+    .score-card-seed {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 6px;
+    }
+    .score-card-team {
+      font-weight: 700;
+      font-size: 0.95rem;
+      line-height: 1.25;
+      margin-bottom: 3px;
+    }
+    .score-card-owner {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 16px;
+    }
+    .score-card-score {
+      font-family: 'Oswald', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+      color: #fff;
+    }
+    .score-card.leader .score-card-score { color: var(--gold); }
+    .crown {
+      position: absolute;
+      top: 14px; right: 16px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    .score-card-week-rank {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+      margin-top: 6px;
+    }
+
+    /* ── Cumulative standings table ── */
+    .table-wrap {
+      background: rgba(255,255,255,0.04);
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    thead { background: rgba(0,0,0,0.35); }
+    th {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--gold);
+      padding: 12px 16px;
+      text-align: left;
+      white-space: nowrap;
+    }
+    th.c { text-align: center; }
+    td {
+      padding: 15px 16px;
+      font-size: 0.9rem;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      vertical-align: middle;
+    }
+    td.c { text-align: center; }
+    tbody tr:hover { background: rgba(255,255,255,0.04); }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr.row-leader { background: rgba(245,166,35,0.07); }
+    tbody tr.row-leader:hover { background: rgba(245,166,35,0.11); }
+
+    .rank {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gold);
+      text-align: center;
+    }
+    .team-name { font-weight: 700; }
+    .owner-sm { font-size: 0.75rem; color: rgba(255,255,255,0.45); margin-top: 2px; }
+
+    .wk-score { font-family: 'Oswald', sans-serif; font-weight: 600; }
+    .wk-score.has-score { color: #86efac; }
+    .wk-score.empty { color: rgba(255,255,255,0.2); }
+    .total-score {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    tbody tr.row-leader .total-score { color: var(--gold); }
+
+    .last-updated {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.3);
+      text-align: right;
+      margin-top: 10px;
+    }
+
+    .hide-sm { }
+    @media (max-width: 900px) {
+      .nav-buttons { display: none; }
+      .hamburger { display: block; }
+    }
+    @media (max-width: 640px) {
+      .score-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 420px) {
+      .score-grid { grid-template-columns: 1fr; }
+      .hide-sm { display: none; }
+      td, th { padding: 12px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <h1>Pigskin League of Champions</h1>
+    <div class="subtitle"><span class="star">★</span> Est. 2009 <span class="star">★</span></div>
+  </div>
+  <nav class="nav-buttons">
+    <a class="nav-btn" href="index.html">Home</a>
+    <a class="nav-btn" href="standings.html">Standings</a>
+    <a class="nav-btn" href="schedule.html">Schedule</a>
+    <a class="nav-btn active" href="playoffs.html">Playoffs</a>
+    <a class="nav-btn" href="rules.html">Rules</a>
+    <a class="nav-btn" href="champions.html">Champions</a>
+  </nav>
+  <button class="hamburger" id="hamburger" aria-label="Navigation menu">&#9776;
+    <div class="nav-dropdown" id="navDropdown">
+      <a href="index.html">Home</a>
+      <a href="standings.html">Standings</a>
+      <a href="schedule.html">Schedule</a>
+      <a class="active" href="playoffs.html">Playoffs</a>
+      <a href="rules.html">Rules</a>
+      <a href="champions.html">Champions</a>
+    </div>
+  </button>
+</header>
+
+<div class="page-hero">
+  <div class="page-title">Playoffs</div>
+  <div class="page-subtitle">2026 Championship · Weeks 15–17</div>
+  <div class="divider"></div>
+</div>
+
+<div class="container">
+
+  <!-- Live scoring section -->
+  <div style="margin-bottom: 48px;">
+    <div class="section-header">
+      <div class="section-title" id="liveWeekLabel">Week 15 Scores</div>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <span class="preview-tag" id="previewTag" style="display:none;">Preview</span>
+        <div class="live-badge">
+          <div class="live-dot" id="liveDot"></div>
+          <span id="liveStatus">Loading...</span>
+        </div>
+      </div>
+    </div>
+    <div class="score-grid" id="scoreGrid">
+      <div style="grid-column:1/-1;text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Loading...</div>
+    </div>
+  </div>
+
+  <!-- Cumulative standings -->
+  <div class="section-header">
+    <div class="section-title">Championship Standings</div>
+    <div style="font-family:'Oswald',sans-serif;font-size:0.72rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);">Cumulative · Wks 15–17</div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="c">#</th>
+          <th>Team</th>
+          <th class="c hide-sm">Wk 15</th>
+          <th class="c hide-sm">Wk 16</th>
+          <th class="c hide-sm">Wk 17</th>
+          <th class="c">Total</th>
+        </tr>
+      </thead>
+      <tbody id="standingsBody">
+        <tr><td colspan="6" style="text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Loading...</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="last-updated" id="lastUpdated"></div>
+
+</div>
+
+<script>
+  var PLAYOFF_CUTOFF  = 7;
+  var PLAYOFF_WEEKS   = [15, 16, 17];
+  var REFRESH_MS      = 60000;
+
+  document.getElementById('hamburger').addEventListener('click', function(e) {
+    e.stopPropagation();
+    document.getElementById('navDropdown').classList.toggle('open');
+  });
+  document.addEventListener('click', function() {
+    document.getElementById('navDropdown').classList.remove('open');
+  });
+
+  function bust(url) {
+    return url + '?v=' + Date.now();
+  }
+
+  function fmt(val) {
+    return val > 0 ? val.toFixed(2) : '—';
+  }
+
+  function ordinalize(n) {
+    var s = ['th','st','nd','rd'], v = n % 100;
+    return n + (s[(v - 20) % 10] || s[v] || s[0]);
+  }
+
+  function loadData() {
+    Promise.all([
+      fetch(bust('./data/standings.json')).then(function(r) { return r.json(); }),
+      fetch(bust('./data/schedule.json')).then(function(r) { return r.json(); })
+    ]).then(function(results) {
+      render(results[0], results[1]);
+    }).catch(function() {
+      document.getElementById('scoreGrid').innerHTML =
+        '<div style="grid-column:1/-1;text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Failed to load data.</div>';
+      document.getElementById('standingsBody').innerHTML =
+        '<tr><td colspan="6" style="text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Failed to load data.</td></tr>';
+    });
+  }
+
+  function render(standingsData, scheduleData) {
+    var allTeams   = standingsData.standings;
+    var playoffTeams = allTeams.filter(function(t) { return t.rank <= PLAYOFF_CUTOFF; });
+    var weeks      = scheduleData.weeks;
+    var totalWeeks = scheduleData.totalWeeks;
+
+    // Build score lookup: teamId -> { 15: score, 16: score, 17: score }
+    var scoreMap = {};
+    playoffTeams.forEach(function(t) {
+      scoreMap[t.teamId] = { 15: 0, 16: 0, 17: 0 };
+    });
+
+    PLAYOFF_WEEKS.forEach(function(wk) {
+      var matchups = weeks[String(wk)] || [];
+      matchups.forEach(function(m) {
+        ['home', 'away'].forEach(function(side) {
+          var entry = m[side];
+          if (scoreMap[entry.teamId] !== undefined) {
+            scoreMap[entry.teamId][wk] = entry.score;
+          }
+        });
+      });
+    });
+
+    // Determine active display week
+    var activeWeek = null;
+    var isPreview  = false;
+    var anyLive    = false;
+
+    for (var i = PLAYOFF_WEEKS.length - 1; i >= 0; i--) {
+      var wk = PLAYOFF_WEEKS[i];
+      var matchups = weeks[String(wk)] || [];
+      if (matchups.length > 0) {
+        activeWeek = wk;
+        var hasUndecided = matchups.some(function(m) { return !m.completed; });
+        anyLive = hasUndecided;
+        break;
+      }
+    }
+
+    if (activeWeek === null) {
+      // No playoff weeks yet — fall back to most recent regular season week for preview
+      activeWeek = totalWeeks;
+      isPreview  = true;
+      anyLive    = false;
+    }
+
+    // Build live scores for active week
+    var liveScores = playoffTeams.map(function(t) {
+      var score = 0;
+      if (isPreview) {
+        // Find this team's score in the fallback week
+        var matchups = weeks[String(activeWeek)] || [];
+        matchups.forEach(function(m) {
+          ['home', 'away'].forEach(function(side) {
+            if (m[side].teamId === t.teamId) score = m[side].score;
+          });
+        });
+      } else {
+        score = scoreMap[t.teamId][activeWeek];
+      }
+      return { team: t, score: score };
+    });
+
+    liveScores.sort(function(a, b) { return b.score - a.score; });
+
+    // Update live week label
+    var weekLabel = isPreview
+      ? 'Week ' + activeWeek + ' Scores'
+      : 'Week ' + activeWeek + ' Scores';
+    document.getElementById('liveWeekLabel').textContent = weekLabel;
+    document.getElementById('previewTag').style.display = isPreview ? '' : 'none';
+
+    var liveDot    = document.getElementById('liveDot');
+    var liveStatus = document.getElementById('liveStatus');
+    if (anyLive) {
+      liveDot.classList.remove('inactive');
+      liveStatus.textContent = 'Live';
+    } else {
+      liveDot.classList.add('inactive');
+      liveStatus.textContent = 'Final';
+    }
+
+    // Render score cards
+    var grid = document.getElementById('scoreGrid');
+    grid.innerHTML = '';
+    liveScores.forEach(function(entry, idx) {
+      var isLeader = idx === 0 && entry.score > 0;
+      var card = document.createElement('div');
+      card.className = 'score-card' + (isLeader ? ' leader' : '');
+      card.innerHTML =
+        (isLeader ? '<div class="crown">&#127942;</div>' : '') +
+        '<div class="score-card-seed">Seed ' + entry.team.rank + '</div>' +
+        '<div class="score-card-team">' + entry.team.name + '</div>' +
+        '<div class="score-card-owner">' + entry.team.owner + '</div>' +
+        '<div class="score-card-score">' + (entry.score > 0 ? entry.score.toFixed(2) : '0.00') + '</div>' +
+        '<div class="score-card-week-rank">' + (entry.score > 0 ? ordinalize(idx + 1) + ' this week' : 'No score yet') + '</div>';
+      grid.appendChild(card);
+    });
+
+    // Build cumulative standings
+    var cumulativeTeams = playoffTeams.map(function(t) {
+      var wk15 = scoreMap[t.teamId][15];
+      var wk16 = scoreMap[t.teamId][16];
+      var wk17 = scoreMap[t.teamId][17];
+      var total = wk15 + wk16 + wk17;
+      return { team: t, wk15: wk15, wk16: wk16, wk17: wk17, total: total };
+    });
+    cumulativeTeams.sort(function(a, b) { return b.total - a.total; });
+
+    var tbody = document.getElementById('standingsBody');
+    tbody.innerHTML = '';
+    cumulativeTeams.forEach(function(entry, idx) {
+      var rank     = idx + 1;
+      var isLeader = rank === 1;
+      var tr = document.createElement('tr');
+      if (isLeader) tr.className = 'row-leader';
+      tr.innerHTML =
+        '<td class="rank">' + rank + '</td>' +
+        '<td>' +
+          '<div class="team-name">' + entry.team.name + '</div>' +
+          '<div class="owner-sm">' + entry.team.owner + '</div>' +
+        '</td>' +
+        '<td class="c hide-sm"><span class="wk-score ' + (entry.wk15 > 0 ? 'has-score' : 'empty') + '">' + fmt(entry.wk15) + '</span></td>' +
+        '<td class="c hide-sm"><span class="wk-score ' + (entry.wk16 > 0 ? 'has-score' : 'empty') + '">' + fmt(entry.wk16) + '</span></td>' +
+        '<td class="c hide-sm"><span class="wk-score ' + (entry.wk17 > 0 ? 'has-score' : 'empty') + '">' + fmt(entry.wk17) + '</span></td>' +
+        '<td class="c"><span class="total-score">' + (entry.total > 0 ? entry.total.toFixed(2) : '—') + '</span></td>';
+      tbody.appendChild(tr);
+    });
+
+    // Last updated
+    var now = new Date();
+    document.getElementById('lastUpdated').textContent =
+      'Updated ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  }
+
+  loadData();
+  setInterval(loadData, REFRESH_MS);
+</script>
+</body>
+</html>
