@@ -203,7 +203,7 @@
       background: rgba(255,255,255,0.05);
       border: 1px solid rgba(255,255,255,0.08);
       border-radius: 10px;
-      padding: 20px 20px 18px;
+      padding: 14px 16px 12px;
       position: relative;
       transition: background 0.15s;
       cursor: pointer;
@@ -231,11 +231,11 @@
     .score-card-owner {
       font-size: 0.72rem;
       color: rgba(255,255,255,0.4);
-      margin-bottom: 16px;
+      margin-bottom: 10px;
     }
     .score-card-score {
       font-family: 'Oswald', sans-serif;
-      font-size: 2rem;
+      font-size: 1.5rem;
       font-weight: 700;
       line-height: 1;
       color: #fff;
@@ -627,7 +627,6 @@
 
       card.innerHTML =
         (isLeader ? '<div class="crown">&#127942;</div>' : '') +
-        '<div class="score-card-seed">Seed ' + entry.team.rank + '</div>' +
         '<div class="score-card-team">' + entry.team.name + '</div>' +
         '<div class="score-card-owner">' + entry.team.owner + '</div>' +
         '<div class="score-card-score">' + (entry.score > 0 ? entry.score.toFixed(2) : '0.00') + '</div>' +
