@@ -329,15 +329,6 @@
     .roster-pts.zero { color: rgba(255,255,255,0.25); }
     .roster-pts.live { color: #22c55e; }
 
-    .card-updated {
-      font-size: 0.62rem;
-      color: rgba(255,255,255,0.2);
-      text-align: right;
-      margin-top: 10px;
-      padding-top: 8px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-    }
-
     /* ── Cumulative standings table ── */
     .table-wrap {
       background: rgba(255,255,255,0.04);
@@ -460,6 +451,7 @@
           <div class="live-dot" id="liveDot"></div>
           <span id="liveStatus">Loading...</span>
         </div>
+        <span id="headerUpdated" style="font-size:0.68rem;color:rgba(255,255,255,0.25);font-family:'Oswald',sans-serif;"></span>
       </div>
     </div>
     <div class="score-grid" id="scoreGrid">
@@ -691,7 +683,7 @@
             '</div>' +
             '<div class="card-roster">' + rosterHtml + '</div>'
           : '') +
-        '<div class="card-updated">' + updatedText + '</div>';
+        '';
 
       if (starters.length > 0) {
         card.addEventListener('click', function() { card.classList.toggle('open'); });
@@ -730,7 +722,7 @@
       tbody.appendChild(tr);
     });
 
-    // Last updated
+    document.getElementById('headerUpdated').textContent = updatedText;
     document.getElementById('lastUpdated').textContent = updatedText;
   }
 
