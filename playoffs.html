@@ -383,10 +383,11 @@
     tbody tr.row-leader .total-score { color: var(--gold); }
 
     .last-updated {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       color: rgba(255,255,255,0.3);
       text-align: right;
-      margin-top: 10px;
+      padding: 10px 16px;
+      border-top: 1px solid rgba(255,255,255,0.06);
     }
 
     .hide-sm { }
@@ -473,8 +474,8 @@
         <tr><td colspan="6" style="text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Loading...</td></tr>
       </tbody>
     </table>
+    <div class="last-updated" id="lastUpdated"></div>
   </div>
-  <div class="last-updated" id="lastUpdated"></div>
 
 </div>
 
@@ -679,7 +680,7 @@
     // Last updated
     var now = new Date();
     document.getElementById('lastUpdated').textContent =
-      'Updated ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      'Updated ' + now.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ' at ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
   }
 
   loadData();
