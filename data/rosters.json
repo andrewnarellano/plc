@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 22.4
+          "points": 22.6
         },
         {
           "slot": "RB",
@@ -309,13 +309,13 @@
           "slot": "RB",
           "name": "Zach Charbonnet",
           "proTeamId": 26,
-          "points": 15.1
+          "points": 15.9
         },
         {
           "slot": "WR",
           "name": "Jaxon Smith-Njigba",
           "proTeamId": 26,
-          "points": 12.9
+          "points": 14.9
         },
         {
           "slot": "WR",
@@ -483,7 +483,7 @@
           "slot": "RB",
           "name": "Christian McCaffrey",
           "proTeamId": 25,
-          "points": 10.4
+          "points": 10.9
         },
         {
           "slot": "WR",
