@@ -133,20 +133,42 @@
       padding: 0 20px;
     }
 
-    /* Week selector */
-    .week-selector {
+    /* Selectors */
+    .selectors {
       display: flex;
       justify-content: center;
+      align-items: center;
+      gap: 12px;
       margin-bottom: 36px;
+      flex-wrap: wrap;
     }
-    .week-select {
+    .selector-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .selector-label {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      white-space: nowrap;
+    }
+    .selector-divider {
+      width: 1px;
+      height: 28px;
+      background: rgba(255,255,255,0.12);
+    }
+    .schedule-select {
       background: rgba(255,255,255,0.08);
       border: 1px solid rgba(255,255,255,0.2);
       color: #fff;
       border-radius: 6px;
-      padding: 10px 40px 10px 16px;
+      padding: 8px 36px 8px 14px;
       font-family: 'Oswald', sans-serif;
-      font-size: 0.95rem;
+      font-size: 0.88rem;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.5px;
@@ -155,10 +177,13 @@
       -webkit-appearance: none;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23F5A623' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
-      background-position: right 14px center;
-      min-width: 220px;
+      background-position: right 12px center;
+      transition: border-color 0.15s;
     }
-    .week-select option { background: #0B2D5E; color: #fff; }
+    .schedule-select:hover { border-color: var(--gold); }
+    .schedule-select:focus { outline: none; border-color: var(--gold); }
+    .schedule-select option { background: #0B2D5E; color: #fff; }
+    #weekSelect { min-width: 190px; }
 
     /* Week content */
     .week-panel { display: none; }
@@ -259,114 +284,135 @@
 
 <div class="page-hero">
   <div class="page-title">Schedule</div>
-  <div class="page-subtitle">2025 Season</div>
+  <div class="page-subtitle" id="seasonSubtitle">2026 Season</div>
   <div class="divider"></div>
 </div>
 
 <div class="container">
-  <div class="week-selector">
-    <select class="week-select" id="weekSelector"></select>
+  <div class="selectors">
+    <div class="selector-group">
+      <span class="selector-label">Season</span>
+      <select class="schedule-select" id="seasonSelect">
+        <option value="2026" selected>2026</option>
+        <option value="2025">2025</option>
+      </select>
+    </div>
+    <div class="selector-divider"></div>
+    <div class="selector-group">
+      <span class="selector-label">Week</span>
+      <select class="schedule-select" id="weekSelect"></select>
+    </div>
   </div>
   <div id="weekPanels"></div>
 </div>
 
 <script>
+  var CURRENT_SEASON = 2026;
+
   document.getElementById('hamburger').addEventListener('click', function(e) {
     e.stopPropagation();
     document.getElementById('navDropdown').classList.toggle('open');
   });
-  document.addEventListener('click', () => {
+  document.addEventListener('click', function() {
     document.getElementById('navDropdown').classList.remove('open');
   });
 
-  var selectorEl = document.getElementById('weekSelector');
-  var panelsEl = document.getElementById('weekPanels');
+  var seasonSelect = document.getElementById('seasonSelect');
+  var weekSelect   = document.getElementById('weekSelect');
+  var panelsEl     = document.getElementById('weekPanels');
 
-  fetch('./data/schedule.json')
-    .then(function(res) { return res.json(); })
-    .then(function(data) {
-      var totalWeeks = data.totalWeeks;
-      var regularSeasonWeeks = data.regularSeasonWeeks;
+  function dataFileForSeason(year) {
+    return year === CURRENT_SEASON ? './data/schedule.json' : './data/schedule_' + year + '.json';
+  }
 
-      selectorEl.innerHTML = '';
-      panelsEl.innerHTML = '';
+  function buildMatchupCard(matchup) {
+    var away = matchup.away;
+    var home = matchup.home;
+    var awayName = away.winner ? '<strong>' + away.name + '</strong>' : away.name;
+    var homeName = home.winner ? '<strong>' + home.name + '</strong>' : home.name;
+    var awayScore = matchup.completed ? '<div class="matchup-score">' + away.score.toFixed(2) + '</div>' : '';
+    var homeScore = matchup.completed ? '<div class="matchup-score">' + home.score.toFixed(2) + '</div>' : '';
+    return '<div class="matchup-card">' +
+      '<div class="matchup-row"><div class="matchup-team">' + awayName + '</div>' + awayScore + '</div>' +
+      '<div class="matchup-vs">vs</div>' +
+      '<div class="matchup-row"><div class="matchup-team">' + homeName + '</div>' + homeScore + '</div>' +
+    '</div>';
+  }
 
-      var lastPlayedWeek = 1;
-      for (var w = 1; w <= totalWeeks; w++) {
-        var matchupsCheck = data.weeks[String(w)] || [];
-        if (matchupsCheck.some(function(m) { return m.completed; })) lastPlayedWeek = w;
-      }
+  function showWeek(weekNum) {
+    document.querySelectorAll('.week-panel').forEach(function(p) { p.classList.remove('visible'); });
+    var target = document.querySelector('.week-panel[data-week="' + weekNum + '"]');
+    if (target) target.classList.add('visible');
+  }
 
-      for (var w = 1; w <= totalWeeks; w++) {
-        var optLabel = w <= regularSeasonWeeks
-          ? 'Week ' + w
-          : 'Playoffs — Week ' + w;
+  function loadSeason(year) {
+    document.getElementById('seasonSubtitle').textContent = year + ' Season';
+    weekSelect.innerHTML = '';
+    panelsEl.innerHTML = '<p style="text-align:center;color:rgba(255,255,255,0.4);padding:32px;">Loading...</p>';
 
-        var opt = document.createElement('option');
-        opt.value = w;
-        opt.textContent = optLabel;
-        if (w === lastPlayedWeek) opt.selected = true;
-        selectorEl.appendChild(opt);
+    fetch(dataFileForSeason(year))
+      .then(function(res) { return res.json(); })
+      .then(function(data) {
+        var total   = data.totalWeeks;
+        var regular = data.regularSeasonWeeks;
 
-        // Build week panel
-        var panel = document.createElement('div');
-        panel.className = 'week-panel' + (w === lastPlayedWeek ? ' visible' : '');
-        panel.dataset.week = w;
+        // Find last week with any completed game
+        var lastPlayed = 1;
+        for (var w = 1; w <= total; w++) {
+          var ms = data.weeks[String(w)] || [];
+          if (ms.some(function(m) { return m.completed; })) lastPlayed = w;
+        }
 
-        var headerLabel = w <= regularSeasonWeeks
-          ? 'Week ' + w + ' Matchups'
-          : 'Playoffs — Week ' + w + ' Matchups';
+        // Build week dropdown
+        weekSelect.innerHTML = '';
+        for (var w = 1; w <= total; w++) {
+          var opt = document.createElement('option');
+          opt.value = w;
+          opt.textContent = w <= regular ? 'Week ' + w : 'Playoffs — Week ' + w;
+          if (w === lastPlayed) opt.selected = true;
+          weekSelect.appendChild(opt);
+        }
 
-        var label = document.createElement('div');
-        label.className = 'week-header';
-        label.textContent = headerLabel;
-        panel.appendChild(label);
+        // Build all week panels
+        panelsEl.innerHTML = '';
+        for (var w = 1; w <= total; w++) {
+          var panel = document.createElement('div');
+          panel.className = 'week-panel' + (w === lastPlayed ? ' visible' : '');
+          panel.dataset.week = w;
 
-        var list = document.createElement('div');
-        list.className = 'matchup-list';
+          var headerText = w <= regular ? 'Week ' + w + ' Matchups' : 'Playoffs — Week ' + w + ' Matchups';
+          var label = document.createElement('div');
+          label.className = 'week-header';
+          label.textContent = headerText;
+          panel.appendChild(label);
 
-        var matchups = data.weeks[String(w)] || [];
-        matchups.forEach(function(matchup) {
-          var away = matchup.away;
-          var home = matchup.home;
-
-          var awayNameHtml = away.winner ? '<strong>' + away.name + '</strong>' : away.name;
-          var homeNameHtml = home.winner ? '<strong>' + home.name + '</strong>' : home.name;
-
-          var awayScoreHtml = '';
-          var homeScoreHtml = '';
-          if (matchup.completed) {
-            awayScoreHtml = '<div class="matchup-score">' + away.score.toFixed(2) + '</div>';
-            homeScoreHtml = '<div class="matchup-score">' + home.score.toFixed(2) + '</div>';
+          var list = document.createElement('div');
+          list.className = 'matchup-list';
+          var matchups = data.weeks[String(w)] || [];
+          if (matchups.length === 0) {
+            list.innerHTML = '<p style="text-align:center;color:rgba(255,255,255,0.3);padding:24px 0;">No matchups this week.</p>';
+          } else {
+            matchups.forEach(function(m) { list.innerHTML += buildMatchupCard(m); });
           }
-
-          list.innerHTML +=
-            '<div class="matchup-card">' +
-              '<div class="matchup-row">' +
-                '<div class="matchup-team">' + awayNameHtml + '</div>' +
-                awayScoreHtml +
-              '</div>' +
-              '<div class="matchup-row">' +
-                '<div class="matchup-team">' + homeNameHtml + '</div>' +
-                homeScoreHtml +
-              '</div>' +
-            '</div>';
-        });
-
-        panel.appendChild(list);
-        panelsEl.appendChild(panel);
-      }
-
-      selectorEl.addEventListener('change', function() {
-        var w = selectorEl.value;
-        document.querySelectorAll('.week-panel').forEach(function(p) { p.classList.remove('visible'); });
-        document.querySelector('.week-panel[data-week="' + w + '"]').classList.add('visible');
+          panel.appendChild(list);
+          panelsEl.appendChild(panel);
+        }
+      })
+      .catch(function() {
+        weekSelect.innerHTML = '';
+        panelsEl.innerHTML = '<p style="text-align:center;color:rgba(255,255,255,0.4);padding:32px;">Failed to load schedule.</p>';
       });
-    })
-    .catch(function() {
-      selectorEl.innerHTML = '';
-      panelsEl.innerHTML = '<p style="text-align:center;color:rgba(255,255,255,0.4);padding:32px;">Failed to load schedule.</p>';
-    });
+  }
+
+  seasonSelect.addEventListener('change', function() {
+    loadSeason(parseInt(this.value));
+  });
+
+  weekSelect.addEventListener('change', function() {
+    showWeek(parseInt(this.value));
+  });
+
+  loadSeason(CURRENT_SEASON);
 </script>
 </body>
 </html>
