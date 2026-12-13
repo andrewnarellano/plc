@@ -171,7 +171,7 @@
           "slot": "D/ST",
           "name": "49ers D/ST",
           "proTeamId": 25,
-          "points": 12.0
+          "points": 13.0
         }
       ]
     },
@@ -309,13 +309,13 @@
           "slot": "RB",
           "name": "Zach Charbonnet",
           "proTeamId": 26,
-          "points": 11.6
+          "points": 12.0
         },
         {
           "slot": "WR",
           "name": "Jaxon Smith-Njigba",
           "proTeamId": 26,
-          "points": 2.2
+          "points": 3.9
         },
         {
           "slot": "WR",
@@ -437,7 +437,7 @@
           "slot": "WR",
           "name": "Ladd McConkey",
           "proTeamId": 24,
-          "points": 10.5
+          "points": 11.3
         },
         {
           "slot": "TE",
