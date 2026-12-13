@@ -297,14 +297,27 @@
       width: 34px;
       flex-shrink: 0;
     }
-    .roster-name {
+    .roster-info {
       flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+    .roster-name {
       color: rgba(255,255,255,0.8);
       min-width: 0;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
       font-size: 0.78rem;
+    }
+    .roster-game {
+      font-size: 0.63rem;
+      color: rgba(255,255,255,0.28);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .roster-pts {
       font-family: 'Oswald', sans-serif;
@@ -314,6 +327,7 @@
       flex-shrink: 0;
     }
     .roster-pts.zero { color: rgba(255,255,255,0.25); }
+    .roster-pts.live { color: #22c55e; }
 
     /* ── Cumulative standings table ── */
     .table-wrap {
@@ -492,13 +506,43 @@
   }
 
 
+  function buildGameLookup(scoreboard) {
+    var lookup = {};
+    if (!scoreboard || !scoreboard.events) return lookup;
+    scoreboard.events.forEach(function(event) {
+      var comp = event.competitions && event.competitions[0];
+      if (!comp) return;
+      var statusType = event.status && event.status.type;
+      var state       = statusType && statusType.state || '';
+      var shortDetail = statusType && statusType.shortDetail || '';
+      var competitors = comp.competitors || [];
+      if (competitors.length < 2) return;
+      var home = competitors.find(function(c) { return c.homeAway === 'home'; });
+      var away = competitors.find(function(c) { return c.homeAway === 'away'; });
+      if (!home || !away) return;
+      var homeId   = parseInt(home.team.id);
+      var awayId   = parseInt(away.team.id);
+      var homeAbbr = home.team.abbreviation;
+      var awayAbbr = away.team.abbreviation;
+      var dayPrefix = state === 'pre'
+        ? new Date(event.date).toLocaleDateString([], { weekday: 'short' }) + ' · '
+        : '';
+      var timeLabel = dayPrefix + shortDetail;
+      lookup[homeId] = { opponent: 'vs ' + awayAbbr, timeLabel: timeLabel, state: state };
+      lookup[awayId] = { opponent: '@ '  + homeAbbr, timeLabel: timeLabel, state: state };
+    });
+    return lookup;
+  }
+
   function loadData() {
     Promise.all([
       fetch(bust('./data/standings.json')).then(function(r) { return r.json(); }),
       fetch(bust('./data/schedule.json')).then(function(r) { return r.json(); }),
-      fetch(bust('./data/rosters.json')).then(function(r) { return r.json(); }).catch(function() { return null; })
+      fetch(bust('./data/rosters.json')).then(function(r) { return r.json(); }).catch(function() { return null; }),
+      fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard')
+        .then(function(r) { return r.json(); }).catch(function() { return null; })
     ]).then(function(results) {
-      render(results[0], results[1], results[2]);
+      render(results[0], results[1], results[2], results[3]);
     }).catch(function() {
       document.getElementById('scoreGrid').innerHTML =
         '<div style="grid-column:1/-1;text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Failed to load data.</div>';
@@ -507,7 +551,8 @@
     });
   }
 
-  function render(standingsData, scheduleData, rosterData) {
+  function render(standingsData, scheduleData, rosterData, scoreboard) {
+    var gameLookup = buildGameLookup(scoreboard);
     var allTeams   = standingsData.standings;
     var playoffTeams = allTeams.filter(function(t) { return t.rank <= PLAYOFF_CUTOFF; });
     var weeks      = scheduleData.weeks;
@@ -604,11 +649,20 @@
       var rosterHtml = '';
       if (starters.length > 0) {
         starters.forEach(function(p) {
+          var gameInfo = gameLookup[p.proTeamId];
+          var gameLine = gameInfo
+            ? '<span class="roster-game">' + gameInfo.opponent + ' · ' + gameInfo.timeLabel + '</span>'
+            : '';
+          var isLive  = gameInfo && gameInfo.state === 'in';
+          var ptsClass = isLive ? ' live' : (p.points === 0 ? ' zero' : '');
           rosterHtml +=
             '<div class="roster-row">' +
               '<span class="roster-slot">' + p.slot + '</span>' +
-              '<span class="roster-name">' + p.name + '</span>' +
-              '<span class="roster-pts' + (p.points === 0 ? ' zero' : '') + '">' + p.points.toFixed(2) + '</span>' +
+              '<div class="roster-info">' +
+                '<span class="roster-name">' + p.name + '</span>' +
+                gameLine +
+              '</div>' +
+              '<span class="roster-pts' + ptsClass + '">' + p.points.toFixed(2) + '</span>' +
             '</div>';
         });
       }

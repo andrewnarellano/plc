@@ -144,10 +144,11 @@ def build_rosters(roster_data, scoring_period_id):
                 continue
             pe = e["playerPoolEntry"]
             starters.append({
-                "slotId": slot_id,
-                "slot":   SLOT_NAMES.get(slot_id, str(slot_id)),
-                "name":   pe["player"]["fullName"],
-                "points": actual_points(pe["player"], scoring_period_id),
+                "slotId":    slot_id,
+                "slot":      SLOT_NAMES.get(slot_id, str(slot_id)),
+                "name":      pe["player"]["fullName"],
+                "proTeamId": pe["player"].get("proTeamId", 0),
+                "points":    actual_points(pe["player"], scoring_period_id),
             })
         starters.sort(key=lambda x: SLOT_ORDER.index(x["slotId"]) if x["slotId"] in SLOT_ORDER else 99)
         for s in starters:
