@@ -498,6 +498,8 @@
     document.getElementById('navDropdown').classList.remove('open');
   });
 
+  var RAW = 'https://raw.githubusercontent.com/andrewnarellano/plc/main';
+
   function bust(url) {
     return url + '?v=' + Date.now();
   }
@@ -537,9 +539,9 @@
 
   function loadData() {
     Promise.all([
-      fetch(bust('./data/standings.json')).then(function(r) { return r.json(); }),
-      fetch(bust('./data/schedule.json')).then(function(r) { return r.json(); }),
-      fetch(bust('./data/rosters.json')).then(function(r) { return r.json(); }).catch(function() { return null; }),
+      fetch(bust(RAW + '/data/standings.json')).then(function(r) { return r.json(); }),
+      fetch(bust(RAW + '/data/schedule.json')).then(function(r) { return r.json(); }),
+      fetch(bust(RAW + '/data/rosters.json')).then(function(r) { return r.json(); }).catch(function() { return null; }),
       fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard')
         .then(function(r) { return r.json(); }).catch(function() { return null; })
     ]).then(function(results) {

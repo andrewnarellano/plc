@@ -321,8 +321,10 @@
   var weekSelect   = document.getElementById('weekSelect');
   var panelsEl     = document.getElementById('weekPanels');
 
+  var RAW = 'https://raw.githubusercontent.com/andrewnarellano/plc/main';
+
   function dataFileForSeason(year) {
-    return year === CURRENT_SEASON ? './data/schedule.json' : './data/schedule_' + year + '.json';
+    return year === CURRENT_SEASON ? RAW + '/data/schedule.json' : RAW + '/data/schedule_' + year + '.json';
   }
 
   function buildMatchupCard(matchup) {

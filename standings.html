@@ -327,8 +327,10 @@
 
   var CURRENT_SEASON = 2026;
 
+  var RAW = 'https://raw.githubusercontent.com/andrewnarellano/plc/main';
+
   function dataFileForSeason(year) {
-    return year === CURRENT_SEASON ? './data/standings.json' : './data/standings_' + year + '.json';
+    return year === CURRENT_SEASON ? RAW + '/data/standings.json' : RAW + '/data/standings_' + year + '.json';
   }
 
   function loadStandings(year) {
