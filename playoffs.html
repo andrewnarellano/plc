@@ -247,15 +247,6 @@
       font-size: 1.1rem;
       opacity: 0.9;
     }
-    .score-card-week-rank {
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: rgba(255,255,255,0.3);
-      margin-top: 6px;
-    }
 
     /* ── Expand toggle ── */
     .card-expand-toggle {
@@ -500,10 +491,6 @@
     return val > 0 ? val.toFixed(2) : '—';
   }
 
-  function ordinalize(n) {
-    var s = ['th','st','nd','rd'], v = n % 100;
-    return n + (s[(v - 20) % 10] || s[v] || s[0]);
-  }
 
   function loadData() {
     Promise.all([
@@ -631,7 +618,6 @@
         '<div class="score-card-team">' + entry.team.name + '</div>' +
         '<div class="score-card-owner">' + entry.team.owner + '</div>' +
         '<div class="score-card-score">' + entry.displayScore.toFixed(2) + '</div>' +
-        '<div class="score-card-week-rank">' + (entry.displayScore > 0 ? ordinalize(idx + 1) + ' this week' : 'No score yet') + '</div>' +
         (starters.length > 0
           ? '<div class="card-expand-toggle">' +
               '<span class="toggle-label">Lineup</span>' +
