@@ -125,6 +125,14 @@ def build_schedule(teams_data, schedule):
     return {"totalWeeks": total_weeks, "regularSeasonWeeks": REGULAR_SEASON_WEEKS, "weeks": weeks}
 
 
+def actual_points(player, scoring_period_id):
+    """Return actual scored points for the given period, or 0 if not yet played."""
+    for s in player.get("stats", []):
+        if s.get("statSourceId") == 0 and s.get("scoringPeriodId") == scoring_period_id:
+            return round(s.get("appliedTotal", 0), 2)
+    return 0.0
+
+
 def build_rosters(roster_data, scoring_period_id):
     teams = {}
     for team in roster_data["teams"]:
@@ -139,7 +147,7 @@ def build_rosters(roster_data, scoring_period_id):
                 "slotId": slot_id,
                 "slot":   SLOT_NAMES.get(slot_id, str(slot_id)),
                 "name":   pe["player"]["fullName"],
-                "points": round(pe.get("appliedStatTotal", 0), 2),
+                "points": actual_points(pe["player"], scoring_period_id),
             })
         starters.sort(key=lambda x: SLOT_ORDER.index(x["slotId"]) if x["slotId"] in SLOT_ORDER else 99)
         for s in starters:
