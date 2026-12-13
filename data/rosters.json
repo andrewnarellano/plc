@@ -181,7 +181,7 @@
           "slot": "QB",
           "name": "Fernando Mendoza",
           "proTeamId": 13,
-          "points": 2.3
+          "points": 4.3
         },
         {
           "slot": "RB",
@@ -211,7 +211,7 @@
           "slot": "TE",
           "name": "Brock Bowers",
           "proTeamId": 13,
-          "points": 2.0
+          "points": 3.1
         },
         {
           "slot": "Flex",
@@ -245,7 +245,7 @@
           "slot": "RB",
           "name": "Cam Skattebo",
           "proTeamId": 19,
-          "points": 3.1
+          "points": 4.1
         },
         {
           "slot": "RB",
@@ -275,7 +275,7 @@
           "slot": "Flex",
           "name": "Ashton Jeanty",
           "proTeamId": 13,
-          "points": 3.6
+          "points": 4.5
         },
         {
           "slot": "Flex",
@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 11.5
+          "points": 18.4
         },
         {
           "slot": "RB",
@@ -385,7 +385,7 @@
           "slot": "TE",
           "name": "Michael Mayer",
           "proTeamId": 13,
-          "points": 1.5
+          "points": 2.1
         },
         {
           "slot": "Flex",
@@ -431,7 +431,7 @@
           "slot": "WR",
           "name": "Malik Nabers",
           "proTeamId": 19,
-          "points": 2.1
+          "points": 3.6
         },
         {
           "slot": "WR",
@@ -461,7 +461,7 @@
           "slot": "D/ST",
           "name": "Seahawks D/ST",
           "proTeamId": 26,
-          "points": 11.5
+          "points": 12.5
         }
       ]
     },
@@ -483,7 +483,7 @@
           "slot": "RB",
           "name": "Christian McCaffrey",
           "proTeamId": 25,
-          "points": 1.2
+          "points": 3.7
         },
         {
           "slot": "WR",
