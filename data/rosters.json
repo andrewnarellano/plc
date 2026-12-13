@@ -7,31 +7,31 @@
           "slot": "QB",
           "name": "Caleb Williams",
           "proTeamId": 3,
-          "points": 0.8
+          "points": 19.2
         },
         {
           "slot": "RB",
           "name": "Kenneth Walker III",
           "proTeamId": 12,
-          "points": 0.0
+          "points": 9.1
         },
         {
           "slot": "RB",
           "name": "Jonah Coleman",
           "proTeamId": 7,
-          "points": 1.2
+          "points": 3.6
         },
         {
           "slot": "WR",
           "name": "Chris Olave",
           "proTeamId": 18,
-          "points": 0.0
+          "points": 20.5
         },
         {
           "slot": "WR",
           "name": "Amon-Ra St. Brown",
           "proTeamId": 8,
-          "points": 2.9
+          "points": 17.7
         },
         {
           "slot": "TE",
@@ -43,19 +43,19 @@
           "slot": "Flex",
           "name": "Tee Higgins",
           "proTeamId": 4,
-          "points": 2.5
+          "points": 4.4
         },
         {
           "slot": "Flex",
           "name": "Dylan Sampson",
           "proTeamId": 5,
-          "points": 1.3
+          "points": 13.1
         },
         {
           "slot": "D/ST",
           "name": "Browns D/ST",
           "proTeamId": 5,
-          "points": 13.0
+          "points": 12.0
         }
       ]
     },
@@ -65,13 +65,13 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 0.4
+          "points": 10.5
         },
         {
           "slot": "RB",
           "name": "Chuba Hubbard",
           "proTeamId": 29,
-          "points": 1.1
+          "points": 30.7
         },
         {
           "slot": "RB",
@@ -89,7 +89,7 @@
           "slot": "WR",
           "name": "KC Concepcion",
           "proTeamId": 5,
-          "points": 1.0
+          "points": 12.4
         },
         {
           "slot": "TE",
@@ -101,7 +101,7 @@
           "slot": "Flex",
           "name": "Breece Hall",
           "proTeamId": 20,
-          "points": 0.0
+          "points": 6.6
         },
         {
           "slot": "Flex",
@@ -113,7 +113,7 @@
           "slot": "D/ST",
           "name": "Eagles D/ST",
           "proTeamId": 21,
-          "points": 13.0
+          "points": 3.5
         }
       ]
     },
@@ -123,25 +123,25 @@
           "slot": "QB",
           "name": "C.J. Stroud",
           "proTeamId": 34,
-          "points": 2.4
+          "points": 14.3
         },
         {
           "slot": "RB",
           "name": "Saquon Barkley",
           "proTeamId": 21,
-          "points": 0.5
+          "points": 5.6
         },
         {
           "slot": "RB",
           "name": "Derrick Henry",
           "proTeamId": 33,
-          "points": 0.0
+          "points": 8.2
         },
         {
           "slot": "WR",
           "name": "Emeka Egbuka",
           "proTeamId": 27,
-          "points": 0.0
+          "points": 2.8
         },
         {
           "slot": "WR",
@@ -159,13 +159,13 @@
           "slot": "Flex",
           "name": "Samaje Perine",
           "proTeamId": 4,
-          "points": 0.0
+          "points": 2.1
         },
         {
           "slot": "Flex",
           "name": "Devaughn Vele",
           "proTeamId": 18,
-          "points": 0.0
+          "points": 3.8
         },
         {
           "slot": "D/ST",
@@ -187,19 +187,19 @@
           "slot": "RB",
           "name": "Travis Etienne Jr.",
           "proTeamId": 18,
-          "points": 0.0
+          "points": 6.1
         },
         {
           "slot": "RB",
           "name": "Tony Pollard",
           "proTeamId": 10,
-          "points": 0.0
+          "points": 6.0
         },
         {
           "slot": "WR",
           "name": "Jameson Williams",
           "proTeamId": 8,
-          "points": 0.0
+          "points": 26.7
         },
         {
           "slot": "WR",
@@ -217,13 +217,13 @@
           "slot": "Flex",
           "name": "Chase Brown",
           "proTeamId": 4,
-          "points": 0.8
+          "points": 18.1
         },
         {
           "slot": "Flex",
           "name": "RJ Harvey",
           "proTeamId": 7,
-          "points": 1.6
+          "points": 7.4
         },
         {
           "slot": "D/ST",
@@ -239,7 +239,7 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 0.0
+          "points": 5.2
         },
         {
           "slot": "RB",
@@ -251,7 +251,7 @@
           "slot": "RB",
           "name": "Bucky Irving",
           "proTeamId": 27,
-          "points": 0.0
+          "points": 7.4
         },
         {
           "slot": "WR",
@@ -263,13 +263,13 @@
           "slot": "WR",
           "name": "Nico Collins",
           "proTeamId": 34,
-          "points": 5.9
+          "points": 11.8
         },
         {
           "slot": "TE",
           "name": "Juwan Johnson",
           "proTeamId": 18,
-          "points": 0.0
+          "points": 9.5
         },
         {
           "slot": "Flex",
@@ -281,13 +281,13 @@
           "slot": "Flex",
           "name": "Jaylen Waddle",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 5.1
         },
         {
           "slot": "D/ST",
           "name": "Broncos D/ST",
           "proTeamId": 7,
-          "points": 13.0
+          "points": 6.5
         }
       ]
     },
@@ -321,19 +321,19 @@
           "slot": "WR",
           "name": "Tetairoa McMillan",
           "proTeamId": 29,
-          "points": 0.0
+          "points": 13.2
         },
         {
           "slot": "TE",
           "name": "Travis Kelce",
           "proTeamId": 12,
-          "points": 0.0
+          "points": 17.8
         },
         {
           "slot": "Flex",
           "name": "Rome Odunze",
           "proTeamId": 3,
-          "points": 3.4
+          "points": 8.3
         },
         {
           "slot": "Flex",
@@ -355,31 +355,31 @@
           "slot": "QB",
           "name": "Joe Burrow",
           "proTeamId": 4,
-          "points": 0.8
+          "points": 13.6
         },
         {
           "slot": "RB",
           "name": "Braelon Allen",
           "proTeamId": 20,
-          "points": 0.0
+          "points": 7.6
         },
         {
           "slot": "RB",
           "name": "Emmett Johnson",
           "proTeamId": 12,
-          "points": 0.0
+          "points": 0.4
         },
         {
           "slot": "WR",
           "name": "Drake London",
           "proTeamId": 1,
-          "points": 0.0
+          "points": 17.7
         },
         {
           "slot": "WR",
           "name": "Pat Bryant",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 12.3
         },
         {
           "slot": "TE",
@@ -391,19 +391,19 @@
           "slot": "Flex",
           "name": "Zay Flowers",
           "proTeamId": 33,
-          "points": 0.0
+          "points": 18.8
         },
         {
           "slot": "Flex",
           "name": "Garrett Wilson",
           "proTeamId": 20,
-          "points": 0.0
+          "points": 6.2
         },
         {
           "slot": "D/ST",
           "name": "Buccaneers D/ST",
           "proTeamId": 27,
-          "points": 13.0
+          "points": 12.5
         }
       ]
     },
@@ -413,19 +413,19 @@
           "slot": "QB",
           "name": "Jared Goff",
           "proTeamId": 8,
-          "points": 0.6
+          "points": 27.8
         },
         {
           "slot": "RB",
           "name": "Audric Estime",
           "proTeamId": 18,
-          "points": 0.0
+          "points": 0.8
         },
         {
           "slot": "RB",
           "name": "Raheim Sanders",
           "proTeamId": 5,
-          "points": 0.0
+          "points": 20.6
         },
         {
           "slot": "WR",
@@ -443,7 +443,7 @@
           "slot": "TE",
           "name": "Sam LaPorta",
           "proTeamId": 8,
-          "points": 0.0
+          "points": 4.3
         },
         {
           "slot": "Flex",
@@ -471,13 +471,13 @@
           "slot": "QB",
           "name": "Bryce Young",
           "proTeamId": 29,
-          "points": 0.6
+          "points": 35.5
         },
         {
           "slot": "RB",
           "name": "Jonathan Taylor",
           "proTeamId": 11,
-          "points": 0.4
+          "points": 19.7
         },
         {
           "slot": "RB",
@@ -489,13 +489,13 @@
           "slot": "WR",
           "name": "Carnell Tate",
           "proTeamId": 10,
-          "points": 0.0
+          "points": 11.4
         },
         {
           "slot": "WR",
           "name": "Luther Burden III",
           "proTeamId": 3,
-          "points": 0.0
+          "points": 14.1
         },
         {
           "slot": "TE",
@@ -513,13 +513,13 @@
           "slot": "Flex",
           "name": "Sione Vaki",
           "proTeamId": 8,
-          "points": 0.2
+          "points": 5.4
         },
         {
           "slot": "D/ST",
           "name": "Panthers D/ST",
           "proTeamId": 29,
-          "points": 13.0
+          "points": 4.0
         }
       ]
     },
@@ -565,19 +565,19 @@
           "slot": "Flex",
           "name": "Makai Lemon",
           "proTeamId": 21,
-          "points": 0.0
+          "points": 5.3
         },
         {
           "slot": "Flex",
           "name": "Kyle Monangai",
           "proTeamId": 3,
-          "points": 1.3
+          "points": 13.3
         },
         {
           "slot": "D/ST",
           "name": "Lions D/ST",
           "proTeamId": 8,
-          "points": 13.0
+          "points": 11.0
         }
       ]
     },
@@ -587,13 +587,13 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 0.0
+          "points": 13.8
         },
         {
           "slot": "RB",
           "name": "Bijan Robinson",
           "proTeamId": 1,
-          "points": 0.1
+          "points": 4.5
         },
         {
           "slot": "RB",
@@ -605,19 +605,19 @@
           "slot": "WR",
           "name": "Rashee Rice",
           "proTeamId": 12,
-          "points": 0.0
+          "points": 2.0
         },
         {
           "slot": "WR",
           "name": "Stefon Diggs",
           "proTeamId": 28,
-          "points": 0.0
+          "points": 4.3
         },
         {
           "slot": "TE",
           "name": "Tyler Warren",
           "proTeamId": 11,
-          "points": 0.0
+          "points": 3.2
         },
         {
           "slot": "Flex",
@@ -635,7 +635,7 @@
           "slot": "D/ST",
           "name": "Bears D/ST",
           "proTeamId": 3,
-          "points": 13.0
+          "points": 4.0
         }
       ]
     },
@@ -657,13 +657,13 @@
           "slot": "RB",
           "name": "Justice Hill",
           "proTeamId": 33,
-          "points": 0.0
+          "points": 11.0
         },
         {
           "slot": "WR",
           "name": "Ja'Marr Chase",
           "proTeamId": 4,
-          "points": 0.9
+          "points": 11.5
         },
         {
           "slot": "WR",
@@ -681,13 +681,13 @@
           "slot": "Flex",
           "name": "Austin Ekeler",
           "proTeamId": 28,
-          "points": 0.0
+          "points": 8.3
         },
         {
           "slot": "Flex",
           "name": "Greg Dulcich",
           "proTeamId": 15,
-          "points": 0.0
+          "points": 4.0
         },
         {
           "slot": "D/ST",
