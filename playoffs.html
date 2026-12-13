@@ -194,8 +194,8 @@
 
     /* ── Live score cards ── */
     .score-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      display: flex;
+      flex-direction: column;
       gap: 12px;
       margin-bottom: 48px;
     }
@@ -394,11 +394,7 @@
       .nav-buttons { display: none; }
       .hamburger { display: block; }
     }
-    @media (max-width: 640px) {
-      .score-grid { grid-template-columns: 1fr 1fr; }
-    }
     @media (max-width: 420px) {
-      .score-grid { grid-template-columns: 1fr; }
       .hide-sm { display: none; }
       td, th { padding: 12px 10px; }
     }
