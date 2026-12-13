@@ -245,7 +245,7 @@
           "slot": "RB",
           "name": "Cam Skattebo",
           "proTeamId": 19,
-          "points": 4.4
+          "points": 4.3
         },
         {
           "slot": "RB",
@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 18.9
+          "points": 20.3
         },
         {
           "slot": "RB",
@@ -309,7 +309,7 @@
           "slot": "RB",
           "name": "Zach Charbonnet",
           "proTeamId": 26,
-          "points": 10.7
+          "points": 11.1
         },
         {
           "slot": "WR",
@@ -483,7 +483,7 @@
           "slot": "RB",
           "name": "Christian McCaffrey",
           "proTeamId": 25,
-          "points": 5.2
+          "points": 5.8
         },
         {
           "slot": "WR",
@@ -501,7 +501,7 @@
           "slot": "TE",
           "name": "Isaiah Likely",
           "proTeamId": 19,
-          "points": 12.1
+          "points": 12.2
         },
         {
           "slot": "Flex",
@@ -629,7 +629,7 @@
           "slot": "Flex",
           "name": "Mike Evans",
           "proTeamId": 25,
-          "points": 0.0
+          "points": 2.3
         },
         {
           "slot": "D/ST",
