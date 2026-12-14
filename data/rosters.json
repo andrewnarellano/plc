@@ -107,7 +107,7 @@
           "slot": "Flex",
           "name": "Josh Jacobs",
           "proTeamId": 9,
-          "points": 0.0
+          "points": 0.6
         },
         {
           "slot": "D/ST",
@@ -501,7 +501,7 @@
           "slot": "Flex",
           "name": "DJ Moore",
           "proTeamId": 2,
-          "points": -0.4
+          "points": -2.8
         },
         {
           "slot": "Flex",
@@ -523,7 +523,7 @@
           "slot": "QB",
           "name": "Jordan Love",
           "proTeamId": 9,
-          "points": 0.0
+          "points": 0.6
         },
         {
           "slot": "RB",
@@ -669,7 +669,7 @@
           "slot": "TE",
           "name": "Tucker Kraft",
           "proTeamId": 9,
-          "points": 0.0
+          "points": 2.3
         },
         {
           "slot": "Flex",
