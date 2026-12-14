@@ -396,6 +396,32 @@
     }
 
     .hide-sm { }
+    .week-subbanner {
+      display: none;
+      margin-top: 5px;
+      gap: 10px;
+    }
+    .wk-pill {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .wk-pill-label {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.55rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+    }
+    .wk-pill-score {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .wk-pill-score.has-score { color: #86efac; }
+    .wk-pill-score.empty { color: rgba(255,255,255,0.2); }
     @media (max-width: 1050px) {
       .nav-buttons { display: none; }
       .hamburger { display: block; }
@@ -403,6 +429,7 @@
     @media (max-width: 420px) {
       .hide-sm { display: none; }
       td, th { padding: 12px 10px; }
+      .week-subbanner { display: flex; }
     }
   </style>
 </head>
@@ -711,11 +738,21 @@
       var isLeader = rank === 1;
       var tr = document.createElement('tr');
       if (isLeader) tr.className = 'row-leader';
+      function wkPill(label, score) {
+        var cls = score > 0 ? 'has-score' : 'empty';
+        var val = score > 0 ? score.toFixed(2) : '—';
+        return '<div class="wk-pill"><span class="wk-pill-label">' + label + '</span><span class="wk-pill-score ' + cls + '">' + val + '</span></div>';
+      }
       tr.innerHTML =
         '<td class="rank">' + rank + '</td>' +
         '<td>' +
           '<div class="team-name">' + entry.team.name + '</div>' +
           '<div class="owner-sm">' + entry.team.owner + '</div>' +
+          '<div class="week-subbanner">' +
+            wkPill('W15', entry.wk15) +
+            wkPill('W16', entry.wk16) +
+            wkPill('W17', entry.wk17) +
+          '</div>' +
         '</td>' +
         '<td class="c hide-sm"><span class="wk-score ' + (entry.wk15 > 0 ? 'has-score' : 'empty') + '">' + fmt(entry.wk15) + '</span></td>' +
         '<td class="c hide-sm"><span class="wk-score ' + (entry.wk16 > 0 ? 'has-score' : 'empty') + '">' + fmt(entry.wk16) + '</span></td>' +
