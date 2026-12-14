@@ -501,7 +501,7 @@
           "slot": "Flex",
           "name": "DJ Moore",
           "proTeamId": 2,
-          "points": -2.8
+          "points": -0.5
         },
         {
           "slot": "Flex",
@@ -639,13 +639,13 @@
           "slot": "QB",
           "name": "Josh Allen",
           "proTeamId": 2,
-          "points": 0.0
+          "points": 7.2
         },
         {
           "slot": "RB",
           "name": "James Cook III",
           "proTeamId": 2,
-          "points": 0.0
+          "points": 9.4
         },
         {
           "slot": "RB",
