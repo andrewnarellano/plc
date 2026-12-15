@@ -7,11 +7,11 @@
       "name": "Father of McBride",
       "abbrev": "FOM",
       "owner": "Justin Deres",
-      "wins": 12,
+      "wins": 13,
       "losses": 1,
-      "pointsFor": 1573.3,
-      "pointsAgainst": 1351.7,
-      "streak": "W9"
+      "pointsFor": 1675.7,
+      "pointsAgainst": 1453.1,
+      "streak": "W10"
     },
     {
       "rank": 2,
@@ -20,10 +20,10 @@
       "abbrev": "BG",
       "owner": "Brandon Godwin",
       "wins": 10,
-      "losses": 3,
-      "pointsFor": 1599.9,
-      "pointsAgainst": 1332.9,
-      "streak": "L1"
+      "losses": 4,
+      "pointsFor": 1722.6,
+      "pointsAgainst": 1460.0,
+      "streak": "L2"
     },
     {
       "rank": 3,
@@ -31,23 +31,23 @@
       "name": "AnybodyBUT BAL/NE",
       "abbrev": "RH",
       "owner": "Ryan Harvey",
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
-      "pointsFor": 1518.7,
-      "pointsAgainst": 1438.6,
-      "streak": "W1"
+      "pointsFor": 1677.8,
+      "pointsAgainst": 1520.5,
+      "streak": "W2"
     },
     {
       "rank": 4,
-      "teamId": 8,
-      "name": "Gibbs Me Everything",
-      "abbrev": "GME",
-      "owner": "Andrew Arellano",
+      "teamId": 12,
+      "name": "OldGuysRule#GLEAGUE",
+      "abbrev": "6557",
+      "owner": "jeffrey godwin",
       "wins": 7,
-      "losses": 6,
-      "pointsFor": 1471.6,
-      "pointsAgainst": 1430.2,
-      "streak": "L1"
+      "losses": 7,
+      "pointsFor": 1415.3,
+      "pointsAgainst": 1429.2,
+      "streak": "W2"
     },
     {
       "rank": 5,
@@ -55,83 +55,83 @@
       "name": "Loverboy",
       "abbrev": "Luvr",
       "owner": "Stephen Endres",
-      "wins": 6,
+      "wins": 7,
       "losses": 7,
-      "pointsFor": 1440.8,
-      "pointsAgainst": 1456.2,
-      "streak": "W1"
+      "pointsFor": 1589.3,
+      "pointsAgainst": 1567.4,
+      "streak": "W2"
     },
     {
       "rank": 6,
-      "teamId": 11,
-      "name": "Amish Mafia",
-      "abbrev": "REEM",
-      "owner": "Michael Reem",
-      "wins": 6,
+      "teamId": 8,
+      "name": "Gibbs Me Everything",
+      "abbrev": "GME",
+      "owner": "Andrew Arellano",
+      "wins": 7,
       "losses": 7,
-      "pointsFor": 1398.2,
-      "pointsAgainst": 1377.2,
-      "streak": "W1"
+      "pointsFor": 1588.2,
+      "pointsAgainst": 1550.5,
+      "streak": "L2"
     },
     {
       "rank": 7,
+      "teamId": 5,
+      "name": "Bucknuts",
+      "abbrev": "BNTS",
+      "owner": "Justin Pidcock",
+      "wins": 7,
+      "losses": 7,
+      "pointsFor": 1410.9,
+      "pointsAgainst": 1409.9,
+      "streak": "W1"
+    },
+    {
+      "rank": 8,
       "teamId": 2,
       "name": "Amaze Amaze Amaze",
       "abbrev": "RACK",
       "owner": "Christopher Rackley",
       "wins": 6,
-      "losses": 7,
-      "pointsFor": 1384.0,
-      "pointsAgainst": 1379.1,
-      "streak": "L1"
-    },
-    {
-      "rank": 8,
-      "teamId": 5,
-      "name": "Bucknuts",
-      "abbrev": "BNTS",
-      "owner": "Justin Pidcock",
-      "wins": 6,
-      "losses": 7,
-      "pointsFor": 1326.1,
-      "pointsAgainst": 1348.6,
-      "streak": "L1"
+      "losses": 8,
+      "pointsFor": 1495.2,
+      "pointsAgainst": 1527.6,
+      "streak": "L2"
     },
     {
       "rank": 9,
-      "teamId": 12,
-      "name": "OldGuysRule#GLEAGUE",
-      "abbrev": "6557",
-      "owner": "jeffrey godwin",
+      "teamId": 11,
+      "name": "Amish Mafia",
+      "abbrev": "REEM",
+      "owner": "Michael Reem",
       "wins": 6,
-      "losses": 7,
-      "pointsFor": 1288.2,
-      "pointsAgainst": 1306.5,
-      "streak": "W1"
+      "losses": 8,
+      "pointsFor": 1480.1,
+      "pointsAgainst": 1536.3,
+      "streak": "L1"
     },
     {
       "rank": 10,
+      "teamId": 4,
+      "name": "Herb Your Enthusiasm",
+      "abbrev": "Chps",
+      "owner": "Will Chipman",
+      "wins": 5,
+      "losses": 9,
+      "pointsFor": 1431.0,
+      "pointsAgainst": 1654.8,
+      "streak": "W1"
+    },
+    {
+      "rank": 11,
       "teamId": 10,
       "name": "Summer of George",
       "abbrev": "MYER",
       "owner": "George Myers",
       "wins": 5,
-      "losses": 8,
-      "pointsFor": 1352.7,
-      "pointsAgainst": 1314.4,
-      "streak": "W2"
-    },
-    {
-      "rank": 11,
-      "teamId": 4,
-      "name": "Herb Your Enthusiasm",
-      "abbrev": "Chps",
-      "owner": "Will Chipman",
-      "wins": 4,
       "losses": 9,
-      "pointsFor": 1310.7,
-      "pointsAgainst": 1538.2,
-      "streak": "L5"
+      "pointsFor": 1454.1,
+      "pointsAgainst": 1416.8,
+      "streak": "L1"
     },
     {
       "rank": 12,
@@ -140,10 +140,10 @@
       "abbrev": "RBTD",
       "owner": "Schimri Yoyo",
       "wins": 2,
-      "losses": 11,
-      "pointsFor": 1156.0,
-      "pointsAgainst": 1546.6,
-      "streak": "L2"
+      "losses": 12,
+      "pointsFor": 1217.3,
+      "pointsAgainst": 1631.4,
+      "streak": "L3"
     }
   ]
 }
