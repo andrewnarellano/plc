@@ -383,8 +383,8 @@
         },
         {
           "slot": "TE",
-          "name": "Michael Mayer",
-          "proTeamId": 13,
+          "name": "Trey McBride",
+          "proTeamId": 22,
           "points": 0.0
         },
         {
@@ -411,20 +411,20 @@
       "starters": [
         {
           "slot": "QB",
-          "name": "Jared Goff",
+          "name": "Geno Smith",
+          "proTeamId": 20,
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "name": "Jahmyr Gibbs",
           "proTeamId": 8,
           "points": 0.0
         },
         {
           "slot": "RB",
-          "name": "Audric Estime",
-          "proTeamId": 18,
-          "points": 0.0
-        },
-        {
-          "slot": "RB",
-          "name": "Raheim Sanders",
-          "proTeamId": 5,
+          "name": "Javonte Williams",
+          "proTeamId": 6,
           "points": 0.0
         },
         {
@@ -441,6 +441,12 @@
         },
         {
           "slot": "TE",
+          "name": "T.J. Hockenson",
+          "proTeamId": 16,
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
           "name": "Sam LaPorta",
           "proTeamId": 8,
           "points": 0.0
@@ -449,12 +455,6 @@
           "slot": "Flex",
           "name": "Adonai Mitchell",
           "proTeamId": 20,
-          "points": 0.0
-        },
-        {
-          "slot": "Flex",
-          "name": "T.J. Hockenson",
-          "proTeamId": 16,
           "points": 0.0
         },
         {
@@ -667,8 +667,8 @@
         },
         {
           "slot": "WR",
-          "name": "Chris Godwin Jr.",
-          "proTeamId": 27,
+          "name": "Tre Tucker",
+          "proTeamId": 13,
           "points": 0.0
         },
         {
