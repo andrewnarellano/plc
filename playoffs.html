@@ -569,11 +569,15 @@
     Promise.all([
       fetch(bust(RAW + '/data/standings.json')).then(function(r) { return r.json(); }),
       fetch(bust(RAW + '/data/schedule.json')).then(function(r) { return r.json(); }),
-      fetch(bust(RAW + '/data/rosters.json')).then(function(r) { return r.json(); }).catch(function() { return null; }),
-      fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard')
-        .then(function(r) { return r.json(); }).catch(function() { return null; })
+      fetch(bust(RAW + '/data/rosters.json')).then(function(r) { return r.json(); }).catch(function() { return null; })
     ]).then(function(results) {
-      render(results[0], results[1], results[2], results[3]);
+      var rosterData = results[2];
+      var week = rosterData && rosterData.scoringPeriodId ? rosterData.scoringPeriodId : 15;
+      return fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=' + week)
+        .then(function(r) { return r.json(); }).catch(function() { return null; })
+        .then(function(scoreboard) {
+          render(results[0], results[1], rosterData, scoreboard);
+        });
     }).catch(function() {
       document.getElementById('scoreGrid').innerHTML =
         '<div style="grid-column:1/-1;text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Failed to load data.</div>';
