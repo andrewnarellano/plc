@@ -399,7 +399,7 @@
     .week-subbanner {
       display: none;
       margin-top: 5px;
-      gap: 10px;
+      gap: 40px;
     }
     .wk-pill {
       display: flex;
@@ -513,8 +513,9 @@
 </div>
 
 <script>
-  var PLAYOFF_CUTOFF  = 7;
-  var PLAYOFF_WEEKS   = [15, 16, 17];
+  // Locked final regular-season seeds — not derived from live standings.json
+  var PLAYOFF_TEAM_IDS = [7, 1, 6, 12, 9, 8, 5]; // seeds 1–7
+  var PLAYOFF_WEEKS    = [15, 16, 17];
   var REFRESH_MS      = 30000;
 
   document.getElementById('hamburger').addEventListener('click', function(e) {
@@ -584,7 +585,7 @@
   function render(standingsData, scheduleData, rosterData, scoreboard) {
     var gameLookup = buildGameLookup(scoreboard);
     var allTeams   = standingsData.standings;
-    var playoffTeams = allTeams.filter(function(t) { return t.rank <= PLAYOFF_CUTOFF; });
+    var playoffTeams = allTeams.filter(function(t) { return PLAYOFF_TEAM_IDS.indexOf(t.teamId) !== -1; });
     var weeks      = scheduleData.weeks;
     var totalWeeks = scheduleData.totalWeeks;
 
