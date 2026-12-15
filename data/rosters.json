@@ -297,7 +297,7 @@
           "slot": "RB",
           "name": "Jaylen Warren",
           "proTeamId": 23,
-          "points": 0.0
+          "points": 7.9
         },
         {
           "slot": "RB",
@@ -339,7 +339,7 @@
           "slot": "D/ST",
           "name": "Steelers D/ST",
           "proTeamId": 23,
-          "points": 13.0
+          "points": 3.5
         }
       ]
     },
@@ -541,7 +541,7 @@
           "slot": "WR",
           "name": "DK Metcalf",
           "proTeamId": 23,
-          "points": 0.0
+          "points": 10.6
         },
         {
           "slot": "WR",
