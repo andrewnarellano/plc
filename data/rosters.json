@@ -11,14 +11,14 @@
         },
         {
           "slot": "RB",
-          "name": "Kenneth Walker III",
-          "proTeamId": 12,
+          "name": "Jonah Coleman",
+          "proTeamId": 7,
           "points": 0.0
         },
         {
           "slot": "RB",
-          "name": "Jonah Coleman",
-          "proTeamId": 7,
+          "name": "Sean Tucker",
+          "proTeamId": 27,
           "points": 0.0
         },
         {
@@ -29,8 +29,8 @@
         },
         {
           "slot": "WR",
-          "name": "Amon-Ra St. Brown",
-          "proTeamId": 8,
+          "name": "Tee Higgins",
+          "proTeamId": 4,
           "points": 0.0
         },
         {
@@ -41,14 +41,14 @@
         },
         {
           "slot": "Flex",
-          "name": "Tee Higgins",
-          "proTeamId": 4,
+          "name": "Amon-Ra St. Brown",
+          "proTeamId": 8,
           "points": 0.0
         },
         {
           "slot": "Flex",
-          "name": "Dylan Sampson",
-          "proTeamId": 5,
+          "name": "Kenneth Walker III",
+          "proTeamId": 12,
           "points": 0.0
         },
         {
