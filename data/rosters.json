@@ -249,8 +249,8 @@
         },
         {
           "slot": "RB",
-          "name": "Bucky Irving",
-          "proTeamId": 27,
+          "name": "Ashton Jeanty",
+          "proTeamId": 13,
           "points": 0.0
         },
         {
@@ -273,20 +273,20 @@
         },
         {
           "slot": "Flex",
-          "name": "Ashton Jeanty",
-          "proTeamId": 13,
-          "points": 0.0
-        },
-        {
-          "slot": "Flex",
           "name": "Jaylen Waddle",
           "proTeamId": 7,
           "points": 0.0
         },
         {
+          "slot": "Flex",
+          "name": "Brian Thomas Jr.",
+          "proTeamId": 30,
+          "points": 0.0
+        },
+        {
           "slot": "D/ST",
-          "name": "Broncos D/ST",
-          "proTeamId": 7,
+          "name": "Commanders D/ST",
+          "proTeamId": 28,
           "points": 0.0
         }
       ]
