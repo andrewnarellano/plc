@@ -597,20 +597,20 @@
         },
         {
           "slot": "RB",
-          "name": "Aaron Jones Sr.",
-          "proTeamId": 16,
+          "name": "Tyler Allgeier",
+          "proTeamId": 22,
           "points": 0.0
         },
         {
           "slot": "WR",
-          "name": "Rashee Rice",
-          "proTeamId": 12,
+          "name": "Mike Evans",
+          "proTeamId": 25,
           "points": 0.0
         },
         {
           "slot": "WR",
-          "name": "Stefon Diggs",
-          "proTeamId": 28,
+          "name": "Khalil Shakir",
+          "proTeamId": 2,
           "points": 0.0
         },
         {
@@ -627,8 +627,8 @@
         },
         {
           "slot": "Flex",
-          "name": "Mike Evans",
-          "proTeamId": 25,
+          "name": "Aaron Jones Sr.",
+          "proTeamId": 16,
           "points": 0.0
         },
         {
