@@ -147,7 +147,7 @@
           "slot": "WR",
           "name": "Keenan Allen",
           "proTeamId": 25,
-          "points": 1.0
+          "points": 2.3
         },
         {
           "slot": "TE",
@@ -171,7 +171,7 @@
           "slot": "D/ST",
           "name": "49ers D/ST",
           "proTeamId": 25,
-          "points": 11.5
+          "points": 15.5
         }
       ]
     },
@@ -205,7 +205,7 @@
           "slot": "WR",
           "name": "Deebo Samuel Sr.",
           "proTeamId": 25,
-          "points": 4.3
+          "points": 4.7
         },
         {
           "slot": "TE",
@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 20.8
+          "points": 26.0
         },
         {
           "slot": "RB",
@@ -437,7 +437,7 @@
           "slot": "WR",
           "name": "Ladd McConkey",
           "proTeamId": 24,
-          "points": 0.0
+          "points": 2.2
         },
         {
           "slot": "TE",
@@ -483,7 +483,7 @@
           "slot": "RB",
           "name": "Christian McCaffrey",
           "proTeamId": 25,
-          "points": 18.4
+          "points": 22.2
         },
         {
           "slot": "WR",
@@ -511,14 +511,14 @@
         },
         {
           "slot": "Flex",
-          "name": "Sione Vaki",
-          "proTeamId": 8,
+          "name": "Xavier Hutchinson",
+          "proTeamId": 34,
           "points": 0.0
         },
         {
           "slot": "D/ST",
-          "name": "Panthers D/ST",
-          "proTeamId": 29,
+          "name": "Ravens D/ST",
+          "proTeamId": 33,
           "points": 0.0
         }
       ]
@@ -541,7 +541,7 @@
           "slot": "RB",
           "name": "Omarion Hampton",
           "proTeamId": 24,
-          "points": 1.7
+          "points": 3.0
         },
         {
           "slot": "WR",
@@ -605,7 +605,7 @@
           "slot": "WR",
           "name": "Mike Evans",
           "proTeamId": 25,
-          "points": 6.8
+          "points": 14.1
         },
         {
           "slot": "WR",
