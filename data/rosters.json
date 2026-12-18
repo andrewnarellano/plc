@@ -147,7 +147,7 @@
           "slot": "WR",
           "name": "Keenan Allen",
           "proTeamId": 25,
-          "points": 0.0
+          "points": 1.0
         },
         {
           "slot": "TE",
@@ -205,7 +205,7 @@
           "slot": "WR",
           "name": "Deebo Samuel Sr.",
           "proTeamId": 25,
-          "points": 0.9
+          "points": 4.3
         },
         {
           "slot": "TE",
@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 11.8
+          "points": 13.8
         },
         {
           "slot": "RB",
@@ -483,7 +483,7 @@
           "slot": "RB",
           "name": "Christian McCaffrey",
           "proTeamId": 25,
-          "points": 15.5
+          "points": 16.1
         },
         {
           "slot": "WR",
@@ -605,7 +605,7 @@
           "slot": "WR",
           "name": "Mike Evans",
           "proTeamId": 25,
-          "points": 4.8
+          "points": 6.8
         },
         {
           "slot": "WR",
