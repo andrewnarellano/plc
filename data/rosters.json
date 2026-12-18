@@ -37,7 +37,7 @@
           "slot": "TE",
           "name": "George Kittle",
           "proTeamId": 25,
-          "points": 0.0
+          "points": 2.3
         },
         {
           "slot": "Flex",
@@ -205,7 +205,7 @@
           "slot": "WR",
           "name": "Deebo Samuel Sr.",
           "proTeamId": 25,
-          "points": 0.0
+          "points": 0.9
         },
         {
           "slot": "TE",
@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 9.6
+          "points": 11.4
         },
         {
           "slot": "RB",
@@ -483,7 +483,7 @@
           "slot": "RB",
           "name": "Christian McCaffrey",
           "proTeamId": 25,
-          "points": 12.9
+          "points": 13.6
         },
         {
           "slot": "WR",
@@ -605,7 +605,7 @@
           "slot": "WR",
           "name": "Mike Evans",
           "proTeamId": 25,
-          "points": 2.4
+          "points": 4.8
         },
         {
           "slot": "WR",
