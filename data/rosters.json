@@ -37,7 +37,7 @@
           "slot": "TE",
           "name": "George Kittle",
           "proTeamId": 25,
-          "points": 9.4
+          "points": 11.8
         },
         {
           "slot": "Flex",
@@ -171,7 +171,7 @@
           "slot": "D/ST",
           "name": "49ers D/ST",
           "proTeamId": 25,
-          "points": 15.5
+          "points": 10.5
         }
       ]
     },
@@ -205,7 +205,7 @@
           "slot": "WR",
           "name": "Deebo Samuel Sr.",
           "proTeamId": 25,
-          "points": 4.7
+          "points": 7.5
         },
         {
           "slot": "TE",
@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 26.0
+          "points": 29.5
         },
         {
           "slot": "RB",
@@ -437,7 +437,7 @@
           "slot": "WR",
           "name": "Ladd McConkey",
           "proTeamId": 24,
-          "points": 2.2
+          "points": 2.8
         },
         {
           "slot": "TE",
@@ -483,7 +483,7 @@
           "slot": "RB",
           "name": "Christian McCaffrey",
           "proTeamId": 25,
-          "points": 22.2
+          "points": 26.7
         },
         {
           "slot": "WR",
@@ -541,7 +541,7 @@
           "slot": "RB",
           "name": "Omarion Hampton",
           "proTeamId": 24,
-          "points": 3.0
+          "points": 6.6
         },
         {
           "slot": "WR",
