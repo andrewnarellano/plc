@@ -171,7 +171,7 @@
           "slot": "D/ST",
           "name": "49ers D/ST",
           "proTeamId": 25,
-          "points": 13.0
+          "points": 15.0
         }
       ]
     },
@@ -297,7 +297,7 @@
           "slot": "QB",
           "name": "Brock Purdy",
           "proTeamId": 25,
-          "points": 0.0
+          "points": 0.6
         },
         {
           "slot": "RB",
@@ -541,7 +541,7 @@
           "slot": "RB",
           "name": "Omarion Hampton",
           "proTeamId": 24,
-          "points": 1.8
+          "points": 0.1
         },
         {
           "slot": "WR",
@@ -605,7 +605,7 @@
           "slot": "WR",
           "name": "Mike Evans",
           "proTeamId": 25,
-          "points": 0.0
+          "points": 2.4
         },
         {
           "slot": "WR",
