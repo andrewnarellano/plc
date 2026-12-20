@@ -19,7 +19,7 @@
           "slot": "RB",
           "name": "Sean Tucker",
           "proTeamId": 27,
-          "points": 3.2
+          "points": 3.9
         },
         {
           "slot": "WR",
@@ -107,7 +107,7 @@
           "slot": "Flex",
           "name": "Josh Jacobs",
           "proTeamId": 9,
-          "points": 3.1
+          "points": 3.3
         },
         {
           "slot": "D/ST",
@@ -123,7 +123,7 @@
           "slot": "QB",
           "name": "C.J. Stroud",
           "proTeamId": 34,
-          "points": 0.4
+          "points": 0.8
         },
         {
           "slot": "RB",
@@ -135,7 +135,7 @@
           "slot": "RB",
           "name": "Derrick Henry",
           "proTeamId": 33,
-          "points": 0.5
+          "points": 0.8
         },
         {
           "slot": "WR",
@@ -159,7 +159,7 @@
           "slot": "Flex",
           "name": "Samaje Perine",
           "proTeamId": 4,
-          "points": 0.0
+          "points": 0.6
         },
         {
           "slot": "Flex",
@@ -217,7 +217,7 @@
           "slot": "Flex",
           "name": "Chase Brown",
           "proTeamId": 4,
-          "points": 3.8
+          "points": 5.0
         },
         {
           "slot": "Flex",
@@ -339,7 +339,7 @@
           "slot": "Flex",
           "name": "Matthew Golden",
           "proTeamId": 9,
-          "points": 0.0
+          "points": 1.1
         },
         {
           "slot": "D/ST",
@@ -355,7 +355,7 @@
           "slot": "QB",
           "name": "Joe Burrow",
           "proTeamId": 4,
-          "points": 9.4
+          "points": 9.8
         },
         {
           "slot": "RB",
@@ -455,7 +455,7 @@
           "slot": "Flex",
           "name": "Raheim Sanders",
           "proTeamId": 5,
-          "points": 1.6
+          "points": 2.0
         },
         {
           "slot": "D/ST",
@@ -529,7 +529,7 @@
           "slot": "QB",
           "name": "Jordan Love",
           "proTeamId": 9,
-          "points": 1.8
+          "points": 4.7
         },
         {
           "slot": "RB",
@@ -587,13 +587,13 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 16.7
+          "points": 17.3
         },
         {
           "slot": "RB",
           "name": "Bijan Robinson",
           "proTeamId": 1,
-          "points": 3.1
+          "points": 5.1
         },
         {
           "slot": "RB",
@@ -663,7 +663,7 @@
           "slot": "WR",
           "name": "Ja'Marr Chase",
           "proTeamId": 4,
-          "points": 2.2
+          "points": 3.2
         },
         {
           "slot": "WR",
@@ -687,7 +687,7 @@
           "slot": "Flex",
           "name": "J.K. Dobbins",
           "proTeamId": 30,
-          "points": 1.5
+          "points": 1.6
         },
         {
           "slot": "D/ST",
