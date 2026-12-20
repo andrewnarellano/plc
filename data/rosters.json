@@ -181,7 +181,7 @@
           "slot": "QB",
           "name": "Fernando Mendoza",
           "proTeamId": 13,
-          "points": 19.5
+          "points": 32.3
         },
         {
           "slot": "RB",
@@ -425,7 +425,7 @@
           "slot": "RB",
           "name": "Javonte Williams",
           "proTeamId": 6,
-          "points": 5.9
+          "points": 6.8
         },
         {
           "slot": "WR",
@@ -599,7 +599,7 @@
           "slot": "RB",
           "name": "Tyler Allgeier",
           "proTeamId": 22,
-          "points": 5.2
+          "points": 5.7
         },
         {
           "slot": "WR",
@@ -635,7 +635,7 @@
           "slot": "D/ST",
           "name": "Jets D/ST",
           "proTeamId": 20,
-          "points": 20.0
+          "points": 17.0
         }
       ]
     },
