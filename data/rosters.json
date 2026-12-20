@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 0.8
+          "points": 1.0
         },
         {
           "slot": "RB",
@@ -397,7 +397,7 @@
           "slot": "Flex",
           "name": "Pat Bryant",
           "proTeamId": 7,
-          "points": 3.6
+          "points": 5.0
         },
         {
           "slot": "D/ST",
@@ -425,7 +425,7 @@
           "slot": "RB",
           "name": "Javonte Williams",
           "proTeamId": 6,
-          "points": 2.5
+          "points": 2.9
         },
         {
           "slot": "WR",
