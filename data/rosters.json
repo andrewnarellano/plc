@@ -7,7 +7,7 @@
           "slot": "QB",
           "name": "Caleb Williams",
           "proTeamId": 3,
-          "points": 0.0
+          "points": 35.0
         },
         {
           "slot": "RB",
@@ -83,7 +83,7 @@
           "slot": "WR",
           "name": "DeVonta Smith",
           "proTeamId": 21,
-          "points": 0.0
+          "points": 18.9
         },
         {
           "slot": "WR",
@@ -95,7 +95,7 @@
           "slot": "TE",
           "name": "AJ Barner",
           "proTeamId": 26,
-          "points": 0.0
+          "points": 6.5
         },
         {
           "slot": "Flex",
@@ -113,7 +113,7 @@
           "slot": "D/ST",
           "name": "Eagles D/ST",
           "proTeamId": 21,
-          "points": 0.0
+          "points": 2.5
         }
       ]
     },
@@ -129,7 +129,7 @@
           "slot": "RB",
           "name": "Saquon Barkley",
           "proTeamId": 21,
-          "points": 0.0
+          "points": 6.6
         },
         {
           "slot": "RB",
@@ -309,13 +309,13 @@
           "slot": "RB",
           "name": "Zach Charbonnet",
           "proTeamId": 26,
-          "points": 0.0
+          "points": 7.2
         },
         {
           "slot": "WR",
           "name": "Jaxon Smith-Njigba",
           "proTeamId": 26,
-          "points": 0.0
+          "points": 15.0
         },
         {
           "slot": "WR",
@@ -333,7 +333,7 @@
           "slot": "Flex",
           "name": "Rome Odunze",
           "proTeamId": 3,
-          "points": 0.0
+          "points": 13.7
         },
         {
           "slot": "Flex",
@@ -361,7 +361,7 @@
           "slot": "RB",
           "name": "D'Andre Swift",
           "proTeamId": 3,
-          "points": 0.0
+          "points": 14.5
         },
         {
           "slot": "RB",
@@ -371,14 +371,14 @@
         },
         {
           "slot": "WR",
-          "name": "Drake London",
-          "proTeamId": 1,
+          "name": "Zay Flowers",
+          "proTeamId": 33,
           "points": 0.0
         },
         {
           "slot": "WR",
-          "name": "Pat Bryant",
-          "proTeamId": 7,
+          "name": "Drake London",
+          "proTeamId": 1,
           "points": 0.0
         },
         {
@@ -389,14 +389,14 @@
         },
         {
           "slot": "Flex",
-          "name": "Zay Flowers",
-          "proTeamId": 33,
+          "name": "George Pickens",
+          "proTeamId": 6,
           "points": 0.0
         },
         {
           "slot": "Flex",
-          "name": "Garrett Wilson",
-          "proTeamId": 20,
+          "name": "Pat Bryant",
+          "proTeamId": 7,
           "points": 0.0
         },
         {
@@ -461,7 +461,7 @@
           "slot": "D/ST",
           "name": "Seahawks D/ST",
           "proTeamId": 26,
-          "points": 0.0
+          "points": 10.5
         }
       ]
     },
@@ -495,7 +495,7 @@
           "slot": "WR",
           "name": "Luther Burden III",
           "proTeamId": 3,
-          "points": 0.0
+          "points": 18.2
         },
         {
           "slot": "TE",
@@ -507,7 +507,7 @@
           "slot": "Flex",
           "name": "DJ Moore",
           "proTeamId": 2,
-          "points": 0.0
+          "points": 27.3
         },
         {
           "slot": "Flex",
@@ -565,13 +565,13 @@
           "slot": "Flex",
           "name": "Makai Lemon",
           "proTeamId": 21,
-          "points": 0.0
+          "points": 8.4
         },
         {
           "slot": "Flex",
           "name": "Kyle Monangai",
           "proTeamId": 3,
-          "points": 0.0
+          "points": 12.4
         },
         {
           "slot": "D/ST",
@@ -611,7 +611,7 @@
           "slot": "WR",
           "name": "Khalil Shakir",
           "proTeamId": 2,
-          "points": 0.0
+          "points": 23.5
         },
         {
           "slot": "TE",
@@ -645,13 +645,13 @@
           "slot": "QB",
           "name": "Josh Allen",
           "proTeamId": 2,
-          "points": 0.0
+          "points": 39.5
         },
         {
           "slot": "RB",
           "name": "James Cook III",
           "proTeamId": 2,
-          "points": 0.0
+          "points": 12.5
         },
         {
           "slot": "RB",
