@@ -55,7 +55,7 @@
           "slot": "D/ST",
           "name": "Browns D/ST",
           "proTeamId": 5,
-          "points": 8.0
+          "points": 4.5
         }
       ]
     },
@@ -159,7 +159,7 @@
           "slot": "Flex",
           "name": "Samaje Perine",
           "proTeamId": 4,
-          "points": 2.4
+          "points": 2.6
         },
         {
           "slot": "Flex",
@@ -193,7 +193,7 @@
           "slot": "RB",
           "name": "Tony Pollard",
           "proTeamId": 10,
-          "points": 15.0
+          "points": 17.1
         },
         {
           "slot": "WR",
@@ -217,7 +217,7 @@
           "slot": "Flex",
           "name": "Chase Brown",
           "proTeamId": 4,
-          "points": 9.0
+          "points": 9.5
         },
         {
           "slot": "Flex",
@@ -245,7 +245,7 @@
           "slot": "RB",
           "name": "Cam Skattebo",
           "proTeamId": 19,
-          "points": 12.8
+          "points": 14.6
         },
         {
           "slot": "RB",
@@ -287,7 +287,7 @@
           "slot": "D/ST",
           "name": "Commanders D/ST",
           "proTeamId": 28,
-          "points": 16.0
+          "points": 17.0
         }
       ]
     },
@@ -355,7 +355,7 @@
           "slot": "QB",
           "name": "Joe Burrow",
           "proTeamId": 4,
-          "points": 11.7
+          "points": 11.9
         },
         {
           "slot": "RB",
@@ -431,7 +431,7 @@
           "slot": "WR",
           "name": "Malik Nabers",
           "proTeamId": 19,
-          "points": 10.1
+          "points": 18.4
         },
         {
           "slot": "WR",
@@ -587,7 +587,7 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 22.5
+          "points": 22.7
         },
         {
           "slot": "RB",
@@ -663,7 +663,7 @@
           "slot": "WR",
           "name": "Ja'Marr Chase",
           "proTeamId": 4,
-          "points": 12.4
+          "points": 13.3
         },
         {
           "slot": "WR",
