@@ -25,7 +25,7 @@
           "slot": "WR",
           "name": "Chris Olave",
           "proTeamId": 18,
-          "points": 4.9
+          "points": 19.9
         },
         {
           "slot": "WR",
@@ -55,7 +55,7 @@
           "slot": "D/ST",
           "name": "Browns D/ST",
           "proTeamId": 5,
-          "points": 11.5
+          "points": 8.0
         }
       ]
     },
@@ -107,7 +107,7 @@
           "slot": "Flex",
           "name": "Josh Jacobs",
           "proTeamId": 9,
-          "points": 8.0
+          "points": 14.5
         },
         {
           "slot": "D/ST",
@@ -159,7 +159,7 @@
           "slot": "Flex",
           "name": "Samaje Perine",
           "proTeamId": 4,
-          "points": 0.9
+          "points": 2.4
         },
         {
           "slot": "Flex",
@@ -199,7 +199,7 @@
           "slot": "WR",
           "name": "Parker Washington",
           "proTeamId": 30,
-          "points": 0.5
+          "points": 2.6
         },
         {
           "slot": "WR",
@@ -217,7 +217,7 @@
           "slot": "Flex",
           "name": "Chase Brown",
           "proTeamId": 4,
-          "points": 8.9
+          "points": 9.0
         },
         {
           "slot": "Flex",
@@ -239,13 +239,13 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 9.5
+          "points": 9.9
         },
         {
           "slot": "RB",
           "name": "Cam Skattebo",
           "proTeamId": 19,
-          "points": 10.0
+          "points": 10.6
         },
         {
           "slot": "RB",
@@ -287,7 +287,7 @@
           "slot": "D/ST",
           "name": "Commanders D/ST",
           "proTeamId": 28,
-          "points": 14.0
+          "points": 16.0
         }
       ]
     },
@@ -345,7 +345,7 @@
           "slot": "D/ST",
           "name": "Steelers D/ST",
           "proTeamId": 23,
-          "points": 11.5
+          "points": 13.5
         }
       ]
     },
@@ -355,7 +355,7 @@
           "slot": "QB",
           "name": "Joe Burrow",
           "proTeamId": 4,
-          "points": 14.3
+          "points": 11.7
         },
         {
           "slot": "RB",
@@ -403,7 +403,7 @@
           "slot": "D/ST",
           "name": "Buccaneers D/ST",
           "proTeamId": 27,
-          "points": 10.0
+          "points": 8.0
         }
       ]
     },
@@ -477,7 +477,7 @@
           "slot": "RB",
           "name": "Jonathan Taylor",
           "proTeamId": 11,
-          "points": 2.0
+          "points": 5.9
         },
         {
           "slot": "RB",
@@ -519,7 +519,7 @@
           "slot": "D/ST",
           "name": "Ravens D/ST",
           "proTeamId": 33,
-          "points": 8.0
+          "points": 10.0
         }
       ]
     },
@@ -593,7 +593,7 @@
           "slot": "RB",
           "name": "Bijan Robinson",
           "proTeamId": 1,
-          "points": 9.2
+          "points": 9.8
         },
         {
           "slot": "RB",
@@ -663,7 +663,7 @@
           "slot": "WR",
           "name": "Ja'Marr Chase",
           "proTeamId": 4,
-          "points": 11.5
+          "points": 12.4
         },
         {
           "slot": "WR",
@@ -687,7 +687,7 @@
           "slot": "Flex",
           "name": "J.K. Dobbins",
           "proTeamId": 30,
-          "points": 4.8
+          "points": 5.1
         },
         {
           "slot": "D/ST",
