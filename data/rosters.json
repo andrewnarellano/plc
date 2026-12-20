@@ -31,7 +31,7 @@
           "slot": "WR",
           "name": "Tee Higgins",
           "proTeamId": 4,
-          "points": 1.1
+          "points": 12.8
         },
         {
           "slot": "TE",
@@ -107,7 +107,7 @@
           "slot": "Flex",
           "name": "Josh Jacobs",
           "proTeamId": 9,
-          "points": 0.4
+          "points": 0.3
         },
         {
           "slot": "D/ST",
@@ -217,7 +217,7 @@
           "slot": "Flex",
           "name": "Chase Brown",
           "proTeamId": 4,
-          "points": 2.7
+          "points": 3.8
         },
         {
           "slot": "Flex",
@@ -303,7 +303,7 @@
           "slot": "RB",
           "name": "Jaylen Warren",
           "proTeamId": 23,
-          "points": 0.0
+          "points": 0.2
         },
         {
           "slot": "RB",
@@ -355,7 +355,7 @@
           "slot": "QB",
           "name": "Joe Burrow",
           "proTeamId": 4,
-          "points": 0.6
+          "points": 9.4
         },
         {
           "slot": "RB",
@@ -593,7 +593,7 @@
           "slot": "RB",
           "name": "Bijan Robinson",
           "proTeamId": 1,
-          "points": 2.8
+          "points": 3.1
         },
         {
           "slot": "RB",
