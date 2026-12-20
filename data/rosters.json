@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 16.1
+          "points": 16.9
         },
         {
           "slot": "RB",
@@ -223,7 +223,7 @@
           "slot": "Flex",
           "name": "RJ Harvey",
           "proTeamId": 7,
-          "points": 3.9
+          "points": 4.1
         },
         {
           "slot": "D/ST",
@@ -275,7 +275,7 @@
           "slot": "Flex",
           "name": "Jaylen Waddle",
           "proTeamId": 7,
-          "points": 6.6
+          "points": 7.8
         },
         {
           "slot": "Flex",
@@ -367,7 +367,7 @@
           "slot": "RB",
           "name": "Braelon Allen",
           "proTeamId": 20,
-          "points": 5.2
+          "points": 8.5
         },
         {
           "slot": "WR",
@@ -397,7 +397,7 @@
           "slot": "Flex",
           "name": "Pat Bryant",
           "proTeamId": 7,
-          "points": 15.6
+          "points": 17.9
         },
         {
           "slot": "D/ST",
@@ -635,7 +635,7 @@
           "slot": "D/ST",
           "name": "Jets D/ST",
           "proTeamId": 20,
-          "points": 17.0
+          "points": 16.5
         }
       ]
     },
