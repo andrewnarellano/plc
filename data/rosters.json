@@ -19,7 +19,7 @@
           "slot": "RB",
           "name": "Sean Tucker",
           "proTeamId": 27,
-          "points": 10.6
+          "points": 11.5
         },
         {
           "slot": "WR",
@@ -71,7 +71,7 @@
           "slot": "RB",
           "name": "Chuba Hubbard",
           "proTeamId": 29,
-          "points": 1.7
+          "points": 2.9
         },
         {
           "slot": "RB",
@@ -89,7 +89,7 @@
           "slot": "WR",
           "name": "KC Concepcion",
           "proTeamId": 5,
-          "points": 2.4
+          "points": 2.5
         },
         {
           "slot": "TE",
@@ -107,7 +107,7 @@
           "slot": "Flex",
           "name": "Josh Jacobs",
           "proTeamId": 9,
-          "points": 5.4
+          "points": 5.3
         },
         {
           "slot": "D/ST",
@@ -123,7 +123,7 @@
           "slot": "QB",
           "name": "C.J. Stroud",
           "proTeamId": 34,
-          "points": -1.6
+          "points": -1.4
         },
         {
           "slot": "RB",
@@ -135,7 +135,7 @@
           "slot": "RB",
           "name": "Derrick Henry",
           "proTeamId": 33,
-          "points": 2.2
+          "points": 9.4
         },
         {
           "slot": "WR",
@@ -193,7 +193,7 @@
           "slot": "RB",
           "name": "Tony Pollard",
           "proTeamId": 10,
-          "points": 7.3
+          "points": 8.2
         },
         {
           "slot": "WR",
@@ -345,7 +345,7 @@
           "slot": "D/ST",
           "name": "Steelers D/ST",
           "proTeamId": 23,
-          "points": 14.0
+          "points": 10.5
         }
       ]
     },
@@ -455,7 +455,7 @@
           "slot": "Flex",
           "name": "Raheim Sanders",
           "proTeamId": 5,
-          "points": 10.0
+          "points": 10.4
         },
         {
           "slot": "D/ST",
@@ -471,7 +471,7 @@
           "slot": "QB",
           "name": "Bryce Young",
           "proTeamId": 29,
-          "points": 20.0
+          "points": 22.0
         },
         {
           "slot": "RB",
@@ -529,7 +529,7 @@
           "slot": "QB",
           "name": "Jordan Love",
           "proTeamId": 9,
-          "points": 12.3
+          "points": 13.7
         },
         {
           "slot": "RB",
@@ -587,7 +587,7 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 19.5
+          "points": 21.1
         },
         {
           "slot": "RB",
@@ -657,7 +657,7 @@
           "slot": "RB",
           "name": "Justice Hill",
           "proTeamId": 33,
-          "points": 4.6
+          "points": 4.7
         },
         {
           "slot": "WR",
@@ -675,13 +675,13 @@
           "slot": "TE",
           "name": "Gunnar Helm",
           "proTeamId": 10,
-          "points": 10.4
+          "points": 11.9
         },
         {
           "slot": "Flex",
           "name": "Tommy Tremble",
           "proTeamId": 29,
-          "points": 1.7
+          "points": 3.7
         },
         {
           "slot": "Flex",
