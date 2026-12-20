@@ -101,7 +101,7 @@
           "slot": "Flex",
           "name": "Breece Hall",
           "proTeamId": 20,
-          "points": 0.0
+          "points": 0.4
         },
         {
           "slot": "Flex",
@@ -403,7 +403,7 @@
           "slot": "D/ST",
           "name": "Buccaneers D/ST",
           "proTeamId": 27,
-          "points": 6.5
+          "points": 3.0
         }
       ]
     },
@@ -413,7 +413,7 @@
           "slot": "QB",
           "name": "Geno Smith",
           "proTeamId": 20,
-          "points": 0.0
+          "points": -3.0
         },
         {
           "slot": "RB",
@@ -587,7 +587,7 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 22.7
+          "points": 22.6
         },
         {
           "slot": "RB",
@@ -599,7 +599,7 @@
           "slot": "RB",
           "name": "Tyler Allgeier",
           "proTeamId": 22,
-          "points": 0.0
+          "points": 0.7
         },
         {
           "slot": "WR",
