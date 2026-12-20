@@ -101,7 +101,7 @@
           "slot": "Flex",
           "name": "Breece Hall",
           "proTeamId": 20,
-          "points": 1.9
+          "points": 4.1
         },
         {
           "slot": "Flex",
@@ -367,7 +367,7 @@
           "slot": "RB",
           "name": "Braelon Allen",
           "proTeamId": 20,
-          "points": 0.0
+          "points": -0.3
         },
         {
           "slot": "WR",
@@ -657,7 +657,7 @@
           "slot": "RB",
           "name": "Justice Hill",
           "proTeamId": 33,
-          "points": 8.3
+          "points": 10.0
         },
         {
           "slot": "WR",
