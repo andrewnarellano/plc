@@ -77,7 +77,7 @@
           "slot": "RB",
           "name": "Blake Corum",
           "proTeamId": 14,
-          "points": 17.1
+          "points": 17.2
         },
         {
           "slot": "WR",
@@ -181,7 +181,7 @@
           "slot": "QB",
           "name": "Fernando Mendoza",
           "proTeamId": 13,
-          "points": 32.7
+          "points": 33.7
         },
         {
           "slot": "RB",
@@ -211,7 +211,7 @@
           "slot": "TE",
           "name": "Brock Bowers",
           "proTeamId": 13,
-          "points": 10.5
+          "points": 13.3
         },
         {
           "slot": "Flex",
@@ -251,7 +251,7 @@
           "slot": "RB",
           "name": "Ashton Jeanty",
           "proTeamId": 13,
-          "points": 18.9
+          "points": 20.1
         },
         {
           "slot": "WR",
@@ -367,7 +367,7 @@
           "slot": "RB",
           "name": "Braelon Allen",
           "proTeamId": 20,
-          "points": 16.7
+          "points": 17.1
         },
         {
           "slot": "WR",
@@ -425,7 +425,7 @@
           "slot": "RB",
           "name": "Javonte Williams",
           "proTeamId": 6,
-          "points": 8.5
+          "points": 8.8
         },
         {
           "slot": "WR",
@@ -635,7 +635,7 @@
           "slot": "D/ST",
           "name": "Jets D/ST",
           "proTeamId": 20,
-          "points": 16.5
+          "points": 13.0
         }
       ]
     },
