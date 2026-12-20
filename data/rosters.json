@@ -123,7 +123,7 @@
           "slot": "QB",
           "name": "C.J. Stroud",
           "proTeamId": 34,
-          "points": 1.2
+          "points": 1.4
         },
         {
           "slot": "RB",
@@ -187,13 +187,13 @@
           "slot": "RB",
           "name": "Travis Etienne Jr.",
           "proTeamId": 18,
-          "points": 2.3
+          "points": 2.8
         },
         {
           "slot": "RB",
           "name": "Tony Pollard",
           "proTeamId": 10,
-          "points": 5.5
+          "points": 5.6
         },
         {
           "slot": "WR",
@@ -217,7 +217,7 @@
           "slot": "Flex",
           "name": "Chase Brown",
           "proTeamId": 4,
-          "points": 5.0
+          "points": 5.4
         },
         {
           "slot": "Flex",
@@ -239,7 +239,7 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 3.2
+          "points": 11.6
         },
         {
           "slot": "RB",
@@ -269,7 +269,7 @@
           "slot": "TE",
           "name": "Juwan Johnson",
           "proTeamId": 18,
-          "points": 0.0
+          "points": 1.5
         },
         {
           "slot": "Flex",
@@ -355,7 +355,7 @@
           "slot": "QB",
           "name": "Joe Burrow",
           "proTeamId": 4,
-          "points": 9.8
+          "points": 11.6
         },
         {
           "slot": "RB",
@@ -455,7 +455,7 @@
           "slot": "Flex",
           "name": "Raheim Sanders",
           "proTeamId": 5,
-          "points": 2.8
+          "points": 8.9
         },
         {
           "slot": "D/ST",
@@ -513,7 +513,7 @@
           "slot": "Flex",
           "name": "Xavier Hutchinson",
           "proTeamId": 34,
-          "points": 1.0
+          "points": 1.8
         },
         {
           "slot": "D/ST",
@@ -657,13 +657,13 @@
           "slot": "RB",
           "name": "Justice Hill",
           "proTeamId": 33,
-          "points": 1.3
+          "points": 1.1
         },
         {
           "slot": "WR",
           "name": "Ja'Marr Chase",
           "proTeamId": 4,
-          "points": 3.2
+          "points": 8.4
         },
         {
           "slot": "WR",
