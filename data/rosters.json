@@ -71,7 +71,7 @@
           "slot": "RB",
           "name": "Chuba Hubbard",
           "proTeamId": 29,
-          "points": 0.0
+          "points": 0.3
         },
         {
           "slot": "RB",
@@ -187,7 +187,7 @@
           "slot": "RB",
           "name": "Travis Etienne Jr.",
           "proTeamId": 18,
-          "points": 0.0
+          "points": 0.2
         },
         {
           "slot": "RB",
@@ -239,13 +239,13 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 0.0
+          "points": 0.2
         },
         {
           "slot": "RB",
           "name": "Cam Skattebo",
           "proTeamId": 19,
-          "points": 0.0
+          "points": 0.6
         },
         {
           "slot": "RB",
@@ -321,7 +321,7 @@
           "slot": "WR",
           "name": "Tetairoa McMillan",
           "proTeamId": 29,
-          "points": 0.0
+          "points": 13.1
         },
         {
           "slot": "TE",
@@ -403,7 +403,7 @@
           "slot": "D/ST",
           "name": "Buccaneers D/ST",
           "proTeamId": 27,
-          "points": 15.0
+          "points": 16.0
         }
       ]
     },
@@ -471,7 +471,7 @@
           "slot": "QB",
           "name": "Bryce Young",
           "proTeamId": 29,
-          "points": 0.0
+          "points": 9.8
         },
         {
           "slot": "RB",
@@ -587,7 +587,7 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 1.8
+          "points": 8.2
         },
         {
           "slot": "RB",
@@ -681,7 +681,7 @@
           "slot": "Flex",
           "name": "Tommy Tremble",
           "proTeamId": 29,
-          "points": 0.0
+          "points": 1.7
         },
         {
           "slot": "Flex",
