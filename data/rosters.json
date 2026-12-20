@@ -19,7 +19,7 @@
           "slot": "RB",
           "name": "Sean Tucker",
           "proTeamId": 27,
-          "points": 10.0
+          "points": 10.2
         },
         {
           "slot": "WR",
@@ -71,7 +71,7 @@
           "slot": "RB",
           "name": "Chuba Hubbard",
           "proTeamId": 29,
-          "points": 1.5
+          "points": 1.7
         },
         {
           "slot": "RB",
@@ -245,7 +245,7 @@
           "slot": "RB",
           "name": "Cam Skattebo",
           "proTeamId": 19,
-          "points": 0.6
+          "points": 1.8
         },
         {
           "slot": "RB",
@@ -519,7 +519,7 @@
           "slot": "D/ST",
           "name": "Ravens D/ST",
           "proTeamId": 33,
-          "points": 13.0
+          "points": 11.5
         }
       ]
     },
