@@ -19,7 +19,7 @@
           "slot": "RB",
           "name": "Sean Tucker",
           "proTeamId": 27,
-          "points": 20.0
+          "points": 21.3
         },
         {
           "slot": "WR",
@@ -123,7 +123,7 @@
           "slot": "QB",
           "name": "C.J. Stroud",
           "proTeamId": 34,
-          "points": 9.5
+          "points": 10.5
         },
         {
           "slot": "RB",
@@ -159,7 +159,7 @@
           "slot": "Flex",
           "name": "Samaje Perine",
           "proTeamId": 4,
-          "points": 2.7
+          "points": 2.6
         },
         {
           "slot": "Flex",
@@ -193,13 +193,13 @@
           "slot": "RB",
           "name": "Tony Pollard",
           "proTeamId": 10,
-          "points": 17.1
+          "points": 17.8
         },
         {
           "slot": "WR",
           "name": "Parker Washington",
           "proTeamId": 30,
-          "points": 3.4
+          "points": 4.6
         },
         {
           "slot": "WR",
@@ -229,7 +229,7 @@
           "slot": "D/ST",
           "name": "Jaguars D/ST",
           "proTeamId": 30,
-          "points": 13.0
+          "points": 14.0
         }
       ]
     },
@@ -245,7 +245,7 @@
           "slot": "RB",
           "name": "Cam Skattebo",
           "proTeamId": 19,
-          "points": 14.6
+          "points": 19.7
         },
         {
           "slot": "RB",
@@ -263,7 +263,7 @@
           "slot": "WR",
           "name": "Nico Collins",
           "proTeamId": 34,
-          "points": 5.4
+          "points": 6.2
         },
         {
           "slot": "TE",
@@ -287,7 +287,7 @@
           "slot": "D/ST",
           "name": "Commanders D/ST",
           "proTeamId": 28,
-          "points": 17.0
+          "points": 18.0
         }
       ]
     },
@@ -403,7 +403,7 @@
           "slot": "D/ST",
           "name": "Buccaneers D/ST",
           "proTeamId": 27,
-          "points": 4.5
+          "points": 5.5
         }
       ]
     },
@@ -477,7 +477,7 @@
           "slot": "RB",
           "name": "Jonathan Taylor",
           "proTeamId": 11,
-          "points": 5.9
+          "points": 6.0
         },
         {
           "slot": "RB",
@@ -513,13 +513,13 @@
           "slot": "Flex",
           "name": "Xavier Hutchinson",
           "proTeamId": 34,
-          "points": 2.7
+          "points": 4.4
         },
         {
           "slot": "D/ST",
           "name": "Ravens D/ST",
           "proTeamId": 33,
-          "points": 13.0
+          "points": 11.5
         }
       ]
     },
@@ -617,7 +617,7 @@
           "slot": "TE",
           "name": "Tyler Warren",
           "proTeamId": 11,
-          "points": 6.1
+          "points": 8.5
         },
         {
           "slot": "Flex",
@@ -657,13 +657,13 @@
           "slot": "RB",
           "name": "Justice Hill",
           "proTeamId": 33,
-          "points": 5.3
+          "points": 7.6
         },
         {
           "slot": "WR",
           "name": "Ja'Marr Chase",
           "proTeamId": 4,
-          "points": 23.5
+          "points": 23.6
         },
         {
           "slot": "WR",
@@ -687,7 +687,7 @@
           "slot": "Flex",
           "name": "J.K. Dobbins",
           "proTeamId": 30,
-          "points": 5.1
+          "points": 6.1
         },
         {
           "slot": "D/ST",
