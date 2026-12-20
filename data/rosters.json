@@ -19,7 +19,7 @@
           "slot": "RB",
           "name": "Sean Tucker",
           "proTeamId": 27,
-          "points": 0.8
+          "points": 3.2
         },
         {
           "slot": "WR",
@@ -71,7 +71,7 @@
           "slot": "RB",
           "name": "Chuba Hubbard",
           "proTeamId": 29,
-          "points": 0.7
+          "points": 0.9
         },
         {
           "slot": "RB",
@@ -107,7 +107,7 @@
           "slot": "Flex",
           "name": "Josh Jacobs",
           "proTeamId": 9,
-          "points": 0.3
+          "points": 3.1
         },
         {
           "slot": "D/ST",
@@ -193,7 +193,7 @@
           "slot": "RB",
           "name": "Tony Pollard",
           "proTeamId": 10,
-          "points": 3.7
+          "points": 4.0
         },
         {
           "slot": "WR",
@@ -321,7 +321,7 @@
           "slot": "WR",
           "name": "Tetairoa McMillan",
           "proTeamId": 29,
-          "points": 13.1
+          "points": 26.6
         },
         {
           "slot": "TE",
@@ -471,7 +471,7 @@
           "slot": "QB",
           "name": "Bryce Young",
           "proTeamId": 29,
-          "points": 10.0
+          "points": 18.2
         },
         {
           "slot": "RB",
@@ -529,7 +529,7 @@
           "slot": "QB",
           "name": "Jordan Love",
           "proTeamId": 9,
-          "points": 0.8
+          "points": 1.8
         },
         {
           "slot": "RB",
@@ -587,7 +587,7 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 16.3
+          "points": 16.7
         },
         {
           "slot": "RB",
@@ -687,7 +687,7 @@
           "slot": "Flex",
           "name": "J.K. Dobbins",
           "proTeamId": 30,
-          "points": 0.4
+          "points": 1.5
         },
         {
           "slot": "D/ST",
