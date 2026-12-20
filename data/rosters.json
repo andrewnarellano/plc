@@ -19,7 +19,7 @@
           "slot": "RB",
           "name": "Sean Tucker",
           "proTeamId": 27,
-          "points": 19.7
+          "points": 20.0
         },
         {
           "slot": "WR",
@@ -71,7 +71,7 @@
           "slot": "RB",
           "name": "Chuba Hubbard",
           "proTeamId": 29,
-          "points": 24.8
+          "points": 25.5
         },
         {
           "slot": "RB",
@@ -107,7 +107,7 @@
           "slot": "Flex",
           "name": "Josh Jacobs",
           "proTeamId": 9,
-          "points": 16.8
+          "points": 17.0
         },
         {
           "slot": "D/ST",
@@ -193,7 +193,7 @@
           "slot": "RB",
           "name": "Tony Pollard",
           "proTeamId": 10,
-          "points": 14.6
+          "points": 15.0
         },
         {
           "slot": "WR",
@@ -245,7 +245,7 @@
           "slot": "RB",
           "name": "Cam Skattebo",
           "proTeamId": 19,
-          "points": 12.3
+          "points": 12.8
         },
         {
           "slot": "RB",
@@ -345,7 +345,7 @@
           "slot": "D/ST",
           "name": "Steelers D/ST",
           "proTeamId": 23,
-          "points": 14.5
+          "points": 13.0
         }
       ]
     },
@@ -373,7 +373,7 @@
           "slot": "WR",
           "name": "Zay Flowers",
           "proTeamId": 33,
-          "points": 5.3
+          "points": 6.5
         },
         {
           "slot": "WR",
@@ -471,7 +471,7 @@
           "slot": "QB",
           "name": "Bryce Young",
           "proTeamId": 29,
-          "points": 32.9
+          "points": 40.5
         },
         {
           "slot": "RB",
@@ -529,7 +529,7 @@
           "slot": "QB",
           "name": "Jordan Love",
           "proTeamId": 9,
-          "points": 24.5
+          "points": 31.3
         },
         {
           "slot": "RB",
@@ -587,13 +587,13 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 22.3
+          "points": 22.5
         },
         {
           "slot": "RB",
           "name": "Bijan Robinson",
           "proTeamId": 1,
-          "points": 9.8
+          "points": 10.0
         },
         {
           "slot": "RB",
@@ -623,7 +623,7 @@
           "slot": "Flex",
           "name": "Christian Watson",
           "proTeamId": 9,
-          "points": 6.4
+          "points": 14.6
         },
         {
           "slot": "Flex",
