@@ -25,7 +25,7 @@
           "slot": "WR",
           "name": "Chris Olave",
           "proTeamId": 18,
-          "points": 0.0
+          "points": 2.6
         },
         {
           "slot": "WR",
@@ -71,7 +71,7 @@
           "slot": "RB",
           "name": "Chuba Hubbard",
           "proTeamId": 29,
-          "points": 0.3
+          "points": 0.7
         },
         {
           "slot": "RB",
@@ -123,7 +123,7 @@
           "slot": "QB",
           "name": "C.J. Stroud",
           "proTeamId": 34,
-          "points": 0.2
+          "points": 0.4
         },
         {
           "slot": "RB",
@@ -135,7 +135,7 @@
           "slot": "RB",
           "name": "Derrick Henry",
           "proTeamId": 33,
-          "points": 0.2
+          "points": 0.5
         },
         {
           "slot": "WR",
@@ -187,7 +187,7 @@
           "slot": "RB",
           "name": "Travis Etienne Jr.",
           "proTeamId": 18,
-          "points": 0.2
+          "points": 1.4
         },
         {
           "slot": "RB",
@@ -239,7 +239,7 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 1.0
+          "points": 2.1
         },
         {
           "slot": "RB",
@@ -403,7 +403,7 @@
           "slot": "D/ST",
           "name": "Buccaneers D/ST",
           "proTeamId": 27,
-          "points": 16.0
+          "points": 14.5
         }
       ]
     },
@@ -471,7 +471,7 @@
           "slot": "QB",
           "name": "Bryce Young",
           "proTeamId": 29,
-          "points": 9.8
+          "points": 10.0
         },
         {
           "slot": "RB",
@@ -489,7 +489,7 @@
           "slot": "WR",
           "name": "Carnell Tate",
           "proTeamId": 10,
-          "points": 2.0
+          "points": 3.6
         },
         {
           "slot": "WR",
@@ -513,7 +513,7 @@
           "slot": "Flex",
           "name": "Xavier Hutchinson",
           "proTeamId": 34,
-          "points": 0.0
+          "points": 1.0
         },
         {
           "slot": "D/ST",
@@ -587,7 +587,7 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 15.9
+          "points": 16.3
         },
         {
           "slot": "RB",
@@ -687,7 +687,7 @@
           "slot": "Flex",
           "name": "J.K. Dobbins",
           "proTeamId": 30,
-          "points": 0.0
+          "points": 0.4
         },
         {
           "slot": "D/ST",
