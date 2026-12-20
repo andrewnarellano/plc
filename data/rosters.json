@@ -19,7 +19,7 @@
           "slot": "RB",
           "name": "Sean Tucker",
           "proTeamId": 27,
-          "points": 10.2
+          "points": 10.6
         },
         {
           "slot": "WR",
@@ -89,7 +89,7 @@
           "slot": "WR",
           "name": "KC Concepcion",
           "proTeamId": 5,
-          "points": 0.0
+          "points": 2.4
         },
         {
           "slot": "TE",
@@ -107,7 +107,7 @@
           "slot": "Flex",
           "name": "Josh Jacobs",
           "proTeamId": 9,
-          "points": 3.7
+          "points": 5.4
         },
         {
           "slot": "D/ST",
@@ -123,7 +123,7 @@
           "slot": "QB",
           "name": "C.J. Stroud",
           "proTeamId": 34,
-          "points": 1.4
+          "points": -1.6
         },
         {
           "slot": "RB",
@@ -135,7 +135,7 @@
           "slot": "RB",
           "name": "Derrick Henry",
           "proTeamId": 33,
-          "points": 0.8
+          "points": 2.2
         },
         {
           "slot": "WR",
@@ -193,7 +193,7 @@
           "slot": "RB",
           "name": "Tony Pollard",
           "proTeamId": 10,
-          "points": 5.6
+          "points": 7.3
         },
         {
           "slot": "WR",
@@ -217,7 +217,7 @@
           "slot": "Flex",
           "name": "Chase Brown",
           "proTeamId": 4,
-          "points": 5.4
+          "points": 6.0
         },
         {
           "slot": "Flex",
@@ -229,7 +229,7 @@
           "slot": "D/ST",
           "name": "Jaguars D/ST",
           "proTeamId": 30,
-          "points": 13.0
+          "points": 15.0
         }
       ]
     },
@@ -239,7 +239,7 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 11.6
+          "points": 12.2
         },
         {
           "slot": "RB",
@@ -339,7 +339,7 @@
           "slot": "Flex",
           "name": "Matthew Golden",
           "proTeamId": 9,
-          "points": 0.6
+          "points": 2.4
         },
         {
           "slot": "D/ST",
@@ -373,7 +373,7 @@
           "slot": "WR",
           "name": "Zay Flowers",
           "proTeamId": 33,
-          "points": 0.8
+          "points": 1.8
         },
         {
           "slot": "WR",
@@ -455,7 +455,7 @@
           "slot": "Flex",
           "name": "Raheim Sanders",
           "proTeamId": 5,
-          "points": 8.9
+          "points": 10.0
         },
         {
           "slot": "D/ST",
@@ -529,7 +529,7 @@
           "slot": "QB",
           "name": "Jordan Love",
           "proTeamId": 9,
-          "points": 11.7
+          "points": 12.3
         },
         {
           "slot": "RB",
@@ -587,7 +587,7 @@
           "slot": "QB",
           "name": "Cam Ward",
           "proTeamId": 10,
-          "points": 18.7
+          "points": 19.5
         },
         {
           "slot": "RB",
@@ -657,7 +657,7 @@
           "slot": "RB",
           "name": "Justice Hill",
           "proTeamId": 33,
-          "points": 1.1
+          "points": 4.6
         },
         {
           "slot": "WR",
