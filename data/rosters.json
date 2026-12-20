@@ -19,7 +19,7 @@
           "slot": "RB",
           "name": "Sean Tucker",
           "proTeamId": 27,
-          "points": 11.5
+          "points": 11.6
         },
         {
           "slot": "WR",
@@ -71,7 +71,7 @@
           "slot": "RB",
           "name": "Chuba Hubbard",
           "proTeamId": 29,
-          "points": 9.9
+          "points": 13.1
         },
         {
           "slot": "RB",
@@ -229,7 +229,7 @@
           "slot": "D/ST",
           "name": "Jaguars D/ST",
           "proTeamId": 30,
-          "points": 18.0
+          "points": 16.5
         }
       ]
     },
@@ -239,7 +239,7 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 12.2
+          "points": 12.5
         },
         {
           "slot": "RB",
@@ -471,7 +471,7 @@
           "slot": "QB",
           "name": "Bryce Young",
           "proTeamId": 29,
-          "points": 23.5
+          "points": 23.7
         },
         {
           "slot": "RB",
@@ -681,7 +681,7 @@
           "slot": "Flex",
           "name": "Tommy Tremble",
           "proTeamId": 29,
-          "points": 3.7
+          "points": 4.6
         },
         {
           "slot": "Flex",
