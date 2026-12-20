@@ -13,7 +13,7 @@
           "slot": "RB",
           "name": "Jonah Coleman",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 1.8
         },
         {
           "slot": "RB",
@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 1.4
         },
         {
           "slot": "RB",
@@ -77,7 +77,7 @@
           "slot": "RB",
           "name": "Blake Corum",
           "proTeamId": 14,
-          "points": 0.0
+          "points": 0.2
         },
         {
           "slot": "WR",
@@ -223,7 +223,7 @@
           "slot": "Flex",
           "name": "RJ Harvey",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 0.7
         },
         {
           "slot": "D/ST",
@@ -367,7 +367,7 @@
           "slot": "RB",
           "name": "Braelon Allen",
           "proTeamId": 20,
-          "points": -0.3
+          "points": 0.6
         },
         {
           "slot": "WR",
@@ -397,7 +397,7 @@
           "slot": "Flex",
           "name": "Pat Bryant",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 3.6
         },
         {
           "slot": "D/ST",
@@ -413,7 +413,7 @@
           "slot": "QB",
           "name": "Geno Smith",
           "proTeamId": 20,
-          "points": -3.0
+          "points": 3.8
         },
         {
           "slot": "RB",
@@ -425,7 +425,7 @@
           "slot": "RB",
           "name": "Javonte Williams",
           "proTeamId": 6,
-          "points": 0.0
+          "points": 0.6
         },
         {
           "slot": "WR",
