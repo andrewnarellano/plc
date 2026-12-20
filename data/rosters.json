@@ -181,7 +181,7 @@
           "slot": "QB",
           "name": "Fernando Mendoza",
           "proTeamId": 13,
-          "points": 1.1
+          "points": 9.1
         },
         {
           "slot": "RB",
@@ -211,7 +211,7 @@
           "slot": "TE",
           "name": "Brock Bowers",
           "proTeamId": 13,
-          "points": 1.0
+          "points": 6.6
         },
         {
           "slot": "Flex",
@@ -251,7 +251,7 @@
           "slot": "RB",
           "name": "Ashton Jeanty",
           "proTeamId": 13,
-          "points": 1.0
+          "points": 1.2
         },
         {
           "slot": "WR",
@@ -391,7 +391,7 @@
           "slot": "Flex",
           "name": "George Pickens",
           "proTeamId": 6,
-          "points": 2.5
+          "points": 3.9
         },
         {
           "slot": "Flex",
@@ -413,7 +413,7 @@
           "slot": "QB",
           "name": "Geno Smith",
           "proTeamId": 20,
-          "points": 5.4
+          "points": 11.8
         },
         {
           "slot": "RB",
@@ -669,7 +669,7 @@
           "slot": "WR",
           "name": "Tre Tucker",
           "proTeamId": 13,
-          "points": 0.0
+          "points": 6.7
         },
         {
           "slot": "TE",
