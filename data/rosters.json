@@ -13,7 +13,7 @@
           "slot": "RB",
           "name": "Jonah Coleman",
           "proTeamId": 7,
-          "points": 3.5
+          "points": 12.0
         },
         {
           "slot": "RB",
@@ -101,7 +101,7 @@
           "slot": "Flex",
           "name": "Breece Hall",
           "proTeamId": 20,
-          "points": 3.9
+          "points": 4.0
         },
         {
           "slot": "Flex",
@@ -367,7 +367,7 @@
           "slot": "RB",
           "name": "Braelon Allen",
           "proTeamId": 20,
-          "points": 2.6
+          "points": 2.5
         },
         {
           "slot": "WR",
@@ -413,7 +413,7 @@
           "slot": "QB",
           "name": "Geno Smith",
           "proTeamId": 20,
-          "points": 4.6
+          "points": 2.6
         },
         {
           "slot": "RB",
@@ -425,7 +425,7 @@
           "slot": "RB",
           "name": "Javonte Williams",
           "proTeamId": 6,
-          "points": 1.5
+          "points": 2.2
         },
         {
           "slot": "WR",
@@ -547,7 +547,7 @@
           "slot": "WR",
           "name": "CeeDee Lamb",
           "proTeamId": 6,
-          "points": 0.0
+          "points": 1.7
         },
         {
           "slot": "WR",
@@ -599,7 +599,7 @@
           "slot": "RB",
           "name": "Tyler Allgeier",
           "proTeamId": 22,
-          "points": 2.5
+          "points": 3.0
         },
         {
           "slot": "WR",
