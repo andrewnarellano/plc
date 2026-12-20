@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": -0.2
+          "points": 0.8
         },
         {
           "slot": "RB",
@@ -101,7 +101,7 @@
           "slot": "Flex",
           "name": "Breece Hall",
           "proTeamId": 20,
-          "points": 4.5
+          "points": 6.1
         },
         {
           "slot": "Flex",
@@ -223,7 +223,7 @@
           "slot": "Flex",
           "name": "RJ Harvey",
           "proTeamId": 7,
-          "points": 4.0
+          "points": 3.9
         },
         {
           "slot": "D/ST",
@@ -413,7 +413,7 @@
           "slot": "QB",
           "name": "Geno Smith",
           "proTeamId": 20,
-          "points": 11.8
+          "points": 13.6
         },
         {
           "slot": "RB",
@@ -599,7 +599,7 @@
           "slot": "RB",
           "name": "Tyler Allgeier",
           "proTeamId": 22,
-          "points": 3.0
+          "points": 4.1
         },
         {
           "slot": "WR",
