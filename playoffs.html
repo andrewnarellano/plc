@@ -136,7 +136,7 @@
       padding: 0 20px;
     }
 
-    /* ── Section headers ── */
+    /* ── Section header ── */
     .section-header {
       display: flex;
       align-items: center;
@@ -192,19 +192,17 @@
       border-radius: 4px;
     }
 
-    /* ── Live score cards ── */
+    /* ── Score cards ── */
     .score-grid {
       display: flex;
       flex-direction: column;
       gap: 12px;
-      margin-bottom: 48px;
     }
     .score-card {
       background: rgba(255,255,255,0.05);
       border: 1px solid rgba(255,255,255,0.08);
       border-radius: 10px;
       padding: 14px 16px 12px;
-      position: relative;
       transition: background 0.15s;
       cursor: pointer;
       user-select: none;
@@ -213,39 +211,97 @@
       background: rgba(245,166,35,0.08);
       border-color: rgba(245,166,35,0.35);
     }
-    .score-card-seed {
+
+    /* ── Card layout ── */
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .card-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+    }
+    .card-rank-badge {
       font-family: 'Oswald', sans-serif;
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: rgba(255,255,255,0.35);
-      margin-bottom: 6px;
-    }
-    .score-card-team {
-      font-weight: 700;
       font-size: 0.95rem;
-      line-height: 1.25;
-      margin-bottom: 3px;
+      font-weight: 700;
+      color: rgba(255,255,255,0.3);
+      flex-shrink: 0;
+      min-width: 20px;
+      line-height: 1.4;
+      margin-top: 1px;
     }
-    .score-card-owner {
-      font-size: 0.72rem;
-      color: rgba(255,255,255,0.4);
-      margin-bottom: 10px;
-    }
-    .score-card-score {
+    .score-card.leader .card-rank-badge { color: var(--gold); }
+    .card-info { flex: 1; min-width: 0; }
+    .card-right { flex-shrink: 0; text-align: right; }
+    .card-total {
       font-family: 'Oswald', sans-serif;
       font-size: 1.5rem;
       font-weight: 700;
       line-height: 1;
       color: #fff;
     }
-    .score-card.leader .score-card-score { color: var(--gold); }
-    .crown {
-      position: absolute;
-      top: 14px; right: 16px;
-      font-size: 1.1rem;
-      opacity: 0.9;
+    .score-card.leader .card-total { color: var(--gold); }
+    .card-total-label {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+      margin-top: 4px;
+    }
+
+    .score-card-team {
+      font-weight: 700;
+      font-size: 0.95rem;
+      line-height: 1.25;
+    }
+    .score-card-owner {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.4);
+    }
+
+    /* ── Week chips ── */
+    .week-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 8px;
+    }
+    .wk-chip {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.63rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .wk-chip.done {
+      color: #86efac;
+      background: rgba(134,239,172,0.1);
+      border: 1px solid rgba(134,239,172,0.18);
+    }
+    .wk-chip.active-wk {
+      color: #fff;
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+    .wk-chip.active-wk.is-live {
+      color: #22c55e;
+      background: rgba(34,197,94,0.1);
+      border: 1px solid rgba(34,197,94,0.28);
+    }
+    .wk-chip.future {
+      color: rgba(255,255,255,0.2);
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.09);
     }
 
     /* ── Expand toggle ── */
@@ -329,107 +385,9 @@
     .roster-pts.zero { color: rgba(255,255,255,0.25); }
     .roster-pts.live { color: #22c55e; }
 
-    /* ── Cumulative standings table ── */
-    .table-wrap {
-      background: rgba(255,255,255,0.04);
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid rgba(255,255,255,0.08);
-      margin-bottom: 14px;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-    thead { background: rgba(0,0,0,0.35); }
-    th {
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--gold);
-      padding: 12px 16px;
-      text-align: left;
-      white-space: nowrap;
-    }
-    th.c { text-align: center; }
-    td {
-      padding: 15px 16px;
-      font-size: 0.9rem;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-      vertical-align: middle;
-    }
-    td.c { text-align: center; }
-    tbody tr:hover { background: rgba(255,255,255,0.04); }
-    tbody tr:last-child td { border-bottom: none; }
-    tbody tr.row-leader { background: rgba(245,166,35,0.07); }
-    tbody tr.row-leader:hover { background: rgba(245,166,35,0.11); }
-
-    .rank {
-      font-family: 'Oswald', sans-serif;
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--gold);
-      text-align: center;
-    }
-    .team-name { font-weight: 700; }
-    .owner-sm { font-size: 0.75rem; color: rgba(255,255,255,0.45); margin-top: 2px; }
-
-    .wk-score { font-family: 'Oswald', sans-serif; font-weight: 600; }
-    .wk-score.has-score { color: #86efac; }
-    .wk-score.empty { color: rgba(255,255,255,0.2); }
-    .total-score {
-      font-family: 'Oswald', sans-serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #fff;
-    }
-    tbody tr.row-leader .total-score { color: var(--gold); }
-
-    .last-updated {
-      font-size: 0.7rem;
-      color: rgba(255,255,255,0.3);
-      text-align: right;
-      padding: 10px 16px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-    }
-
-    .hide-sm { }
-    .week-subbanner {
-      display: none;
-      margin-top: 5px;
-      gap: 40px;
-    }
-    .wk-pill {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 2px;
-    }
-    .wk-pill-label {
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.55rem;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: rgba(255,255,255,0.3);
-    }
-    .wk-pill-score {
-      font-family: 'Oswald', sans-serif;
-      font-size: 0.75rem;
-      font-weight: 600;
-    }
-    .wk-pill-score.has-score { color: #86efac; }
-    .wk-pill-score.empty { color: rgba(255,255,255,0.2); }
     @media (max-width: 1050px) {
       .nav-buttons { display: none; }
       .hamburger { display: block; }
-    }
-    @media (max-width: 420px) {
-      .hide-sm { display: none; }
-      td, th { padding: 12px 10px; }
-      .week-subbanner { display: flex; }
     }
   </style>
 </head>
@@ -468,46 +426,20 @@
 
 <div class="container">
 
-  <!-- Live scoring section -->
-  <div style="margin-bottom: 48px;">
-    <div class="section-header">
-      <div class="section-title" id="liveWeekLabel">Week 15 Scores</div>
-      <div style="display:flex;align-items:center;gap:10px;">
-        <span class="preview-tag" id="previewTag" style="display:none;">Preview</span>
-        <div class="live-badge">
-          <div class="live-dot" id="liveDot"></div>
-          <span id="liveStatus">Loading...</span>
-        </div>
-        <span id="headerUpdated" style="font-size:0.68rem;color:rgba(255,255,255,0.25);font-family:'Oswald',sans-serif;"></span>
+  <div class="section-header">
+    <div class="section-title">Championship Standings</div>
+    <div style="display:flex;align-items:center;gap:10px;">
+      <span class="preview-tag" id="previewTag" style="display:none;">Preview</span>
+      <div class="live-badge">
+        <div class="live-dot" id="liveDot"></div>
+        <span id="liveStatus">Loading...</span>
       </div>
-    </div>
-    <div class="score-grid" id="scoreGrid">
-      <div style="grid-column:1/-1;text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Loading...</div>
+      <span id="headerUpdated" style="font-size:0.68rem;color:rgba(255,255,255,0.25);font-family:'Oswald',sans-serif;"></span>
     </div>
   </div>
 
-  <!-- Cumulative standings -->
-  <div class="section-header">
-    <div class="section-title">Championship Standings</div>
-    <div style="font-family:'Oswald',sans-serif;font-size:0.72rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);">Cumulative · Wks 15–17</div>
-  </div>
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th class="c">#</th>
-          <th>Team</th>
-          <th class="c hide-sm">Wk 15</th>
-          <th class="c hide-sm">Wk 16</th>
-          <th class="c hide-sm">Wk 17</th>
-          <th class="c">Total</th>
-        </tr>
-      </thead>
-      <tbody id="standingsBody">
-        <tr><td colspan="6" style="text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Loading...</td></tr>
-      </tbody>
-    </table>
-    <div class="last-updated" id="lastUpdated"></div>
+  <div class="score-grid" id="scoreGrid">
+    <div style="text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Loading...</div>
   </div>
 
 </div>
@@ -531,11 +463,6 @@
   function bust(url) {
     return url + '?v=' + Date.now();
   }
-
-  function fmt(val) {
-    return val > 0 ? val.toFixed(2) : '—';
-  }
-
 
   function buildGameLookup(scoreboard) {
     var lookup = {};
@@ -580,9 +507,7 @@
         });
     }).catch(function() {
       document.getElementById('scoreGrid').innerHTML =
-        '<div style="grid-column:1/-1;text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Failed to load data.</div>';
-      document.getElementById('standingsBody').innerHTML =
-        '<tr><td colspan="6" style="text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Failed to load data.</td></tr>';
+        '<div style="text-align:center;padding:32px;color:rgba(255,255,255,0.4);">Failed to load data.</div>';
     });
   }
 
@@ -628,14 +553,13 @@
     }
 
     if (activeWeek === null) {
-      // No playoff weeks yet — fall back to most recent regular season week for preview
       activeWeek = totalWeeks;
       isPreview  = true;
       anyLive    = false;
     }
 
-    // Build live scores for active week
-    var liveScores = playoffTeams.map(function(t) {
+    // Build per-team entries with display score and cumulative total
+    var entries = playoffTeams.map(function(t) {
       var scheduleScore = 0;
       if (isPreview) {
         var matchups = weeks[String(activeWeek)] || [];
@@ -653,14 +577,32 @@
       var rosterTotal = starters.reduce(function(sum, p) { return sum + p.points; }, 0);
       var displayScore = starters.length > 0 ? rosterTotal : scheduleScore;
 
-      return { team: t, score: scheduleScore, displayScore: displayScore, starters: starters };
+      // Cumulative: completed weeks from scoreMap, active week from displayScore
+      var cumulativeTotal = 0;
+      if (!isPreview) {
+        PLAYOFF_WEEKS.forEach(function(wk) {
+          if (wk < activeWeek) {
+            cumulativeTotal += scoreMap[t.teamId][wk];
+          } else if (wk === activeWeek) {
+            cumulativeTotal += displayScore;
+          }
+        });
+      }
+
+      return { team: t, displayScore: displayScore, starters: starters, cumulativeTotal: cumulativeTotal };
     });
 
-    liveScores.sort(function(a, b) { return b.displayScore - a.displayScore; });
+    // Sort by cumulative total; in preview, preserve seed order
+    if (isPreview) {
+      entries.sort(function(a, b) {
+        return PLAYOFF_TEAM_IDS.indexOf(a.team.teamId) - PLAYOFF_TEAM_IDS.indexOf(b.team.teamId);
+      });
+    } else {
+      entries.sort(function(a, b) { return b.cumulativeTotal - a.cumulativeTotal; });
+    }
 
-    document.getElementById('liveWeekLabel').textContent = 'Week ' + activeWeek + ' Scores';
+    // Update status indicators
     document.getElementById('previewTag').style.display = isPreview ? '' : 'none';
-
     var liveDot    = document.getElementById('liveDot');
     var liveStatus = document.getElementById('liveStatus');
     if (anyLive) {
@@ -671,25 +613,49 @@
       liveStatus.textContent = 'Final';
     }
 
-    // Render score cards
     var now = new Date();
     var updatedText = 'Updated ' + now.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ' at ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    document.getElementById('headerUpdated').textContent = updatedText;
 
+    // Render combined cards
     var grid = document.getElementById('scoreGrid');
     grid.innerHTML = '';
-    liveScores.forEach(function(entry, idx) {
-      var isLeader = idx === 0 && entry.displayScore > 0;
+
+    entries.forEach(function(entry, idx) {
+      var isLeader = idx === 0 && entry.cumulativeTotal > 0;
       var card = document.createElement('div');
       card.className = 'score-card' + (isLeader ? ' leader' : '');
 
       var starters = entry.starters;
 
+      // Rank badge: crown for leader, number for rest
+      var rankHtml = isLeader ? '&#127942;' : '#' + (idx + 1);
+
+      // Week chips
+      var chipsHtml = '';
+      if (!isPreview) {
+        PLAYOFF_WEEKS.forEach(function(wk) {
+          var label = 'W' + wk;
+          if (wk < activeWeek) {
+            var sc = scoreMap[entry.team.teamId][wk];
+            chipsHtml += '<span class="wk-chip done">' + label + ' &middot; ' + (sc > 0 ? sc.toFixed(2) : '&mdash;') + '</span>';
+          } else if (wk === activeWeek) {
+            var sc = entry.displayScore;
+            var liveClass = anyLive ? ' is-live' : '';
+            chipsHtml += '<span class="wk-chip active-wk' + liveClass + '">' + label + ' &middot; ' + (sc > 0 ? sc.toFixed(2) : '&mdash;') + '</span>';
+          } else {
+            chipsHtml += '<span class="wk-chip future">' + label + ' &middot; &mdash;</span>';
+          }
+        });
+      }
+
+      // Roster rows
       var rosterHtml = '';
       if (starters.length > 0) {
         starters.forEach(function(p) {
           var gameInfo = gameLookup[p.proTeamId];
           var gameLine = gameInfo
-            ? '<span class="roster-game">' + gameInfo.opponent + ' · ' + gameInfo.timeLabel + '</span>'
+            ? '<span class="roster-game">' + gameInfo.opponent + ' &middot; ' + gameInfo.timeLabel + '</span>'
             : '';
           var isLive  = gameInfo && gameInfo.state === 'in';
           var ptsClass = isLive ? ' live' : (p.points === 0 ? ' zero' : '');
@@ -705,19 +671,30 @@
         });
       }
 
+      var totalDisplay = entry.cumulativeTotal > 0 ? entry.cumulativeTotal.toFixed(2) : '&mdash;';
+
       card.innerHTML =
-        (isLeader ? '<div class="crown">&#127942;</div>' : '') +
-        '<div class="score-card-team">' + entry.team.name + '</div>' +
-        '<div class="score-card-owner">' + entry.team.owner + '</div>' +
-        '<div class="score-card-score">' + entry.displayScore.toFixed(2) + '</div>' +
+        '<div class="card-top">' +
+          '<div class="card-left">' +
+            '<div class="card-rank-badge">' + rankHtml + '</div>' +
+            '<div class="card-info">' +
+              '<div class="score-card-team">' + entry.team.name + '</div>' +
+              '<div class="score-card-owner">' + entry.team.owner + '</div>' +
+              (chipsHtml ? '<div class="week-chips">' + chipsHtml + '</div>' : '') +
+            '</div>' +
+          '</div>' +
+          '<div class="card-right">' +
+            '<div class="card-total">' + totalDisplay + '</div>' +
+            '<div class="card-total-label">Total</div>' +
+          '</div>' +
+        '</div>' +
         (starters.length > 0
           ? '<div class="card-expand-toggle">' +
               '<span class="toggle-label">Lineup</span>' +
               '<span class="toggle-chevron">&#9660;</span>' +
             '</div>' +
             '<div class="card-roster">' + rosterHtml + '</div>'
-          : '') +
-        '';
+          : '');
 
       if (starters.length > 0) {
         card.addEventListener('click', function() { card.classList.toggle('open'); });
@@ -725,49 +702,6 @@
 
       grid.appendChild(card);
     });
-
-    // Build cumulative standings
-    var cumulativeTeams = playoffTeams.map(function(t) {
-      var wk15 = scoreMap[t.teamId][15];
-      var wk16 = scoreMap[t.teamId][16];
-      var wk17 = scoreMap[t.teamId][17];
-      var total = wk15 + wk16 + wk17;
-      return { team: t, wk15: wk15, wk16: wk16, wk17: wk17, total: total };
-    });
-    cumulativeTeams.sort(function(a, b) { return b.total - a.total; });
-
-    var tbody = document.getElementById('standingsBody');
-    tbody.innerHTML = '';
-    cumulativeTeams.forEach(function(entry, idx) {
-      var rank     = idx + 1;
-      var isLeader = rank === 1;
-      var tr = document.createElement('tr');
-      if (isLeader) tr.className = 'row-leader';
-      function wkPill(label, score) {
-        var cls = score > 0 ? 'has-score' : 'empty';
-        var val = score > 0 ? score.toFixed(2) : '—';
-        return '<div class="wk-pill"><span class="wk-pill-label">' + label + '</span><span class="wk-pill-score ' + cls + '">' + val + '</span></div>';
-      }
-      tr.innerHTML =
-        '<td class="rank">' + rank + '</td>' +
-        '<td>' +
-          '<div class="team-name">' + entry.team.name + '</div>' +
-          '<div class="owner-sm">' + entry.team.owner + '</div>' +
-          '<div class="week-subbanner">' +
-            wkPill('W15', entry.wk15) +
-            wkPill('W16', entry.wk16) +
-            wkPill('W17', entry.wk17) +
-          '</div>' +
-        '</td>' +
-        '<td class="c hide-sm"><span class="wk-score ' + (entry.wk15 > 0 ? 'has-score' : 'empty') + '">' + fmt(entry.wk15) + '</span></td>' +
-        '<td class="c hide-sm"><span class="wk-score ' + (entry.wk16 > 0 ? 'has-score' : 'empty') + '">' + fmt(entry.wk16) + '</span></td>' +
-        '<td class="c hide-sm"><span class="wk-score ' + (entry.wk17 > 0 ? 'has-score' : 'empty') + '">' + fmt(entry.wk17) + '</span></td>' +
-        '<td class="c"><span class="total-score">' + (entry.total > 0 ? entry.total.toFixed(2) : '—') + '</span></td>';
-      tbody.appendChild(tr);
-    });
-
-    document.getElementById('headerUpdated').textContent = updatedText;
-    document.getElementById('lastUpdated').textContent = updatedText;
   }
 
   loadData();
