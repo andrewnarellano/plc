@@ -327,6 +327,16 @@
       transition: transform 0.2s;
     }
     .score-card.open .toggle-chevron { transform: rotate(180deg); }
+    .toggle-left { display: flex; align-items: center; gap: 8px; }
+    .lineup-stat {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .lineup-stat.in-play { color: #22c55e; }
+    .lineup-stat.to-play { color: rgba(255,255,255,0.3); }
 
     /* ── Player roster breakdown ── */
     .card-roster {
@@ -649,6 +659,17 @@
         });
       }
 
+      // Player status counts for toggle label
+      var inPlay = 0, toPlay = 0;
+      starters.forEach(function(p) {
+        var g = gameLookup[p.proTeamId];
+        if (g && g.state === 'in') inPlay++;
+        else if (g && g.state === 'pre') toPlay++;
+      });
+      var statusHtml = '';
+      if (inPlay > 0) statusHtml += '<span class="lineup-stat in-play">' + inPlay + ' In Play</span>';
+      if (toPlay > 0) statusHtml += '<span class="lineup-stat to-play">' + toPlay + ' To Play</span>';
+
       // Roster rows
       var rosterHtml = '';
       if (starters.length > 0) {
@@ -690,7 +711,7 @@
         '</div>' +
         (starters.length > 0
           ? '<div class="card-expand-toggle">' +
-              '<span class="toggle-label">Lineup</span>' +
+              '<div class="toggle-left"><span class="toggle-label">Lineup</span>' + statusHtml + '</div>' +
               '<span class="toggle-chevron">&#9660;</span>' +
             '</div>' +
             '<div class="card-roster">' + rosterHtml + '</div>'
