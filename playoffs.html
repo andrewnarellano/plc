@@ -337,6 +337,7 @@
     }
     .lineup-stat.in-play { color: #22c55e; }
     .lineup-stat.to-play { color: rgba(255,255,255,0.3); }
+    .lineup-stat.sep { color: rgba(255,255,255,0.15); }
 
     /* ── Player roster breakdown ── */
     .card-roster {
@@ -668,6 +669,7 @@
       });
       var statusHtml = '';
       if (inPlay > 0) statusHtml += '<span class="lineup-stat in-play">In Play: ' + inPlay + '</span>';
+      if (inPlay > 0 && toPlay > 0) statusHtml += '<span class="lineup-stat sep">|</span>';
       if (toPlay > 0) statusHtml += '<span class="lineup-stat to-play">To Play: ' + toPlay + '</span>';
 
       // Roster rows
