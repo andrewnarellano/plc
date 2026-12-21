@@ -419,7 +419,7 @@
           "slot": "RB",
           "name": "Jahmyr Gibbs",
           "proTeamId": 8,
-          "points": 30.0
+          "points": 29.9
         },
         {
           "slot": "RB",
@@ -443,7 +443,7 @@
           "slot": "TE",
           "name": "T.J. Hockenson",
           "proTeamId": 16,
-          "points": 4.8
+          "points": 11.4
         },
         {
           "slot": "Flex",
@@ -577,7 +577,7 @@
           "slot": "D/ST",
           "name": "Lions D/ST",
           "proTeamId": 8,
-          "points": 19.5
+          "points": 16.0
         }
       ]
     },
