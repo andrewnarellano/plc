@@ -577,7 +577,7 @@
           "slot": "D/ST",
           "name": "Lions D/ST",
           "proTeamId": 8,
-          "points": 7.5
+          "points": 16.5
         }
       ]
     },
@@ -693,7 +693,7 @@
           "slot": "D/ST",
           "name": "Vikings D/ST",
           "proTeamId": 16,
-          "points": 5.5
+          "points": 5.0
         }
       ]
     }
