@@ -257,7 +257,7 @@
           "slot": "WR",
           "name": "Justin Jefferson",
           "proTeamId": 16,
-          "points": 0.0
+          "points": 1.0
         },
         {
           "slot": "WR",
@@ -629,7 +629,7 @@
           "slot": "Flex",
           "name": "Aaron Jones Sr.",
           "proTeamId": 16,
-          "points": 0.5
+          "points": 0.9
         },
         {
           "slot": "D/ST",
