@@ -43,7 +43,7 @@
           "slot": "Flex",
           "name": "Amon-Ra St. Brown",
           "proTeamId": 8,
-          "points": 0.0
+          "points": 2.2
         },
         {
           "slot": "Flex",
@@ -419,7 +419,7 @@
           "slot": "RB",
           "name": "Jahmyr Gibbs",
           "proTeamId": 8,
-          "points": 0.2
+          "points": 3.4
         },
         {
           "slot": "RB",
@@ -629,7 +629,7 @@
           "slot": "Flex",
           "name": "Aaron Jones Sr.",
           "proTeamId": 16,
-          "points": 0.0
+          "points": 0.5
         },
         {
           "slot": "D/ST",
@@ -693,7 +693,7 @@
           "slot": "D/ST",
           "name": "Vikings D/ST",
           "proTeamId": 16,
-          "points": 13.0
+          "points": 11.5
         }
       ]
     }
