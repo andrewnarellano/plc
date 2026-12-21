@@ -667,8 +667,8 @@
         else if (g && g.state === 'pre') toPlay++;
       });
       var statusHtml = '';
-      if (inPlay > 0) statusHtml += '<span class="lineup-stat in-play">' + inPlay + ' In Play</span>';
-      if (toPlay > 0) statusHtml += '<span class="lineup-stat to-play">' + toPlay + ' To Play</span>';
+      if (inPlay > 0) statusHtml += '<span class="lineup-stat in-play">In Play: ' + inPlay + '</span>';
+      if (toPlay > 0) statusHtml += '<span class="lineup-stat to-play">To Play: ' + toPlay + '</span>';
 
       // Roster rows
       var rosterHtml = '';
