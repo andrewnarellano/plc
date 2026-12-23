@@ -319,8 +319,8 @@
         },
         {
           "slot": "WR",
-          "name": "Tetairoa McMillan",
-          "proTeamId": 29,
+          "name": "Matthew Golden",
+          "proTeamId": 9,
           "points": 0.0
         },
         {
@@ -331,14 +331,14 @@
         },
         {
           "slot": "Flex",
-          "name": "Rome Odunze",
-          "proTeamId": 3,
+          "name": "Tetairoa McMillan",
+          "proTeamId": 29,
           "points": 0.0
         },
         {
           "slot": "Flex",
-          "name": "Matthew Golden",
-          "proTeamId": 9,
+          "name": "Rome Odunze",
+          "proTeamId": 3,
           "points": 0.0
         },
         {
