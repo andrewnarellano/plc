@@ -11,8 +11,8 @@
         },
         {
           "slot": "RB",
-          "name": "Jonah Coleman",
-          "proTeamId": 7,
+          "name": "Kenneth Walker III",
+          "proTeamId": 12,
           "points": 0.0
         },
         {
@@ -41,14 +41,14 @@
         },
         {
           "slot": "Flex",
-          "name": "Amon-Ra St. Brown",
-          "proTeamId": 8,
+          "name": "Jonah Coleman",
+          "proTeamId": 7,
           "points": 0.0
         },
         {
           "slot": "Flex",
-          "name": "Kenneth Walker III",
-          "proTeamId": 12,
+          "name": "Harrison Wallace III",
+          "proTeamId": 22,
           "points": 0.0
         },
         {
@@ -279,8 +279,8 @@
         },
         {
           "slot": "Flex",
-          "name": "Rashod Bateman",
-          "proTeamId": 33,
+          "name": "Brian Thomas Jr.",
+          "proTeamId": 30,
           "points": 0.0
         },
         {
@@ -487,14 +487,14 @@
         },
         {
           "slot": "WR",
-          "name": "Carnell Tate",
-          "proTeamId": 10,
+          "name": "Luther Burden III",
+          "proTeamId": 3,
           "points": 0.0
         },
         {
           "slot": "WR",
-          "name": "Luther Burden III",
-          "proTeamId": 3,
+          "name": "Quentin Johnston",
+          "proTeamId": 24,
           "points": 0.0
         },
         {
