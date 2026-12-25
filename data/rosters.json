@@ -83,7 +83,7 @@
           "slot": "WR",
           "name": "DeVonta Smith",
           "proTeamId": 21,
-          "points": 0.0
+          "points": 1.4
         },
         {
           "slot": "WR",
@@ -203,8 +203,8 @@
         },
         {
           "slot": "WR",
-          "name": "Deebo Samuel Sr.",
-          "proTeamId": 25,
+          "name": "Jameson Williams",
+          "proTeamId": 8,
           "points": 0.0
         },
         {
@@ -309,7 +309,7 @@
           "slot": "RB",
           "name": "Tank Bigsby",
           "proTeamId": 21,
-          "points": 1.2
+          "points": 10.2
         },
         {
           "slot": "WR",
