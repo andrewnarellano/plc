@@ -591,26 +591,26 @@
         },
         {
           "slot": "RB",
-          "name": "Bijan Robinson",
-          "proTeamId": 1,
-          "points": 0.0
-        },
-        {
-          "slot": "RB",
           "name": "Tyler Allgeier",
           "proTeamId": 22,
           "points": 0.0
         },
         {
-          "slot": "WR",
-          "name": "Mike Evans",
-          "proTeamId": 25,
+          "slot": "RB",
+          "name": "Brian Robinson Jr.",
+          "proTeamId": 1,
           "points": 0.0
         },
         {
           "slot": "WR",
           "name": "Khalil Shakir",
           "proTeamId": 2,
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "name": "Caleb Douglas",
+          "proTeamId": 15,
           "points": 0.0
         },
         {
