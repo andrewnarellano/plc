@@ -13,7 +13,7 @@
           "slot": "RB",
           "name": "Jonah Coleman",
           "proTeamId": 7,
-          "points": 0.4
+          "points": 3.2
         },
         {
           "slot": "RB",
@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 1.8
+          "points": 2.8
         },
         {
           "slot": "RB",
@@ -379,7 +379,7 @@
           "slot": "WR",
           "name": "Pat Bryant",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 1.9
         },
         {
           "slot": "TE",
