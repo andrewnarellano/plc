@@ -13,7 +13,7 @@
           "slot": "RB",
           "name": "Jonah Coleman",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 0.4
         },
         {
           "slot": "RB",
@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 0.6
         },
         {
           "slot": "RB",
@@ -223,7 +223,7 @@
           "slot": "Flex",
           "name": "RJ Harvey",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 1.5
         },
         {
           "slot": "D/ST",
@@ -275,7 +275,7 @@
           "slot": "Flex",
           "name": "Jaylen Waddle",
           "proTeamId": 7,
-          "points": 0.0
+          "points": 2.3
         },
         {
           "slot": "Flex",
