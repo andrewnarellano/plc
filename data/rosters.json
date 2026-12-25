@@ -5,8 +5,8 @@
       "starters": [
         {
           "slot": "QB",
-          "name": "Caleb Williams",
-          "proTeamId": 3,
+          "name": "Trevor Lawrence",
+          "proTeamId": 30,
           "points": 0.0
         },
         {
@@ -41,14 +41,14 @@
         },
         {
           "slot": "Flex",
-          "name": "Jonah Coleman",
-          "proTeamId": 7,
+          "name": "Amon-Ra St. Brown",
+          "proTeamId": 8,
           "points": 0.0
         },
         {
           "slot": "Flex",
-          "name": "Harrison Wallace III",
-          "proTeamId": 22,
+          "name": "Jonah Coleman",
+          "proTeamId": 7,
           "points": 0.0
         },
         {
@@ -123,7 +123,7 @@
           "slot": "QB",
           "name": "C.J. Stroud",
           "proTeamId": 34,
-          "points": 9.3
+          "points": 9.5
         },
         {
           "slot": "RB",
