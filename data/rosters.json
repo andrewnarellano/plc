@@ -13,7 +13,7 @@
           "slot": "RB",
           "name": "Jonah Coleman",
           "proTeamId": 7,
-          "points": 4.0
+          "points": 5.7
         },
         {
           "slot": "RB",
@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 7.0
+          "points": 7.2
         },
         {
           "slot": "RB",
@@ -489,7 +489,7 @@
           "slot": "WR",
           "name": "DJ Moore",
           "proTeamId": 2,
-          "points": 0.0
+          "points": -0.3
         },
         {
           "slot": "WR",
@@ -645,7 +645,7 @@
           "slot": "QB",
           "name": "Josh Allen",
           "proTeamId": 2,
-          "points": 13.6
+          "points": 14.0
         },
         {
           "slot": "RB",
