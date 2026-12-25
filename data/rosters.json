@@ -411,8 +411,8 @@
       "starters": [
         {
           "slot": "QB",
-          "name": "Geno Smith",
-          "proTeamId": 20,
+          "name": "Jared Goff",
+          "proTeamId": 8,
           "points": 0.0
         },
         {
@@ -447,14 +447,14 @@
         },
         {
           "slot": "Flex",
-          "name": "Adonai Mitchell",
-          "proTeamId": 20,
+          "name": "Sam LaPorta",
+          "proTeamId": 8,
           "points": 0.0
         },
         {
           "slot": "Flex",
-          "name": "Raheim Sanders",
-          "proTeamId": 5,
+          "name": "Adonai Mitchell",
+          "proTeamId": 20,
           "points": 0.0
         },
         {
