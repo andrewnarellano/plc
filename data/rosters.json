@@ -529,7 +529,7 @@
           "slot": "QB",
           "name": "Jordan Love",
           "proTeamId": 9,
-          "points": 2.4
+          "points": -0.6
         },
         {
           "slot": "RB",
@@ -571,7 +571,7 @@
           "slot": "Flex",
           "name": "Kyle Monangai",
           "proTeamId": 3,
-          "points": 1.0
+          "points": 3.1
         },
         {
           "slot": "D/ST",
