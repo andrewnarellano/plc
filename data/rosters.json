@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 18.6
+          "points": 21.0
         },
         {
           "slot": "RB",
@@ -223,7 +223,7 @@
           "slot": "Flex",
           "name": "RJ Harvey",
           "proTeamId": 7,
-          "points": 8.7
+          "points": 10.7
         },
         {
           "slot": "D/ST",
@@ -379,7 +379,7 @@
           "slot": "WR",
           "name": "Pat Bryant",
           "proTeamId": 7,
-          "points": 21.1
+          "points": 23.8
         },
         {
           "slot": "TE",
@@ -489,7 +489,7 @@
           "slot": "WR",
           "name": "DJ Moore",
           "proTeamId": 2,
-          "points": -0.3
+          "points": 13.5
         },
         {
           "slot": "WR",
@@ -645,7 +645,7 @@
           "slot": "QB",
           "name": "Josh Allen",
           "proTeamId": 2,
-          "points": 23.8
+          "points": 33.2
         },
         {
           "slot": "RB",
