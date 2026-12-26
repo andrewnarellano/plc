@@ -65,7 +65,7 @@
           "slot": "QB",
           "name": "Bo Nix",
           "proTeamId": 7,
-          "points": 8.6
+          "points": 16.4
         },
         {
           "slot": "RB",
@@ -223,7 +223,7 @@
           "slot": "Flex",
           "name": "RJ Harvey",
           "proTeamId": 7,
-          "points": 7.0
+          "points": 7.7
         },
         {
           "slot": "D/ST",
@@ -379,7 +379,7 @@
           "slot": "WR",
           "name": "Pat Bryant",
           "proTeamId": 7,
-          "points": 7.8
+          "points": 21.1
         },
         {
           "slot": "TE",
@@ -645,13 +645,13 @@
           "slot": "QB",
           "name": "Josh Allen",
           "proTeamId": 2,
-          "points": 14.0
+          "points": 15.6
         },
         {
           "slot": "RB",
           "name": "James Cook III",
           "proTeamId": 2,
-          "points": 5.9
+          "points": 10.3
         },
         {
           "slot": "RB",
