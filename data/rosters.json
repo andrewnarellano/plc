@@ -31,7 +31,7 @@
           "slot": "WR",
           "name": "Tee Higgins",
           "proTeamId": 4,
-          "points": 0.0
+          "points": 6.8
         },
         {
           "slot": "TE",
@@ -159,7 +159,7 @@
           "slot": "Flex",
           "name": "Samaje Perine",
           "proTeamId": 4,
-          "points": 20.8
+          "points": 31.1
         },
         {
           "slot": "Flex",
@@ -239,7 +239,7 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 0.0
+          "points": 6.4
         },
         {
           "slot": "RB",
@@ -257,7 +257,7 @@
           "slot": "WR",
           "name": "Justin Jefferson",
           "proTeamId": 16,
-          "points": 0.0
+          "points": 3.4
         },
         {
           "slot": "WR",
@@ -287,7 +287,7 @@
           "slot": "D/ST",
           "name": "Commanders D/ST",
           "proTeamId": 28,
-          "points": 0.0
+          "points": 8.0
         }
       ]
     },
@@ -355,7 +355,7 @@
           "slot": "QB",
           "name": "Joe Burrow",
           "proTeamId": 4,
-          "points": 9.0
+          "points": 29.4
         },
         {
           "slot": "RB",
@@ -443,7 +443,7 @@
           "slot": "TE",
           "name": "T.J. Hockenson",
           "proTeamId": 16,
-          "points": 0.0
+          "points": 1.1
         },
         {
           "slot": "Flex",
@@ -477,7 +477,7 @@
           "slot": "RB",
           "name": "Jonathan Taylor",
           "proTeamId": 11,
-          "points": 9.8
+          "points": 13.0
         },
         {
           "slot": "RB",
@@ -617,7 +617,7 @@
           "slot": "TE",
           "name": "Tyler Warren",
           "proTeamId": 11,
-          "points": 4.2
+          "points": 17.8
         },
         {
           "slot": "Flex",
@@ -629,7 +629,7 @@
           "slot": "Flex",
           "name": "Aaron Jones Sr.",
           "proTeamId": 16,
-          "points": 0.0
+          "points": 7.5
         },
         {
           "slot": "D/ST",
@@ -663,7 +663,7 @@
           "slot": "WR",
           "name": "Ja'Marr Chase",
           "proTeamId": 4,
-          "points": 3.4
+          "points": 11.5
         },
         {
           "slot": "WR",
@@ -693,7 +693,7 @@
           "slot": "D/ST",
           "name": "Vikings D/ST",
           "proTeamId": 16,
-          "points": 0.0
+          "points": 14.5
         }
       ]
     }
