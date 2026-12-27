@@ -239,7 +239,7 @@
           "slot": "QB",
           "name": "Jayden Daniels",
           "proTeamId": 28,
-          "points": 6.4
+          "points": 15.3
         },
         {
           "slot": "RB",
@@ -257,7 +257,7 @@
           "slot": "WR",
           "name": "Justin Jefferson",
           "proTeamId": 16,
-          "points": 3.4
+          "points": 8.9
         },
         {
           "slot": "WR",
@@ -287,7 +287,7 @@
           "slot": "D/ST",
           "name": "Commanders D/ST",
           "proTeamId": 28,
-          "points": 8.0
+          "points": 14.0
         }
       ]
     },
@@ -443,7 +443,7 @@
           "slot": "TE",
           "name": "T.J. Hockenson",
           "proTeamId": 16,
-          "points": 1.1
+          "points": 6.4
         },
         {
           "slot": "Flex",
@@ -629,7 +629,7 @@
           "slot": "Flex",
           "name": "Aaron Jones Sr.",
           "proTeamId": 16,
-          "points": 7.5
+          "points": 11.0
         },
         {
           "slot": "D/ST",
@@ -693,7 +693,7 @@
           "slot": "D/ST",
           "name": "Vikings D/ST",
           "proTeamId": 16,
-          "points": 14.5
+          "points": 9.5
         }
       ]
     }
