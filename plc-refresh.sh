@@ -1,6 +1,5 @@
 #!/bin/bash
-exec 200>/tmp/plc-refresh.lock
-flock -n 200 || exit 0
+( set -C; echo $$ > /tmp/plc-refresh.lock ) 2>/dev/null || exit 0
 cd ~/plc
 git fetch origin 2>/dev/null
 git reset --hard origin/main 2>/dev/null
