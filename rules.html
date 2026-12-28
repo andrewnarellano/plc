@@ -489,7 +489,10 @@
   });
 
   function toggle(header) {
-    header.closest('.rule-section').classList.toggle('open');
+    var section = header.closest('.rule-section');
+    var isOpen = section.classList.contains('open');
+    document.querySelectorAll('.rule-section.open').forEach(function(s) { s.classList.remove('open'); });
+    if (!isOpen) section.classList.add('open');
   }
 </script>
 </body>
