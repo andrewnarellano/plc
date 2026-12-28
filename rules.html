@@ -204,6 +204,52 @@
     .rule-text { color: rgba(255,255,255,0.85); }
     .rule-text strong { color: #fff; font-weight: 700; }
 
+    .score-groups {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 32px;
+    }
+    .score-group { padding-top: 16px; }
+    .score-group-header {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold);
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(245,166,35,0.3);
+      margin-bottom: 4px;
+    }
+    .score-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.875rem;
+    }
+    .score-row:last-child { border-bottom: none; }
+    .score-label { color: rgba(255,255,255,0.8); flex: 1; }
+    .score-val {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+      color: #7ecf7e;
+    }
+    .score-val.neg { color: #e87070; }
+    .score-group-full {
+      grid-column: 1 / -1;
+      padding-top: 16px;
+    }
+
+    @media (max-width: 560px) {
+      .score-groups { grid-template-columns: 1fr; }
+      .score-group-full { grid-column: 1; }
+    }
+
     @media (max-width: 1050px) {
       .nav-buttons { display: none; }
       .hamburger { display: block; }
@@ -254,14 +300,80 @@
       <div class="rule-chevron">▼</div>
     </div>
     <div class="rule-body">
-      <div class="rule-item"><div class="rule-bullet">▸</div><div class="rule-text"><strong>Passing TD:</strong> Placeholder value pts</div></div>
-      <div class="rule-item"><div class="rule-bullet">▸</div><div class="rule-text"><strong>Rushing TD:</strong> Placeholder value pts</div></div>
-      <div class="rule-item"><div class="rule-bullet">▸</div><div class="rule-text"><strong>Receiving TD:</strong> Placeholder value pts</div></div>
-      <div class="rule-item"><div class="rule-bullet">▸</div><div class="rule-text"><strong>Passing Yards:</strong> Placeholder value pts per yard</div></div>
-      <div class="rule-item"><div class="rule-bullet">▸</div><div class="rule-text"><strong>Rushing Yards:</strong> Placeholder value pts per yard</div></div>
-      <div class="rule-item"><div class="rule-bullet">▸</div><div class="rule-text"><strong>Receiving Yards:</strong> Placeholder value pts per yard</div></div>
-      <div class="rule-item"><div class="rule-bullet">▸</div><div class="rule-text"><strong>Interception (thrown):</strong> Placeholder value pts</div></div>
-      <div class="rule-item"><div class="rule-bullet">▸</div><div class="rule-text"><strong>Fumble Lost:</strong> Placeholder value pts</div></div>
+      <div class="score-groups">
+
+        <div class="score-group">
+          <div class="score-group-header">Passing</div>
+          <div class="score-row"><span class="score-label">Every 5 passing yards (PY5)</span><span class="score-val">0.2</span></div>
+          <div class="score-row"><span class="score-label">TD Pass (PTD)</span><span class="score-val">6</span></div>
+          <div class="score-row"><span class="score-label">40+ yard TD pass bonus (PTD40)</span><span class="score-val">1</span></div>
+          <div class="score-row"><span class="score-label">Interceptions Thrown (INT)</span><span class="score-val neg">−3</span></div>
+          <div class="score-row"><span class="score-label">2pt Passing Conversion (2PC)</span><span class="score-val">2</span></div>
+          <div class="score-row"><span class="score-label">300–399 yard passing game (P300)</span><span class="score-val">1</span></div>
+          <div class="score-row"><span class="score-label">400+ yard passing game (P400)</span><span class="score-val">2</span></div>
+        </div>
+
+        <div class="score-group">
+          <div class="score-group-header">Rushing</div>
+          <div class="score-row"><span class="score-label">Rushing Yards (RY)</span><span class="score-val">0.1</span></div>
+          <div class="score-row"><span class="score-label">TD Rush (RTD)</span><span class="score-val">6</span></div>
+          <div class="score-row"><span class="score-label">40+ yard TD rush bonus (RTD40)</span><span class="score-val">1</span></div>
+          <div class="score-row"><span class="score-label">2pt Rushing Conversion (2PR)</span><span class="score-val">2</span></div>
+          <div class="score-row"><span class="score-label">100–199 yard rushing game (RY100)</span><span class="score-val">1</span></div>
+          <div class="score-row"><span class="score-label">200+ yard rushing game (RY200)</span><span class="score-val">2</span></div>
+        </div>
+
+        <div class="score-group">
+          <div class="score-group-header">Receiving</div>
+          <div class="score-row"><span class="score-label">Receiving Yards (REY)</span><span class="score-val">0.1</span></div>
+          <div class="score-row"><span class="score-label">Each Reception (REC)</span><span class="score-val">0.5</span></div>
+          <div class="score-row"><span class="score-label">TD Reception (RETD)</span><span class="score-val">6</span></div>
+          <div class="score-row"><span class="score-label">40+ yard TD rec bonus (RETD40)</span><span class="score-val">1</span></div>
+          <div class="score-row"><span class="score-label">2pt Receiving Conversion (2PRE)</span><span class="score-val">2</span></div>
+          <div class="score-row"><span class="score-label">100–199 yard receiving game (REY100)</span><span class="score-val">1</span></div>
+          <div class="score-row"><span class="score-label">200+ yard receiving game (REY200)</span><span class="score-val">2</span></div>
+        </div>
+
+        <div class="score-group">
+          <div class="score-group-header">Miscellaneous</div>
+          <div class="score-row"><span class="score-label">Kickoff Return TD (KRTD)</span><span class="score-val">6</span></div>
+          <div class="score-row"><span class="score-label">Punt Return TD (PRTD)</span><span class="score-val">6</span></div>
+          <div class="score-row"><span class="score-label">Fumble Recovered for TD (FTD)</span><span class="score-val">6</span></div>
+          <div class="score-row"><span class="score-label">Total Fumbles Lost (FUML)</span><span class="score-val neg">−2</span></div>
+          <div class="score-row"><span class="score-label">Fumble Return TD (FRTD)</span><span class="score-val">6</span></div>
+        </div>
+
+        <div class="score-group score-group-full">
+          <div class="score-group-header">Team Defense / Special Teams</div>
+          <div class="score-groups" style="padding-top:0;">
+            <div class="score-group" style="padding-top:8px;">
+              <div class="score-row"><span class="score-label">Kickoff Return TD (KRTD)</span><span class="score-val">6</span></div>
+              <div class="score-row"><span class="score-label">Punt Return TD (PRTD)</span><span class="score-val">6</span></div>
+              <div class="score-row"><span class="score-label">Interception Return TD (INTTD)</span><span class="score-val">6</span></div>
+              <div class="score-row"><span class="score-label">Fumble Return TD (FRTD)</span><span class="score-val">6</span></div>
+              <div class="score-row"><span class="score-label">Blocked Punt or FG return for TD (BLKKRTD)</span><span class="score-val">6</span></div>
+              <div class="score-row"><span class="score-label">Each Sack (SK)</span><span class="score-val">1</span></div>
+              <div class="score-row"><span class="score-label">Blocked Punt, PAT or FG (BLKK)</span><span class="score-val">1</span></div>
+              <div class="score-row"><span class="score-label">Each Interception (INT)</span><span class="score-val">2</span></div>
+              <div class="score-row"><span class="score-label">Each Fumble Recovered (FR)</span><span class="score-val">2</span></div>
+              <div class="score-row"><span class="score-label">Each Safety (SF)</span><span class="score-val">2</span></div>
+            </div>
+            <div class="score-group" style="padding-top:8px;">
+              <div class="score-row"><span class="score-label">Points Allowed (PA)</span><span class="score-val neg">−0.5</span></div>
+              <div class="score-row"><span class="score-label">0 points allowed (PA0)</span><span class="score-val">13</span></div>
+              <div class="score-row"><span class="score-label">1–6 points allowed (PA1)</span><span class="score-val">13</span></div>
+              <div class="score-row"><span class="score-label">7–13 points allowed (PA7)</span><span class="score-val">13</span></div>
+              <div class="score-row"><span class="score-label">14–17 points allowed (PA14)</span><span class="score-val">13</span></div>
+              <div class="score-row"><span class="score-label">18–21 points allowed (PA18)</span><span class="score-val">13</span></div>
+              <div class="score-row"><span class="score-label">22–27 points allowed (PA22)</span><span class="score-val">13</span></div>
+              <div class="score-row"><span class="score-label">28–34 points allowed (PA28)</span><span class="score-val">13</span></div>
+              <div class="score-row"><span class="score-label">35–45 points allowed (PA35)</span><span class="score-val">13</span></div>
+              <div class="score-row"><span class="score-label">46+ points allowed (PA46)</span><span class="score-val">13</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
   </div>
 
