@@ -676,7 +676,8 @@
             ? '<span class="roster-game">' + gameInfo.opponent + ' &middot; ' + gameInfo.timeLabel + '</span>'
             : '';
           var isLive  = gameInfo && gameInfo.state === 'in';
-          var ptsClass = isLive ? ' live' : (p.points === 0 ? ' zero' : '');
+          var notYetPlayed = p.points === 0 && (!gameInfo || gameInfo.state === 'pre');
+          var ptsClass = isLive ? ' live' : (notYetPlayed ? ' zero' : '');
           rosterHtml +=
             '<div class="roster-row">' +
               '<span class="roster-slot">' + p.slot + '</span>' +
