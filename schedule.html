@@ -332,8 +332,9 @@
     var home = matchup.home;
     var awayName = away.winner ? '<strong>' + away.name + '</strong>' : away.name;
     var homeName = home.winner ? '<strong>' + home.name + '</strong>' : home.name;
-    var awayScore = matchup.completed ? '<div class="matchup-score">' + away.score.toFixed(2) + '</div>' : '';
-    var homeScore = matchup.completed ? '<div class="matchup-score">' + home.score.toFixed(2) + '</div>' : '';
+    var showScore = matchup.completed || matchup.live;
+    var awayScore = showScore ? '<div class="matchup-score">' + away.score.toFixed(2) + '</div>' : '';
+    var homeScore = showScore ? '<div class="matchup-score">' + home.score.toFixed(2) + '</div>' : '';
     return '<div class="matchup-card">' +
       '<div class="matchup-row"><div class="matchup-team">' + awayName + '</div>' + awayScore + '</div>' +
       '<div class="matchup-vs">vs</div>' +
@@ -362,7 +363,7 @@
         var lastPlayed = 1;
         for (var w = 1; w <= total; w++) {
           var ms = data.weeks[String(w)] || [];
-          if (ms.some(function(m) { return m.completed; })) lastPlayed = w;
+          if (ms.some(function(m) { return m.completed || m.live; })) lastPlayed = w;
         }
 
         // Build week dropdown

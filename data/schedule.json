@@ -1387,91 +1387,97 @@
         "away": {
           "teamId": 7,
           "name": "Father of McBride",
-          "score": 0.0,
+          "score": 169.5,
           "winner": false
         },
         "home": {
           "teamId": 9,
           "name": "Loverboy",
-          "score": 0.0,
+          "score": 100.5,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       },
       {
         "away": {
           "teamId": 6,
           "name": "AnybodyBUT BAL/NE",
-          "score": 0.0,
+          "score": 104.4,
           "winner": false
         },
         "home": {
           "teamId": 1,
           "name": "K9 Unit",
-          "score": 0.0,
+          "score": 110.4,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       },
       {
         "away": {
           "teamId": 12,
           "name": "OldGuysRule#GLEAGUE",
-          "score": 0.0,
+          "score": 95.3,
           "winner": false
         },
         "home": {
           "teamId": 2,
           "name": "Amaze Amaze Amaze",
-          "score": 0.0,
+          "score": 87.9,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       },
       {
         "away": {
           "teamId": 5,
           "name": "Bucknuts",
-          "score": 0.0,
+          "score": 86.8,
           "winner": false
         },
         "home": {
           "teamId": 8,
           "name": "Gibbs Me Everything",
-          "score": 0.0,
+          "score": 30.0,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       },
       {
         "away": {
           "teamId": 10,
           "name": "Summer of George",
-          "score": 0.0,
+          "score": 59.3,
           "winner": false
         },
         "home": {
           "teamId": 4,
           "name": "Herb Your Enthusiasm",
-          "score": 0.0,
+          "score": 82.8,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       },
       {
         "away": {
           "teamId": 3,
           "name": "Brockton Backfield ",
-          "score": 0.0,
+          "score": 88.3,
           "winner": false
         },
         "home": {
           "teamId": 11,
           "name": "Amish Mafia",
-          "score": 0.0,
+          "score": 124.7,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       }
     ]
   }

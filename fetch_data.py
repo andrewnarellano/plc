@@ -175,14 +175,33 @@ def main():
 
     print("Building schedule...")
     sched = build_schedule(teams_data, schedule)
-    with open("data/schedule.json", "w") as f:
-        json.dump(sched, f, indent=2)
-    print(f"  -> data/schedule.json ({sched['totalWeeks']} weeks)")
 
     print("Fetching roster data...")
     scoring_period = sched["totalWeeks"]
     roster_data = fetch("mRoster", {"scoringPeriodId": scoring_period})
     rosters = build_rosters(roster_data, scoring_period)
+
+    # Inject live scores into the active week when ESPN hasn't finalized totalPoints yet
+    active_week_str = str(scoring_period)
+    if active_week_str in sched["weeks"]:
+        team_totals = {
+            int(tid): round(sum(s["points"] for s in tdata["starters"]), 2)
+            for tid, tdata in rosters["teams"].items()
+        }
+        for matchup in sched["weeks"][active_week_str]:
+            if matchup["completed"]:
+                continue
+            away_total = team_totals.get(matchup["away"]["teamId"], 0.0)
+            home_total = team_totals.get(matchup["home"]["teamId"], 0.0)
+            if away_total > 0 or home_total > 0:
+                matchup["away"]["score"] = away_total
+                matchup["home"]["score"] = home_total
+                matchup["live"] = True
+
+    with open("data/schedule.json", "w") as f:
+        json.dump(sched, f, indent=2)
+    print(f"  -> data/schedule.json ({sched['totalWeeks']} weeks)")
+
     with open("data/rosters.json", "w") as f:
         json.dump(rosters, f, indent=2)
     print(f"  -> data/rosters.json (period {scoring_period}, {len(rosters['teams'])} teams)")
