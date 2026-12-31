@@ -377,8 +377,8 @@
         },
         {
           "slot": "WR",
-          "name": "Pat Bryant",
-          "proTeamId": 7,
+          "name": "George Pickens",
+          "proTeamId": 6,
           "points": 0.0
         },
         {
@@ -389,14 +389,14 @@
         },
         {
           "slot": "Flex",
-          "name": "George Pickens",
-          "proTeamId": 6,
+          "name": "Garrett Wilson",
+          "proTeamId": 20,
           "points": 0.0
         },
         {
           "slot": "Flex",
-          "name": "Garrett Wilson",
-          "proTeamId": 20,
+          "name": "Pat Bryant",
+          "proTeamId": 7,
           "points": 0.0
         },
         {
@@ -435,8 +435,8 @@
         },
         {
           "slot": "WR",
-          "name": "Ladd McConkey",
-          "proTeamId": 24,
+          "name": "Marvin Harrison Jr.",
+          "proTeamId": 34,
           "points": 0.0
         },
         {
@@ -447,14 +447,14 @@
         },
         {
           "slot": "Flex",
-          "name": "Marvin Harrison Jr.",
-          "proTeamId": 34,
+          "name": "Ladd McConkey",
+          "proTeamId": 24,
           "points": 0.0
         },
         {
           "slot": "Flex",
-          "name": "Sam LaPorta",
-          "proTeamId": 8,
+          "name": "Audric Estime",
+          "proTeamId": 18,
           "points": 0.0
         },
         {
@@ -469,8 +469,8 @@
       "starters": [
         {
           "slot": "QB",
-          "name": "Kirk Cousins",
-          "proTeamId": 16,
+          "name": "Jameis Winston",
+          "proTeamId": 19,
           "points": 0.0
         },
         {
@@ -673,20 +673,20 @@
         },
         {
           "slot": "TE",
-          "name": "Gunnar Helm",
-          "proTeamId": 10,
-          "points": 0.0
-        },
-        {
-          "slot": "Flex",
-          "name": "Tommy Tremble",
-          "proTeamId": 29,
+          "name": "Mark Andrews",
+          "proTeamId": 33,
           "points": 0.0
         },
         {
           "slot": "Flex",
           "name": "J.K. Dobbins",
           "proTeamId": 30,
+          "points": 0.0
+        },
+        {
+          "slot": "Flex",
+          "name": "Chris Godwin Jr.",
+          "proTeamId": 27,
           "points": 0.0
         },
         {
