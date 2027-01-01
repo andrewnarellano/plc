@@ -1479,16 +1479,17 @@
         "away": {
           "teamId": 1,
           "name": "K9 Unit",
-          "score": 0.0,
+          "score": 15.1,
           "winner": false
         },
         "home": {
           "teamId": 7,
           "name": "Father of McBride",
-          "score": 0.0,
+          "score": 54.4,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       },
       {
         "away": {
@@ -1515,10 +1516,11 @@
         "home": {
           "teamId": 12,
           "name": "OldGuysRule#GLEAGUE",
-          "score": 0.0,
+          "score": 57.7,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       },
       {
         "away": {
@@ -1530,10 +1532,11 @@
         "home": {
           "teamId": 8,
           "name": "Gibbs Me Everything",
-          "score": 0.0,
+          "score": 2.0,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       },
       {
         "away": {
@@ -1554,7 +1557,7 @@
         "away": {
           "teamId": 3,
           "name": "Brockton Backfield ",
-          "score": 0.0,
+          "score": 29.8,
           "winner": false
         },
         "home": {
@@ -1563,7 +1566,8 @@
           "score": 0.0,
           "winner": false
         },
-        "completed": false
+        "completed": false,
+        "live": true
       }
     ]
   }

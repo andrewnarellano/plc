@@ -31,7 +31,7 @@
           "slot": "WR",
           "name": "Tee Higgins",
           "proTeamId": 4,
-          "points": 0.0
+          "points": 15.1
         },
         {
           "slot": "TE",
@@ -135,7 +135,7 @@
           "slot": "RB",
           "name": "Derrick Henry",
           "proTeamId": 33,
-          "points": 0.0
+          "points": 24.8
         },
         {
           "slot": "WR",
@@ -159,7 +159,7 @@
           "slot": "Flex",
           "name": "Samaje Perine",
           "proTeamId": 4,
-          "points": 0.0
+          "points": 5.0
         },
         {
           "slot": "Flex",
@@ -301,14 +301,14 @@
         },
         {
           "slot": "RB",
-          "name": "Jacory Croskey-Merritt",
-          "proTeamId": 28,
+          "name": "Zach Charbonnet",
+          "proTeamId": 26,
           "points": 0.0
         },
         {
           "slot": "RB",
-          "name": "Tank Bigsby",
-          "proTeamId": 21,
+          "name": "Jacory Croskey-Merritt",
+          "proTeamId": 28,
           "points": 0.0
         },
         {
@@ -355,7 +355,7 @@
           "slot": "QB",
           "name": "Joe Burrow",
           "proTeamId": 4,
-          "points": 0.0
+          "points": 36.2
         },
         {
           "slot": "RB",
@@ -373,7 +373,7 @@
           "slot": "WR",
           "name": "Zay Flowers",
           "proTeamId": 33,
-          "points": 0.0
+          "points": 18.2
         },
         {
           "slot": "WR",
@@ -461,7 +461,7 @@
           "slot": "D/ST",
           "name": "Bengals D/ST",
           "proTeamId": 4,
-          "points": 0.0
+          "points": 2.0
         }
       ]
     },
@@ -585,20 +585,20 @@
       "starters": [
         {
           "slot": "QB",
-          "name": "Cam Ward",
-          "proTeamId": 10,
+          "name": "Shedeur Sanders",
+          "proTeamId": 5,
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "name": "Bijan Robinson",
+          "proTeamId": 1,
           "points": 0.0
         },
         {
           "slot": "RB",
           "name": "Tyler Allgeier",
           "proTeamId": 22,
-          "points": 0.0
-        },
-        {
-          "slot": "RB",
-          "name": "Brian Robinson Jr.",
-          "proTeamId": 1,
           "points": 0.0
         },
         {
@@ -657,13 +657,13 @@
           "slot": "RB",
           "name": "Justice Hill",
           "proTeamId": 33,
-          "points": 0.0
+          "points": 12.0
         },
         {
           "slot": "WR",
           "name": "Ja'Marr Chase",
           "proTeamId": 4,
-          "points": 0.0
+          "points": 43.5
         },
         {
           "slot": "WR",
@@ -675,7 +675,7 @@
           "slot": "TE",
           "name": "Mark Andrews",
           "proTeamId": 33,
-          "points": 0.0
+          "points": 2.2
         },
         {
           "slot": "Flex",
