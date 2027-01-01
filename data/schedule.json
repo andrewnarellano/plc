@@ -1485,7 +1485,7 @@
         "home": {
           "teamId": 7,
           "name": "Father of McBride",
-          "score": 54.4,
+          "score": 63.0,
           "winner": false
         },
         "completed": false,
@@ -1532,7 +1532,7 @@
         "home": {
           "teamId": 8,
           "name": "Gibbs Me Everything",
-          "score": 2.0,
+          "score": 4.0,
           "winner": false
         },
         "completed": false,
@@ -1557,7 +1557,7 @@
         "away": {
           "teamId": 3,
           "name": "Brockton Backfield ",
-          "score": 29.8,
+          "score": 30.2,
           "winner": false
         },
         "home": {
